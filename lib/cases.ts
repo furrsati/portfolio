@@ -59,20 +59,20 @@ export const cases: Case[] = [
     credit: "Client work",
     status: "Live",
     platforms: "Web",
-    role: "Technical lead: the website and its systems, the SEO and the automations",
+    role: "Technical lead: every system it runs on, from applications and passes to the door, badge printing, SEO and the automations",
     headline: "An invitation-only summit at the Louvre, moved off WordPress with one DNS change and zero lost URLs.",
     challenge:
       "An executive summit held inside the Louvre in Paris and Abu Dhabi ran on an ageing WordPress site with about 50 plugins, and every new edition needed a developer.",
     built:
-      "A custom Next.js and Supabase platform: a cinematic scroll-driven site, application funnels, pitch-deck uploads, attendee cards, and an admin with a sponsor CRM the team edits as plain sentences.",
+      "A custom Next.js and Supabase platform: application funnels, passes in Apple and Google Wallet, a door app that scans passes and prints badges on label printers, and an admin with a sponsor CRM the team edits as plain sentences.",
     result:
       "Switched over with one DNS change while WordPress stayed up as the rollback. Every old URL still works, and a new edition is now a content task.",
     highlights: [
       { title: "Zero-downtime cutover", body: "Built in parallel, 42 redirects, one DNS switch, nothing lost." },
       { title: "A CRM that runs itself", body: "Sponsor automations the team writes as sentences, run hourly and never twice." },
-      { title: "A scroll-scrubbed film", body: "500 frames, smoothed with AI frame interpolation, played by your scroll." },
+      { title: "Badges at the door", body: "A scan prints the badge, through a print station that works over the network or by USB." },
     ],
-    did: ["Technical lead", "Website & systems", "Admin & CRM", "Automations", "SEO", "Migration"],
+    did: ["Technical lead", "Passes & door", "Badge printing", "Admin & CRM", "Automations", "SEO"],
     stack: ["Next.js", "Supabase", "Postgres", "GSAP", "Resend", "Vercel"],
     accent: "#DCB877",
     logo: "/logos/proof-of-talk.png",
