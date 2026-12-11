@@ -10,7 +10,7 @@ export default function Logo({ src, name, size = 28, className = "" }: { src: st
       height={size}
       loading="lazy"
       decoding="async"
-      className={`block shrink-0 rounded-[24%] ring-1 ring-white/10 ${className}`}
+      className={`block shrink-0 rounded-[24%] ring-1 ring-black/[0.06] ${className}`}
       style={{ width: size, height: size }}
     />
   );

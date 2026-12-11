@@ -1,13 +1,12 @@
 import type { Metadata, Viewport } from "next";
-import { Bricolage_Grotesque, Tajawal } from "next/font/google";
+import { Inter, Tajawal } from "next/font/google";
 import Reveal from "@/components/Reveal";
 import { siteUrl } from "@/lib/site";
 import "./globals.css";
 
-const bricolage = Bricolage_Grotesque({
-  variable: "--font-bricolage",
+const inter = Inter({
+  variable: "--font-inter",
   subsets: ["latin"],
-  axes: ["opsz", "wdth"],
   display: "swap",
 });
 
@@ -19,9 +18,9 @@ const tajawal = Tajawal({
   preload: false,
 });
 
-const title = "Dani Zein · I build AI systems for any company";
+const title = "Dani Zein · AI systems engineer";
 const description =
-  "I build AI systems for any company and put AI into any workflow: agents that do real work, automations your team already uses, and the platform around them. Lebanon, working worldwide.";
+  "Dani Zein builds the systems companies run on, and puts AI into every workflow. Technical lead at Proof of Talk: tickets, door check-in, badge printing, the internal system and the community app. Lebanon, working worldwide.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
@@ -33,8 +32,8 @@ export const metadata: Metadata = {
 };
 
 export const viewport: Viewport = {
-  themeColor: "#000000",
-  colorScheme: "dark",
+  themeColor: "#fbfbfd",
+  colorScheme: "light",
   viewportFit: "cover",
   width: "device-width",
   initialScale: 1,
@@ -45,7 +44,7 @@ const markJs = `document.documentElement.classList.add("js")`;
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="en" className={`${bricolage.variable} ${tajawal.variable} bg-black`} suppressHydrationWarning>
+    <html lang="en" className={`${inter.variable} ${tajawal.variable} bg-paper`} suppressHydrationWarning>
       <head>
         <script dangerouslySetInnerHTML={{ __html: markJs }} />
       </head>
