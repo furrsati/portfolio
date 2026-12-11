@@ -13,7 +13,7 @@ export const me = {
   title: "AI systems engineer",
   line: "I build the systems companies run on, and put AI into every workflow.",
   summary:
-    "I turn how a business works into software it can run on: the strategy, the architecture and the code, from the first plan to the day it goes live. Technical lead at Proof of Talk, the summit held inside the Louvre, and the builder of five more products, from a company run by AI agents to marketplaces on the App Store and Google Play.",
+    "I turn how a business works into software it can run on: the strategy, the architecture and the code, from the first plan to the day it goes live. Technical lead at Proof of Talk, the summit held inside the Louvre, and the builder of four more products, from a company run by AI agents to marketplaces on the App Store and Google Play.",
   place: "Lebanon, working worldwide",
   languages: "Arabic, English, French, German (basic)",
 } as const;
@@ -106,7 +106,7 @@ export const experience: { role: string; org: string; when: string; where: strin
     points: [
       "Designed and built the whole platform solo for iOS, Android and web, in English, French and Arabic.",
       "Milestone escrow that splits to the cent, with payouts through OMT, Whish, crypto and Stripe; payment events fire only after the database commits.",
-      "Claude-powered matching behind a circuit breaker, retries and per-call cost logging; a 73-page admin; 700+ freelancers signed up before launch.",
+      "Built the internal system the team runs it from, with AI inside: it reads identity documents, matches clients and freelancers, and logs the cost of every call; 700+ freelancers signed up before launch.",
     ],
   },
   {
@@ -116,7 +116,7 @@ export const experience: { role: string; org: string; when: string; where: strin
     where: "Own product · a self-hosted control room for AI agents",
     points: [
       "Orchestrates Claude and Codex agents across five projects, with a crash-safe task queue, scheduled runs, shared memory and a supervisor agent that escalates only what needs a person.",
-      "Runs SEO, site health and social content on its own; its Creative Studio learns a brand's look and tone and makes reels.",
+      "Its agents run SEO and upkeep across my products, from daily search fixes to error reviews and repairs; its Creative Studio learns a brand's look and tone and makes reels.",
     ],
   },
   {
@@ -126,9 +126,9 @@ export const experience: { role: string; org: string; when: string; where: strin
     where: "Remote, worldwide",
     points: [
       "Collabfront: creator and brand marketplace with escrow, subscriptions and a fully right-to-left Arabic interface, live on the App Store.",
-      "Yalla Trivia: an AI pipeline that drafts, de-duplicates by meaning and fact-checks with two model families: 7,516 human-approved questions in 3 languages.",
+      "Yalla Trivia: an admin with an AI engine that drafts, de-duplicates by meaning and fact-checks questions with two model families: 7,516 human-approved questions in 3 languages.",
       "NRG Tools: bilingual store, brand site and an ERP dashboard for sales, P&L, VAT and stock, kept in sync with their own database.",
-      "Also: Altamira Village's booking engine in Caracas, e-commerce for Autre Paris, and a delivery app in Kano, Nigeria.",
+      "Also: e-commerce for Autre Paris and a delivery app in Kano, Nigeria.",
     ],
   },
   {

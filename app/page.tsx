@@ -45,7 +45,8 @@ function Tile({ item, className }: { item: Item; className: string }) {
 }
 
 const pot = cases.find((c) => c.id === "proof-of-talk")!;
-const others = cases.filter((c) => c.id !== "proof-of-talk");
+/** Furrsati, Collabfront and Yalla Trivia first (Dani, 11 Dec), then HQ, the engine behind them. */
+const others = ["furrsati", "collabfront", "yalla-trivia", "hq"].map((id) => cases.find((c) => c.id === id)!);
 const live = cases.filter((c) => c.status === "Live").length;
 
 /** Only numbers already public. */
@@ -175,13 +176,16 @@ export default function Home() {
         {/* Everything else he shipped */}
         <section id="work" aria-labelledby="work-title" className={`${wrap} pb-24 md:pb-32`}>
           <p className={`${label} reveal`}>Also built</p>
-          <h2 id="work-title" className={`${h2} reveal max-w-[20ch]`}>
-            {others.length} more products, from the first line to launch.
+          <h2 id="work-title" className={`${h2} reveal max-w-[22ch]`}>
+            The products, and the AI systems behind them.
           </h2>
+          <p className="reveal mt-5 max-w-[62ch] text-[clamp(1.05rem,1.5vw,1.2rem)] leading-[1.55] text-text-2 [text-wrap:pretty]">
+            For each one I built the app people use and the internal system the team runs it from, with AI doing real work inside: checking identities, writing and checking questions, and agents that handle SEO and upkeep.
+          </p>
           <ul className="mt-10 grid gap-5 md:grid-cols-2">
             {others.map((c, i) => (
-              <li key={c.id} className={`reveal ${i === 0 ? "md:col-span-2" : ""}`} style={{ ["--delay" as string]: `${(i % 2) * 80}ms` }}>
-                <WorkCard c={c} wide={i === 0} />
+              <li key={c.id} className={`reveal ${i === 0 || i === others.length - 1 ? "md:col-span-2" : ""}`} style={{ ["--delay" as string]: `${(i % 2) * 80}ms` }}>
+                <WorkCard c={c} wide={i === 0 || i === others.length - 1} />
               </li>
             ))}
           </ul>
@@ -311,6 +315,22 @@ function WorkCard({ c, wide }: { c: Case; wide: boolean }) {
         </div>
         <p className="mt-4 text-[16px] leading-[1.5] text-text [text-wrap:pretty]">{c.headline}</p>
         <p className="mt-2 text-[14px] leading-[1.5] text-text-3">{c.role}</p>
+        {c.inside && (
+          <div className="mt-5 rounded-[18px] bg-sunk/70 p-4">
+            <p className="flex items-center gap-1.5 text-[13px] font-semibold text-text-2">
+              <Sparkles className="h-3.5 w-3.5 text-[#AF52DE]" strokeWidth={2.2} aria-hidden="true" />
+              Inside its internal system
+            </p>
+            <ul className="mt-2 space-y-1.5 text-[14px] leading-[1.5] text-text-2">
+              {c.inside.map((x) => (
+                <li key={x} className="relative pl-3.5">
+                  <span aria-hidden="true" className="absolute left-0 top-[0.6em] h-1.5 w-1.5 rounded-full bg-[#AF52DE]/70" />
+                  {x}
+                </li>
+              ))}
+            </ul>
+          </div>
+        )}
         <div className="mt-auto flex flex-wrap items-center gap-2 pt-5">
           {link ? (
             <a

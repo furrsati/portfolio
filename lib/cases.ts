@@ -44,6 +44,8 @@ export type Case = {
   media: { kind: "web" | "phone"; shots: { src: string; alt: string; width: number; height: number }[] };
   /** A short screen recording, shown with controls and never autoplayed. */
   film?: { src: string; poster: string; label: string };
+  /** What AI does inside the internal system the team runs it from (only what is built). */
+  inside?: string[];
   /** Shown when there is no public link. */
   note?: string;
   links: { label: string; href: string }[];
@@ -135,6 +137,11 @@ export const cases: Case[] = [
       kind: "phone",
       shots: [phone("/work/furrsati-1.jpg", "Furrsati's home screen on iPhone, with Ask AI to find someone")],
     },
+    inside: [
+      "AI reads each identity document and approves it, or leaves it for a person with one short note",
+      "An AI operations console: every AI job queued so none is lost, with retries, costs and an off switch",
+      "AI matching between clients and freelancers, with a cost log on every call",
+    ],
     links: [
       { label: "furrsati.com", href: "https://furrsati.com" },
       { label: "App Store", href: "https://apps.apple.com/us/app/furrsati-freelance-hire/id6759173862" },
@@ -169,6 +176,10 @@ export const cases: Case[] = [
         phone("/work/collabfront-1.jpg", "Collabfront on iPhone: top creators and matches for a brand"),
       ],
     },
+    inside: [
+      "The admin that runs brands, creators, bookings, escrow and subscriptions",
+      "Updates reach phones over the air only after a preflight check",
+    ],
     links: [
       { label: "collabfront.me", href: "https://collabfront.me" },
       { label: "App Store", href: "https://apps.apple.com/us/app/collabfront/id6760047475" },
@@ -198,32 +209,11 @@ export const cases: Case[] = [
     accent: "#B61F24",
     logo: "/logos/yalla-trivia.png",
     media: { kind: "web", shots: [web("/work/yalla-1.jpg", "Yalla Trivia on a TV screen", 2560, 1440)] },
-    links: [{ label: "yallatrivia.app", href: "https://www.yallatrivia.app" }],
-  },
-  {
-    id: "altamira-village",
-    name: "Altamira Village",
-    credit: "Client work",
-    status: "Staging",
-    platforms: "Web",
-    role: "Full stack, A to Z",
-    headline: "A luxury hotel in Caracas with its own booking system, built for slow, manual payments.",
-    challenge:
-      "A hotel, spa, casino and shopping complex in Caracas needed a site guests could book from in Spanish or English, even though most payments arrive slowly by Pago Móvil or Zelle.",
-    built:
-      "The whole thing, A to Z: a bilingual website for rooms, dining, spa and events, a four-step booking flow, a custom booking engine that audits every step, and a Spanish admin panel where staff run reservations, rooms, offers and content.",
-    result: "Running on staging and matched to the designer's files down to 652 individual text spans, ready for the hotel's own domain.",
-    highlights: [
-      { title: "Bookings over slow rails", body: "Pago Móvil and Zelle payments wait in review; every step is audited and emailed." },
-      { title: "An admin the staff runs", body: "Reservations, rooms, offers and content, with only valid next steps offered." },
-      { title: "Pixel-true, in two languages", body: "Spanish and English with localized URLs, checked against the designer's files." },
+    inside: [
+      "An AI engine that drafts questions, catches duplicates by meaning and fact-checks with two model families",
+      "An admin where a person approves every question, plus analytics, languages and feature switches",
     ],
-    did: ["Full stack", "Booking engine", "Admin panel", "Bilingual site", "Design fidelity"],
-    stack: ["Next.js", "Postgres", "Drizzle", "Neon", "Puppeteer", "Vercel"],
-    accent: "#C88A3D",
-    logo: "/logos/altamira.png",
-    media: { kind: "web", shots: [web("/work/altamira-1.jpg", "The Altamira Village website")] },
-    links: [],
+    links: [{ label: "yallatrivia.app", href: "https://www.yallatrivia.app" }],
   },
 ];
 
