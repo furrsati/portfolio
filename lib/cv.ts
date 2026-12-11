@@ -27,7 +27,7 @@ export const now = {
   role: "Technical lead",
   where: "Paris and Abu Dhabi",
   intro:
-    "An invitation-only summit inside the Louvre, in Paris and Abu Dhabi: 2,500 attendees and 120+ speakers in Paris in 2026. As technical lead I own its technology: the strategy, the architecture and every line of code.",
+    "An invitation-only summit inside the Louvre, in Paris and Abu Dhabi: 2,500 attendees and 120+ speakers in Paris in 2026. As technical lead I own its technology: the strategy, the architecture and the code.",
   systems: [
     {
       icon: "compass",

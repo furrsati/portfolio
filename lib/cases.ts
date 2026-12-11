@@ -59,7 +59,7 @@ export const cases: Case[] = [
     credit: "Client work",
     status: "Live",
     platforms: "Web",
-    role: "Technical lead: the strategy, the architecture and all of the code",
+    role: "Technical lead: the strategy, the architecture and the code",
     headline: "An invitation-only summit at the Louvre, moved off WordPress with one DNS change and zero lost URLs.",
     challenge:
       "An executive summit held inside the Louvre in Paris and Abu Dhabi ran on an ageing WordPress site with about 50 plugins, and every new edition needed a developer.",
