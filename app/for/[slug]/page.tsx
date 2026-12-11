@@ -36,7 +36,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   };
 }
 
-const wrap = "mx-auto w-full max-w-[1280px] px-[max(1.25rem,env(safe-area-inset-left))] md:px-10";
+const wrap = "mx-auto w-full max-w-[1080px] px-[max(1.25rem,env(safe-area-inset-left))] md:px-8";
 
 export default async function ForPage({ params }: Props) {
   const page = getForPage((await params).slug);
@@ -62,14 +62,9 @@ export default async function ForPage({ params }: Props) {
 
       <main>
         <section aria-labelledby="for-title" className="relative overflow-hidden">
-          <div
-            aria-hidden="true"
-            className="pointer-events-none absolute inset-0"
-            style={{ background: "radial-gradient(50% 60% at 80% 10%, rgba(250,162,27,.12), transparent 70%), radial-gradient(40% 50% at 0% 100%, rgba(86,86,255,.08), transparent 70%)" }}
-          />
           <div className={`${wrap} relative pb-20 pt-16 md:pb-28 md:pt-28`}>
             <p className="rise text-[15px] font-medium text-text-3">{t.preparedFor}</p>
-            <h1 id="for-title" className="display rise mt-3 text-[clamp(3rem,10vw,7.5rem)] font-semibold [animation-delay:80ms]">
+            <h1 id="for-title" className="display rise mt-3 text-[clamp(2.75rem,8vw,5.5rem)] font-semibold [animation-delay:80ms]">
               {page.company}
             </h1>
             <p className="rise mt-5 text-[clamp(1.15rem,1.8vw,1.5rem)] text-text-2 [animation-delay:140ms]">
@@ -90,7 +85,7 @@ export default async function ForPage({ params }: Props) {
                 <a
                   href={`/cv/${page.slug}.pdf`}
                   download
-                  className="inline-flex h-12 items-center gap-2 rounded-full bg-text px-6 text-[16px] font-medium text-black transition-opacity hover:opacity-90 active:opacity-80"
+                  className="inline-flex h-12 items-center gap-2 rounded-full bg-text px-6 text-[16px] font-medium text-paper transition-opacity hover:opacity-90 active:opacity-80"
                 >
                   <Download className="h-4 w-4" strokeWidth={2} aria-hidden="true" />
                   {t.cv}
@@ -98,7 +93,7 @@ export default async function ForPage({ params }: Props) {
               )}
               <a
                 href={`mailto:${contact.email}`}
-                className="inline-flex h-12 items-center rounded-full border border-line-strong px-6 text-[16px] font-medium text-text transition-colors hover:bg-white/[0.06] active:bg-white/10"
+                className="inline-flex h-12 items-center rounded-full border border-line-strong bg-card px-6 text-[16px] font-medium text-text transition-colors hover:bg-black/[0.03] active:bg-black/[0.05]"
               >
                 {t.email}
               </a>
@@ -108,13 +103,13 @@ export default async function ForPage({ params }: Props) {
 
         <section aria-labelledby="for-work" className="border-t border-line py-20 md:py-28">
           <div className={wrap}>
-            <h2 id="for-work" className="reveal display max-w-[22ch] text-[clamp(2rem,4.5vw,3.5rem)] font-semibold">
+            <h2 id="for-work" className="reveal display max-w-[22ch] text-[clamp(1.9rem,4vw,2.75rem)] font-semibold">
               {t.work}
             </h2>
             {t.workNote && <p className="reveal mt-4 text-[15px] text-text-3">{t.workNote}</p>}
             <div className="mt-12 grid gap-8 md:gap-12">
-              {chosen.map((c, i) => (
-                <CaseCard key={c.id} c={c} priority={i === 0} />
+              {chosen.map((c) => (
+                <CaseCard key={c.id} c={c} />
               ))}
             </div>
           </div>
@@ -122,7 +117,7 @@ export default async function ForPage({ params }: Props) {
 
         <section aria-labelledby="for-contact" className="border-t border-line py-20 md:py-28">
           <div className={`${wrap} reveal`}>
-            <h2 id="for-contact" className="display text-[clamp(2.4rem,6vw,4.75rem)] font-semibold">
+            <h2 id="for-contact" className="display text-[clamp(2rem,4.6vw,3.25rem)] font-semibold">
               {t.contactTitle}
             </h2>
             <p className="mt-5 max-w-[44ch] text-[clamp(1.05rem,1.4vw,1.2rem)] leading-[1.55] text-text-2">{t.contactBody}</p>

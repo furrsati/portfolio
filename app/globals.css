@@ -1,43 +1,46 @@
 @import "tailwindcss";
 
+/* Light, calm, iOS-like: one paper colour, one ink, one quiet accent. */
 :root {
-  --ink: #000000;
-  --ink-2: #0a0b0d;
-  --card: #0d0e11;
-  --line: rgba(255, 255, 255, 0.09);
-  --line-strong: rgba(255, 255, 255, 0.18);
-  --text: #f4f4f2;
-  --text-2: #a3a6ad;
-  --text-3: #7c7f87;
-  --glow: #faa21b;
+  --paper: #fbfbfd;
+  --card: #ffffff;
+  --sunk: #f2f2f5;
+  --line: rgba(0, 0, 0, 0.08);
+  --line-strong: rgba(0, 0, 0, 0.14);
+  --text: #1d1d1f;
+  --text-2: #55555c;
+  --text-3: #86868b;
+  --accent: #a8813f;
   --ease: cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 @theme inline {
-  --color-ink: var(--ink);
-  --color-ink-2: var(--ink-2);
+  --color-paper: var(--paper);
   --color-card: var(--card);
+  --color-sunk: var(--sunk);
   --color-line: var(--line);
   --color-line-strong: var(--line-strong);
   --color-text: var(--text);
   --color-text-2: var(--text-2);
   --color-text-3: var(--text-3);
-  --font-sans: var(--font-bricolage), ui-sans-serif, system-ui, sans-serif;
-  --font-arabic: var(--font-tajawal), var(--font-bricolage), sans-serif;
+  --color-accent: var(--accent);
+  --font-sans: var(--font-inter), ui-sans-serif, -apple-system, system-ui, sans-serif;
+  --font-arabic: var(--font-tajawal), var(--font-inter), sans-serif;
 }
 
 html {
-  background: #000;
-  color-scheme: dark;
+  background: var(--paper);
+  color-scheme: light;
   -webkit-text-size-adjust: 100%;
   scroll-padding-top: 5rem;
 }
 
 body {
-  background: #000;
+  background: var(--paper);
   color: var(--text);
   font-family: var(--font-sans);
-  font-optical-sizing: auto;
+  font-feature-settings: "ss01", "cv11";
+  -webkit-font-smoothing: antialiased;
   overflow-x: clip;
 }
 
@@ -46,14 +49,14 @@ body {
 }
 
 ::selection {
-  background: var(--glow);
-  color: #000;
+  background: #e9dcc2;
+  color: var(--text);
 }
 
 :focus-visible {
   outline: 2px solid var(--text);
   outline-offset: 3px;
-  border-radius: 6px;
+  border-radius: 8px;
 }
 
 a,
@@ -61,34 +64,26 @@ button {
   -webkit-tap-highlight-color: transparent;
 }
 
-/* Display type: a touch condensed, tight, balanced. */
 .display {
-  font-variation-settings: "wdth" 82, "opsz" 96;
-  letter-spacing: -0.028em;
-  line-height: 1;
+  letter-spacing: -0.035em;
+  line-height: 1.02;
   text-wrap: balance;
 }
 
-/*
- * Calm motion. Content is always visible without JavaScript; with it, blocks
- * marked .reveal fade and rise a few pixels as they come into view. Nothing
- * moves at all for people who ask for reduced motion.
- */
+/* Calm motion: content is visible without JavaScript; with it, blocks rise a few pixels once. */
 @media (prefers-reduced-motion: no-preference) {
   html {
     scroll-behavior: smooth;
   }
-
   .rise {
-    animation: rise 900ms var(--ease) both;
+    animation: rise 800ms var(--ease) both;
   }
-
   html.js .reveal {
     opacity: 0;
-    transform: translateY(14px);
+    transform: translateY(10px);
     transition:
-      opacity 900ms var(--ease),
-      transform 900ms var(--ease);
+      opacity 800ms var(--ease),
+      transform 800ms var(--ease);
     transition-delay: var(--delay, 0ms);
   }
   html.js .reveal.in {
@@ -97,19 +92,28 @@ button {
   }
 }
 
-@media (prefers-reduced-motion: reduce) {
-  html {
-    scroll-behavior: auto;
-  }
-}
-
 @keyframes rise {
   from {
     opacity: 0;
-    transform: translateY(14px);
+    transform: translateY(10px);
   }
   to {
     opacity: 1;
     transform: none;
+  }
+}
+
+/* Printed or saved as PDF: no motion, white paper. */
+@media print {
+  html,
+  body {
+    background: #fff;
+  }
+  html.js .reveal {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+  .no-print {
+    display: none !important;
   }
 }

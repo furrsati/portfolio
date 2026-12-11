@@ -44,6 +44,8 @@ export type Case = {
   media: { kind: "web" | "phone"; shots: { src: string; alt: string; width: number; height: number }[] };
   /** A short screen recording, shown with controls and never autoplayed. */
   film?: { src: string; poster: string; label: string };
+  /** What AI does inside the internal system the team runs it from (only what is built). */
+  inside?: string[];
   /** Shown when there is no public link. */
   note?: string;
   links: { label: string; href: string }[];
@@ -59,20 +61,20 @@ export const cases: Case[] = [
     credit: "Client work",
     status: "Live",
     platforms: "Web",
-    role: "Technical lead: the website and its systems, the SEO and the automations",
+    role: "Technical lead: the strategy, the architecture and the code",
     headline: "An invitation-only summit at the Louvre, moved off WordPress with one DNS change and zero lost URLs.",
     challenge:
       "An executive summit held inside the Louvre in Paris and Abu Dhabi ran on an ageing WordPress site with about 50 plugins, and every new edition needed a developer.",
     built:
-      "A custom Next.js and Supabase platform: a cinematic scroll-driven site, application funnels, pitch-deck uploads, attendee cards, and an admin with a sponsor CRM the team edits as plain sentences.",
+      "One custom Next.js and Supabase platform in place of a dozen tools: application funnels, digital passes, sponsors and speakers, an admin with a CRM the team edits as plain sentences, and the tools that run arrival on the day.",
     result:
       "Switched over with one DNS change while WordPress stayed up as the rollback. Every old URL still works, and a new edition is now a content task.",
     highlights: [
       { title: "Zero-downtime cutover", body: "Built in parallel, 42 redirects, one DNS switch, nothing lost." },
       { title: "A CRM that runs itself", body: "Sponsor automations the team writes as sentences, run hourly and never twice." },
-      { title: "A scroll-scrubbed film", body: "500 frames, smoothed with AI frame interpolation, played by your scroll." },
+      { title: "One platform, end to end", body: "From a guest's first click to their arrival, in one system instead of a dozen tools." },
     ],
-    did: ["Technical lead", "Website & systems", "Admin & CRM", "Automations", "SEO", "Migration"],
+    did: ["Technical lead", "Strategy", "Architecture", "Admin & CRM", "Automations", "SEO"],
     stack: ["Next.js", "Supabase", "Postgres", "GSAP", "Resend", "Vercel"],
     accent: "#DCB877",
     logo: "/logos/proof-of-talk.png",
@@ -135,6 +137,11 @@ export const cases: Case[] = [
       kind: "phone",
       shots: [phone("/work/furrsati-1.jpg", "Furrsati's home screen on iPhone, with Ask AI to find someone")],
     },
+    inside: [
+      "AI reads each identity document and approves it, or leaves it for a person with one short note",
+      "An AI operations console: every AI job queued so none is lost, with retries, costs and an off switch",
+      "AI matching between clients and freelancers, with a cost log on every call",
+    ],
     links: [
       { label: "furrsati.com", href: "https://furrsati.com" },
       { label: "App Store", href: "https://apps.apple.com/us/app/furrsati-freelance-hire/id6759173862" },
@@ -169,6 +176,10 @@ export const cases: Case[] = [
         phone("/work/collabfront-1.jpg", "Collabfront on iPhone: top creators and matches for a brand"),
       ],
     },
+    inside: [
+      "The admin that runs brands, creators, bookings, escrow and subscriptions",
+      "Updates reach phones over the air only after a preflight check",
+    ],
     links: [
       { label: "collabfront.me", href: "https://collabfront.me" },
       { label: "App Store", href: "https://apps.apple.com/us/app/collabfront/id6760047475" },
@@ -198,64 +209,11 @@ export const cases: Case[] = [
     accent: "#B61F24",
     logo: "/logos/yalla-trivia.png",
     media: { kind: "web", shots: [web("/work/yalla-1.jpg", "Yalla Trivia on a TV screen", 2560, 1440)] },
+    inside: [
+      "An AI engine that drafts questions, catches duplicates by meaning and fact-checks with two model families",
+      "An admin where a person approves every question, plus analytics, languages and feature switches",
+    ],
     links: [{ label: "yallatrivia.app", href: "https://www.yallatrivia.app" }],
-  },
-  {
-    id: "altamira-village",
-    name: "Altamira Village",
-    credit: "Client work",
-    status: "Staging",
-    platforms: "Web",
-    role: "Full stack, A to Z",
-    headline: "A luxury hotel in Caracas with its own booking system, built for slow, manual payments.",
-    challenge:
-      "A hotel, spa, casino and shopping complex in Caracas needed a site guests could book from in Spanish or English, even though most payments arrive slowly by Pago Móvil or Zelle.",
-    built:
-      "The whole thing, A to Z: a bilingual website for rooms, dining, spa and events, a four-step booking flow, a custom booking engine that audits every step, and a Spanish admin panel where staff run reservations, rooms, offers and content.",
-    result: "Running on staging and matched to the designer's files down to 652 individual text spans, ready for the hotel's own domain.",
-    highlights: [
-      { title: "Bookings over slow rails", body: "Pago Móvil and Zelle payments wait in review; every step is audited and emailed." },
-      { title: "An admin the staff runs", body: "Reservations, rooms, offers and content, with only valid next steps offered." },
-      { title: "Pixel-true, in two languages", body: "Spanish and English with localized URLs, checked against the designer's files." },
-    ],
-    did: ["Full stack", "Booking engine", "Admin panel", "Bilingual site", "Design fidelity"],
-    stack: ["Next.js", "Postgres", "Drizzle", "Neon", "Puppeteer", "Vercel"],
-    accent: "#C88A3D",
-    logo: "/logos/altamira.png",
-    media: { kind: "web", shots: [web("/work/altamira-1.jpg", "The Altamira Village website")] },
-    links: [],
-  },
-  {
-    id: "newsgate",
-    name: "NewsGate",
-    nameAr: "نيوز غيت",
-    credit: "Client work",
-    status: "Store-ready",
-    platforms: "iOS and Android",
-    role: "Apps, Arabic and release",
-    headline: "An Arabic news app that stays fast on bad networks and a worse API.",
-    challenge:
-      "A Lebanese news outlet had a website and an API it doesn't control: broken rows, dates without time zones and pagination that drifts.",
-    built:
-      "A native Arabic reader, right to left throughout, with a breaking-news ticker, sections, video and the live stream, offline bookmarks and breaking-news alerts. Every API row is checked on its own.",
-    result: "Store-ready: a 17.6 MB Android release, down from 45 MB, and about 308 tests, some run against the live API.",
-    highlights: [
-      { title: "Bad data can't blank a screen", body: "A broken story is dropped on its own; the feed stays whole." },
-      { title: "Arabic done right", body: "Beirut time, Levantine month names and hand-written plural rules." },
-      { title: "Works offline", body: "Saved stories and the feed stay readable with no connection." },
-    ],
-    did: ["iOS & Android", "Arabic & RTL", "API integration", "Release"],
-    stack: ["Expo", "React Native", "TanStack Query", "Zod", "Firebase", "TypeScript"],
-    accent: "#FFBF3F",
-    logo: "/logos/newsgate.png",
-    media: {
-      kind: "phone",
-      shots: [
-        phone("/work/newsgate-2.jpg", "NewsGate on a phone: an Arabic story, right to left", 1161, 2535),
-        phone("/work/newsgate-3.jpg", "NewsGate on a phone: the video player", 1170, 2550),
-      ],
-    },
-    links: [{ label: "newsgate.tv", href: "https://www.newsgate.tv" }],
   },
 ];
 

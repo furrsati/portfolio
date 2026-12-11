@@ -3,7 +3,7 @@ import path from "node:path";
 import { ImageResponse } from "next/og";
 import { cases } from "@/lib/cases";
 
-export const alt = "Dani Zein: I build AI systems for any company, and put AI into any workflow. 7 products shipped.";
+export const alt = "Dani Zein, AI systems engineer: I build the systems companies run on, and put AI into every workflow.";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
@@ -27,20 +27,19 @@ export default async function OpengraphImage() {
           flexDirection: "column",
           justifyContent: "space-between",
           padding: "56px 72px 56px",
-          backgroundColor: "#000",
-          backgroundImage:
-            "radial-gradient(circle at 88% 8%, rgba(250,162,27,.30), rgba(0,0,0,0) 42%), radial-gradient(circle at 100% 100%, rgba(86,86,255,.26), rgba(0,0,0,0) 40%)",
+          backgroundColor: "#fbfbfd",
+          backgroundImage: "radial-gradient(circle at 92% 6%, rgba(168,129,63,.16), rgba(251,251,253,0) 45%)",
           fontFamily: "Bricolage",
-          color: "#f4f4f2",
+          color: "#1d1d1f",
         }}
       >
-        <div style={{ display: "flex", fontSize: 28, fontWeight: 500, color: "#a3a6ad", letterSpacing: -0.4 }}>Dani Zein · AI systems, end to end</div>
+        <div style={{ display: "flex", fontSize: 28, fontWeight: 500, color: "#86868b", letterSpacing: -0.4 }}>Dani Zein · AI systems engineer</div>
 
         <div style={{ display: "flex", flexDirection: "column", fontSize: 70, fontWeight: 800, lineHeight: 1.02, letterSpacing: -2.8 }}>
-          <span>I build AI systems</span>
-          <span>for any company,</span>
-          <span style={{ color: "#a3a6ad" }}>and put AI into</span>
-          <span style={{ color: "#a3a6ad" }}>any workflow.</span>
+          <span>I build the systems</span>
+          <span>companies run on,</span>
+          <span style={{ color: "#86868b" }}>and put AI into</span>
+          <span style={{ color: "#86868b" }}>every workflow.</span>
         </div>
 
         <div style={{ display: "flex", alignItems: "center", gap: 20 }}>
@@ -52,13 +51,13 @@ export default async function OpengraphImage() {
                 width={48}
                 height={48}
                 alt=""
-                style={{ borderRadius: 12, marginLeft: i === 0 ? 0 : -10, border: "2px solid #000" }}
+                style={{ borderRadius: 12, marginLeft: i === 0 ? 0 : -10, border: "2px solid #fbfbfd" }}
               />
             ))}
           </div>
           <div style={{ display: "flex", flexDirection: "column", fontSize: 22, fontWeight: 500, lineHeight: 1.3 }}>
-            <span>{cases.length} products shipped</span>
-            <span style={{ color: "#8b8e96" }}>Lebanon, working worldwide</span>
+            <span>Technical lead, Proof of Talk</span>
+            <span style={{ color: "#86868b" }}>Lebanon, working worldwide</span>
           </div>
         </div>
       </div>
