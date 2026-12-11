@@ -2,7 +2,7 @@
  * Who Dani is, as the home page and the one-page CV (/cv, saved as CV_PDF) both say it. One source, so the site and the PDF never disagree.
  * Lead with his thinking: strategy, architecture, planning and the engineering (Dani, 11 Dec), never with door or ticket chores.
  * What he has done is only what he has built; what he can build for a company is said as an offer, never as past work.
- * Only facts already public, no prices, no private figures.
+ * His own CV (Dani, 11 Dec, the AWS version) is the truth about his experience: nothing beyond it. Only facts already public, no prices, no private figures.
  */
 
 /** The one-page CV as a file, made from /cv (scripts/cv-pdf.mjs). */
@@ -15,7 +15,7 @@ export const me = {
   summary:
     "I turn how a business works into software it can run on: the strategy, the architecture and the code, from the first plan to the day it goes live. Technical lead at Proof of Talk, the summit held inside the Louvre, and the builder of five more products, from a company run by AI agents to marketplaces on the App Store and Google Play.",
   place: "Lebanon, working worldwide",
-  languages: "English, Arabic, French",
+  languages: "Arabic, English, French, German (basic)",
 } as const;
 
 export type Icon = "compass" | "layers" | "building" | "phone" | "growth" | "sparkles" | "bot" | "plug" | "app" | "flow" | "map";
@@ -83,3 +83,74 @@ export const steps: { title: string; body: string }[] = [
 
 /** The tools, in one line. */
 export const stack = "TypeScript · Next.js · React · React Native · Node.js · Postgres · Supabase · Claude · Stripe · Vercel";
+
+/** His experience, newest first, from his own CV: the one-page CV's main column. */
+export const experience: { role: string; org: string; when: string; where: string; points: string[] }[] = [
+  {
+    role: "Technical Lead, Web & Platform",
+    org: "Proof of Talk",
+    when: "Apr 2026 – Present",
+    where: "Remote · invitation-only executive summit at the Louvre, Paris and Abu Dhabi",
+    points: [
+      "Sole owner of the company's technology: strategy, architecture, development, database, hosting, deployments and SEO.",
+      "Designed one platform that brought speaker invitations, applications, attendees and sponsors together, replacing scattered outside tools; its CRM runs automations the team writes in plain sentences.",
+      "Planned and led the move off a 50-plugin WordPress site to custom Next.js and Supabase: built in parallel, 42 redirects, one DNS switch, no URL lost.",
+      "Now designing the company's internal system for seven departments, and a community app for attendees.",
+    ],
+  },
+  {
+    role: "Founder & Lead Engineer",
+    org: "Furrsati",
+    when: "2024 – Present",
+    where: "Freelance marketplace for Lebanon and MENA · live on the App Store, Google Play and the web",
+    points: [
+      "Designed and built the whole platform solo for iOS, Android and web, in English, French and Arabic.",
+      "Milestone escrow that splits to the cent, with payouts through OMT, Whish, crypto and Stripe; payment events fire only after the database commits.",
+      "Claude-powered matching behind a circuit breaker, retries and per-call cost logging; a 73-page admin; 700+ freelancers signed up before launch.",
+    ],
+  },
+  {
+    role: "Creator",
+    org: "HQ, multi-agent AI platform",
+    when: "2026 – Present",
+    where: "Own product · a self-hosted control room for AI agents",
+    points: [
+      "Orchestrates Claude and Codex agents across five projects, with a crash-safe task queue, scheduled runs, shared memory and a supervisor agent that escalates only what needs a person.",
+      "Runs SEO, site health and social content on its own; its Creative Studio learns a brand's look and tone and makes reels.",
+    ],
+  },
+  {
+    role: "Freelance Full-Stack Engineer",
+    org: "Client projects",
+    when: "2024 – Present",
+    where: "Remote, worldwide",
+    points: [
+      "Collabfront: creator and brand marketplace with escrow, subscriptions and a fully right-to-left Arabic interface, live on the App Store.",
+      "Yalla Trivia: an AI pipeline that drafts, de-duplicates by meaning and fact-checks with two model families: 7,516 human-approved questions in 3 languages.",
+      "NRG Tools: bilingual store, brand site and an ERP dashboard for sales, P&L, VAT and stock, kept in sync with their own database.",
+      "Also: Altamira Village's booking engine in Caracas, e-commerce for Autre Paris, and a delivery app in Kano, Nigeria.",
+    ],
+  },
+  {
+    role: "Founder",
+    org: "Glide",
+    when: "Nov 2026 – Present",
+    where: "Creative agency for motion-graphics videos and animated websites, powered by HQ's Creative Studio",
+    points: [],
+  },
+];
+
+export const education: { what: string; where: string; when: string }[] = [
+  { what: "BSc Information Technology Management", where: "Lebanese American University (LAU)", when: "2025" },
+  { what: "Lebanese Baccalaureate", where: "Deutsche Schule Beirut", when: "2021" },
+];
+
+export const award = { what: "Winner, FMIC Pitch Competition", body: "LAU's Fouad Makhzoumi Innovation Center, for Furrsati" };
+
+/** Skills, grouped as his CV groups them. */
+export const skills: { group: string; items: string }[] = [
+  { group: "AI", items: "Multi-agent orchestration, supervisor agents, agent memory, LLM reliability (circuit breakers, retries, cost tracking), AI fact-checking, Claude, Codex" },
+  { group: "Engineering", items: "TypeScript, React, Next.js, React Native, Expo, Node.js, Fastify, PostgreSQL, Prisma, Drizzle, Supabase, Redis, Stripe" },
+  { group: "Delivery", items: "Vercel, DNS, zero-downtime migrations, App Store and Google Play releases, Git" },
+  { group: "Business", items: "Product strategy, planning, go-to-market, pitching" },
+];

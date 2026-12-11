@@ -5,7 +5,7 @@ import Footer from "@/components/Footer";
 import Logo from "@/components/Logo";
 import Nav from "@/components/Nav";
 import { cases, statusCopy, type Case } from "@/lib/cases";
-import { CV_PDF, me, now, offers, stack, steps, type Icon as IconName, type Item } from "@/lib/cv";
+import { award, CV_PDF, education, me, now, offers, stack, steps, type Icon as IconName, type Item } from "@/lib/cv";
 import { contact, siteUrl } from "@/lib/site";
 
 const wrap = "mx-auto w-full max-w-[1120px] px-[max(1.25rem,env(safe-area-inset-left))] md:px-8";
@@ -53,7 +53,7 @@ const numbers: { n: string; what: string }[] = [
   { n: String(cases.length), what: "products shipped, end to end" },
   { n: String(live), what: "live in public hands today" },
   { n: "2", what: "summits at the Louvre, Paris and Abu Dhabi" },
-  { n: "3", what: "languages: English, Arabic, French" },
+  { n: "4", what: "languages: Arabic, English, French, German" },
 ];
 
 const jsonLd = {
@@ -142,7 +142,7 @@ export default function Home() {
               />
               <div aria-hidden="true" className="absolute inset-0 bg-[linear-gradient(180deg,rgba(0,0,0,0)_40%,rgba(0,0,0,.78)_100%)]" />
               <div className="absolute inset-x-0 bottom-0 p-6 text-white md:p-10">
-                <p className="text-[13px] font-semibold uppercase tracking-[0.1em] text-white/75">Now · {now.where}</p>
+                <p className="text-[13px] font-semibold uppercase tracking-[0.1em] text-white/75">Since April 2026 · {now.where}</p>
                 <h2 id="now-title" className="display mt-2 text-[clamp(2rem,5vw,3.6rem)] font-semibold">
                   {now.role}, {now.company}
                 </h2>
@@ -216,6 +216,25 @@ export default function Home() {
               </li>
             ))}
           </ol>
+        </section>
+
+        {/* Education and recognition */}
+        <section aria-labelledby="edu-title" className={`${wrap} pb-24 md:pb-32`}>
+          <p id="edu-title" className={`${label} reveal`}>Education and recognition</p>
+          <ul className="reveal mt-6 grid gap-4 md:grid-cols-3">
+            <li className="rounded-[24px] border border-line bg-card p-6">
+              <p className="text-[13px] font-semibold text-[#d9363e]">Award</p>
+              <p className="mt-2 text-[17px] font-semibold tracking-[-0.015em]">{award.what}</p>
+              <p className="mt-1 text-[15px] leading-[1.5] text-text-2">{award.body}</p>
+            </li>
+            {education.map((e) => (
+              <li key={e.what} className="rounded-[24px] border border-line bg-card p-6">
+                <p className="text-[13px] font-semibold tabular-nums text-text-3">{e.when}</p>
+                <p className="mt-2 text-[17px] font-semibold tracking-[-0.015em]">{e.what}</p>
+                <p className="mt-1 text-[15px] leading-[1.5] text-text-2">{e.where}</p>
+              </li>
+            ))}
+          </ul>
         </section>
 
         {/* Contact */}
