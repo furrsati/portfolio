@@ -52,7 +52,7 @@ export const now = {
     {
       icon: "growth",
       title: "Growth that runs itself",
-      body: "Search visibility grown by a daily SEO routine, and scheduled jobs that publish content and send every follow-up on their own.",
+      body: "A daily SEO routine, tracking of how ChatGPT, Claude and Gemini describe the summit, and scheduled jobs that publish and follow up on their own.",
     },
     {
       icon: "sparkles",
