@@ -4,27 +4,37 @@ import ContactLinks from "@/components/ContactLinks";
 import Footer from "@/components/Footer";
 import Logo from "@/components/Logo";
 import Nav from "@/components/Nav";
-import { cases, statusCopy } from "@/lib/cases";
+import { cases, statusCopy, type Case } from "@/lib/cases";
 import { CV_PDF, me, now, skills, type SystemIcon } from "@/lib/cv";
 import { contact, siteUrl } from "@/lib/site";
 
-const wrap = "mx-auto w-full max-w-[1080px] px-[max(1.25rem,env(safe-area-inset-left))] md:px-8";
+const wrap = "mx-auto w-full max-w-[1120px] px-[max(1.25rem,env(safe-area-inset-left))] md:px-8";
 const label = "text-[13px] font-semibold uppercase tracking-[0.08em] text-text-3";
-const h2 = "display mt-3 text-[clamp(1.9rem,4vw,2.75rem)] font-semibold";
+const h2 = "display mt-3 text-[clamp(2rem,4.4vw,3.1rem)] font-semibold";
 
-const icons: Record<SystemIcon, typeof Ticket> = {
-  ticket: Ticket,
-  scan: ScanLine,
-  printer: Printer,
-  layout: LayoutDashboard,
-  users: Users,
-  globe: Globe,
-  workflow: Workflow,
-  sparkles: Sparkles,
+/** Each system's icon, on an iOS system colour. */
+const icons: Record<SystemIcon, { Icon: typeof Ticket; color: string }> = {
+  ticket: { Icon: Ticket, color: "#FF9500" },
+  scan: { Icon: ScanLine, color: "#007AFF" },
+  printer: { Icon: Printer, color: "#34C759" },
+  layout: { Icon: LayoutDashboard, color: "#5856D6" },
+  users: { Icon: Users, color: "#FF2D55" },
+  globe: { Icon: Globe, color: "#30B0C7" },
+  workflow: { Icon: Workflow, color: "#AF52DE" },
+  sparkles: { Icon: Sparkles, color: "#FFCC00" },
 };
 
 const pot = cases.find((c) => c.id === "proof-of-talk")!;
 const others = cases.filter((c) => c.id !== "proof-of-talk");
+const live = cases.filter((c) => c.status === "Live").length;
+
+/** Only numbers already public. */
+const numbers: { n: string; what: string }[] = [
+  { n: String(cases.length), what: "products shipped, end to end" },
+  { n: String(live), what: "live in public hands today" },
+  { n: "2", what: "summits at the Louvre, Paris and Abu Dhabi" },
+  { n: "3", what: "languages: English, Arabic, French" },
+];
 
 const jsonLd = {
   "@context": "https://schema.org",
@@ -46,158 +56,143 @@ export default function Home() {
 
       <main id="top">
         {/* Who */}
-        <section aria-labelledby="hero-title" className={`${wrap} pb-16 pt-[calc(7.5rem+env(safe-area-inset-top))] md:pb-24 md:pt-40`}>
-          <p className="rise text-[15px] font-medium text-text-3">
-            {me.name} · {me.title}
-          </p>
-          <h1 id="hero-title" className="display rise mt-4 max-w-[18ch] text-[clamp(2.5rem,6.6vw,4.9rem)] font-semibold [animation-delay:60ms]">
-            {me.line}
-          </h1>
-          <p className="rise mt-6 max-w-[60ch] text-[clamp(1.05rem,1.5vw,1.25rem)] leading-[1.55] text-text-2 [animation-delay:120ms] [text-wrap:pretty]">
-            {me.summary}
-          </p>
-          <div className="no-print rise mt-8 flex flex-wrap gap-3 [animation-delay:180ms]">
-            <a
-              href={CV_PDF}
-              download
-              className="inline-flex h-12 items-center gap-2 rounded-full bg-text px-6 text-[16px] font-medium text-paper transition-opacity hover:opacity-90 active:opacity-80"
-            >
-              <Download className="h-4 w-4" strokeWidth={2} aria-hidden="true" />
-              Download CV
-            </a>
-            <a
-              href="#contact"
-              className="inline-flex h-12 items-center rounded-full border border-line-strong bg-card px-6 text-[16px] font-medium text-text transition-colors hover:bg-black/[0.03] active:bg-black/[0.05]"
-            >
-              Get in touch
-            </a>
+        <section aria-labelledby="hero-title" className="relative overflow-hidden">
+          <div
+            aria-hidden="true"
+            className="pointer-events-none absolute inset-0"
+            style={{
+              background:
+                "radial-gradient(42% 50% at 88% 12%, rgba(255,149,0,.13), transparent 70%), radial-gradient(38% 46% at 70% 0%, rgba(255,45,85,.08), transparent 70%), radial-gradient(40% 50% at 100% 60%, rgba(88,86,214,.08), transparent 70%)",
+            }}
+          />
+          <div className={`${wrap} relative pb-16 pt-[calc(7.5rem+env(safe-area-inset-top))] md:pb-24 md:pt-40`}>
+            <p className="rise inline-flex items-center gap-2 rounded-full border border-line bg-card/80 py-1.5 pl-1.5 pr-3.5 text-[14px] font-medium text-text-2 backdrop-blur">
+              <Logo src={pot.logo} name="" size={22} />
+              {now.role} at {now.company}
+            </p>
+            <h1 id="hero-title" className="display rise mt-6 max-w-[17ch] text-[clamp(2.7rem,7.4vw,5.6rem)] font-semibold [animation-delay:60ms]">
+              I build the systems companies run on, and put AI into{" "}
+              <span className="bg-[linear-gradient(100deg,#FF9500_0%,#FF2D55_45%,#5856D6_100%)] bg-clip-text text-transparent">every workflow.</span>
+            </h1>
+            <p className="rise mt-7 max-w-[60ch] text-[clamp(1.05rem,1.5vw,1.25rem)] leading-[1.55] text-text-2 [animation-delay:120ms] [text-wrap:pretty]">
+              {me.summary}
+            </p>
+            <div className="no-print rise mt-9 flex flex-wrap gap-3 [animation-delay:180ms]">
+              <a
+                href={CV_PDF}
+                download
+                className="inline-flex h-12 items-center gap-2 rounded-full bg-text px-6 text-[16px] font-medium text-paper shadow-[0_8px_24px_-10px_rgba(0,0,0,.5)] transition-transform hover:-translate-y-px active:translate-y-0"
+              >
+                <Download className="h-4 w-4" strokeWidth={2} aria-hidden="true" />
+                Download CV
+              </a>
+              <a
+                href="#contact"
+                className="inline-flex h-12 items-center rounded-full border border-line-strong bg-card px-6 text-[16px] font-medium text-text transition-colors hover:bg-black/[0.03] active:bg-black/[0.05]"
+              >
+                Get in touch
+              </a>
+            </div>
+
+            <dl className="rise mt-14 grid grid-cols-2 gap-px overflow-hidden rounded-[22px] border border-line bg-line md:grid-cols-4 [animation-delay:240ms]">
+              {numbers.map((x) => (
+                <div key={x.what} className="bg-card/90 p-5 md:p-6">
+                  <dt className="sr-only">{x.what}</dt>
+                  <dd>
+                    <span className="block text-[clamp(2rem,4vw,2.75rem)] font-semibold leading-none tracking-[-0.04em]">{x.n}</span>
+                    <span className="mt-2 block text-[14px] leading-[1.4] text-text-3">{x.what}</span>
+                  </dd>
+                </div>
+              ))}
+            </dl>
           </div>
-          <dl className="rise mt-12 grid grid-cols-1 gap-x-10 gap-y-4 border-t border-line pt-6 text-[15px] sm:grid-cols-3 [animation-delay:240ms]">
-            <div>
-              <dt className="text-text-3">Now</dt>
-              <dd className="mt-0.5 text-text">
-                {now.role}, {now.company}
-              </dd>
-            </div>
-            <div>
-              <dt className="text-text-3">Based</dt>
-              <dd className="mt-0.5 text-text">{me.place}</dd>
-            </div>
-            <div>
-              <dt className="text-text-3">Languages</dt>
-              <dd className="mt-0.5 text-text">{me.languages}</dd>
-            </div>
-          </dl>
         </section>
 
         {/* Now: Proof of Talk */}
-        <section id="now" aria-labelledby="now-title" className={`${wrap} pb-20 md:pb-28`}>
-          <article className="reveal overflow-hidden rounded-[28px] border border-line bg-card shadow-[0_1px_2px_rgba(0,0,0,.04),0_12px_40px_-16px_rgba(0,0,0,.12)]">
-            <div className="relative aspect-[16/7] w-full bg-sunk">
+        <section id="now" aria-labelledby="now-title" className={`${wrap} pb-24 md:pb-32`}>
+          <article className="reveal overflow-hidden rounded-[32px] border border-line bg-card shadow-[0_1px_2px_rgba(0,0,0,.04),0_24px_60px_-28px_rgba(0,0,0,.25)]">
+            <div className="relative aspect-[4/3] w-full overflow-hidden sm:aspect-[16/9] lg:aspect-[16/8]">
               <Image
                 src={pot.film?.poster ?? pot.media.shots[0].src}
-                alt="The Louvre pyramid at sunset, on the Proof of Talk site"
+                alt="The Louvre pyramid at sunset"
                 fill
                 priority
-                sizes="(min-width: 1080px) 1016px, 100vw"
-                className="object-cover"
+                sizes="(min-width: 1120px) 1056px, 100vw"
+                className="scale-[1.14] object-cover object-[50%_45%]"
               />
-            </div>
-            <div className="p-6 md:p-10">
-              <div className="flex flex-wrap items-center gap-x-4 gap-y-3">
-                <Logo src={pot.logo} name={pot.name} size={44} />
-                <div className="min-w-0">
-                  <p className={label}>Now · {now.where}</p>
-                  <h2 id="now-title" className="mt-1 text-[clamp(1.5rem,3vw,2rem)] font-semibold tracking-[-0.025em]">
-                    {now.role}, {now.company}
-                  </h2>
-                </div>
-                <a
-                  href={now.link.href}
-                  target="_blank"
-                  rel="noreferrer"
-                  className="ml-auto inline-flex h-10 items-center gap-1.5 rounded-full border border-line px-4 text-[14px] text-text-2 transition-colors hover:text-text"
-                >
-                  {now.link.label}
-                  <ArrowUpRight className="h-3.5 w-3.5" strokeWidth={2} aria-hidden="true" />
-                </a>
+              <div aria-hidden="true" className="absolute inset-0 bg-[linear-gradient(180deg,rgba(0,0,0,0)_40%,rgba(0,0,0,.78)_100%)]" />
+              <div className="absolute inset-x-0 bottom-0 p-6 text-white md:p-10">
+                <p className="text-[13px] font-semibold uppercase tracking-[0.1em] text-white/75">Now · {now.where}</p>
+                <h2 id="now-title" className="display mt-2 text-[clamp(2rem,5vw,3.6rem)] font-semibold">
+                  {now.role}, {now.company}
+                </h2>
               </div>
-              <p className="mt-6 max-w-[62ch] text-[17px] leading-[1.6] text-text-2 [text-wrap:pretty]">{now.intro}</p>
+            </div>
 
-              <ul className="mt-8 grid gap-px overflow-hidden rounded-[20px] border border-line bg-line sm:grid-cols-2 lg:grid-cols-3">
+            <div className="p-5 md:p-8">
+              <p className="mb-6 max-w-[64ch] px-1 pt-1 text-[clamp(1.05rem,1.5vw,1.2rem)] leading-[1.55] text-text [text-wrap:pretty]">{now.intro}</p>
+              <ul className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
                 {now.systems.map((s) => {
-                  const Icon = icons[s.icon];
+                  const { Icon, color } = icons[s.icon];
                   return (
-                    <li key={s.title} className="bg-card p-5 md:p-6">
-                      <span className="inline-flex h-9 w-9 items-center justify-center rounded-[10px] bg-sunk text-accent">
-                        <Icon className="h-[18px] w-[18px]" strokeWidth={1.9} aria-hidden="true" />
+                    <li key={s.title} className="rounded-[22px] bg-sunk/70 p-5 md:p-6">
+                      <span
+                        className="inline-flex h-11 w-11 items-center justify-center rounded-[12px] text-white shadow-[inset_0_1px_0_rgba(255,255,255,.25)]"
+                        style={{ background: `linear-gradient(180deg, ${color}E6, ${color})` }}
+                      >
+                        <Icon className="h-[21px] w-[21px]" strokeWidth={2} aria-hidden="true" />
                       </span>
-                      <h3 className="mt-4 text-[16px] font-semibold tracking-[-0.01em]">{s.title}</h3>
+                      <h3 className="mt-4 text-[17px] font-semibold tracking-[-0.015em]">{s.title}</h3>
                       <p className="mt-1.5 text-[15px] leading-[1.55] text-text-2 [text-wrap:pretty]">{s.body}</p>
                     </li>
                   );
                 })}
               </ul>
+              <div className="mt-6 flex flex-wrap items-center justify-between gap-3 px-1">
+                <p className="text-[14px] text-text-3">{pot.stack.join(" · ")}</p>
+                <a
+                  href={now.link.href}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="inline-flex h-10 items-center gap-1.5 rounded-full border border-line px-4 text-[14px] text-text-2 transition-colors hover:text-text"
+                >
+                  {now.link.label}
+                  <ArrowUpRight className="h-3.5 w-3.5" strokeWidth={2} aria-hidden="true" />
+                </a>
+              </div>
             </div>
           </article>
         </section>
 
-        {/* Before: everything else he shipped */}
-        <section id="work" aria-labelledby="work-title" className={`${wrap} pb-20 md:pb-28`}>
+        {/* Everything else he shipped */}
+        <section id="work" aria-labelledby="work-title" className={`${wrap} pb-24 md:pb-32`}>
           <p className={`${label} reveal`}>Also built</p>
-          <h2 id="work-title" className={`${h2} reveal`}>
-            {others.length} more products, end to end.
+          <h2 id="work-title" className={`${h2} reveal max-w-[20ch]`}>
+            {others.length} more products, from the first line to launch.
           </h2>
-          <ul className="reveal mt-8 divide-y divide-line overflow-hidden rounded-[24px] border border-line bg-card">
-            {others.map((c) => {
-              const link = c.links[0];
-              return (
-                <li key={c.id} className="flex gap-4 p-5 md:gap-6 md:p-6">
-                  <Logo src={c.logo} name={c.name} size={48} className="mt-0.5" />
-                  <div className="min-w-0 flex-1">
-                    <div className="flex flex-wrap items-baseline gap-x-3 gap-y-1">
-                      <h3 className="text-[17px] font-semibold tracking-[-0.015em]">{c.name}</h3>
-                      <p className="text-[14px] text-text-3">
-                        {c.credit} · {c.platforms} · <span title={statusCopy[c.status]}>{c.status}</span>
-                      </p>
-                    </div>
-                    <p className="mt-1.5 text-[15px] leading-[1.55] text-text [text-wrap:pretty]">{c.headline}</p>
-                    <p className="mt-1 text-[14px] leading-[1.5] text-text-3">{c.role}</p>
-                  </div>
-                  {link && (
-                    <a
-                      href={link.href}
-                      target="_blank"
-                      rel="noreferrer"
-                      aria-label={`${c.name}: ${link.label}`}
-                      className="no-print hidden h-10 shrink-0 items-center gap-1.5 self-center rounded-full border border-line px-4 text-[14px] text-text-2 transition-colors hover:text-text sm:inline-flex"
-                    >
-                      {link.label}
-                      <ArrowUpRight className="h-3.5 w-3.5" strokeWidth={2} aria-hidden="true" />
-                    </a>
-                  )}
-                </li>
-              );
-            })}
+          <ul className="mt-10 grid gap-5 md:grid-cols-2">
+            {others.map((c, i) => (
+              <li key={c.id} className={`reveal ${i === 0 ? "md:col-span-2" : ""}`} style={{ ["--delay" as string]: `${(i % 2) * 80}ms` }}>
+                <WorkCard c={c} wide={i === 0} />
+              </li>
+            ))}
           </ul>
         </section>
 
         {/* What he works with */}
-        <section aria-labelledby="skills-title" className={`${wrap} pb-20 md:pb-28`}>
+        <section aria-labelledby="skills-title" className={`${wrap} pb-24 md:pb-32`}>
           <p className={`${label} reveal`}>What I bring</p>
-          <h2 id="skills-title" className={`${h2} reveal`}>
+          <h2 id="skills-title" className={`${h2} reveal max-w-[20ch]`}>
             From the first idea to the system people use every day.
           </h2>
-          <div className="reveal mt-8 grid gap-4 md:grid-cols-3">
-            {skills.map((g) => (
-              <div key={g.group} className="rounded-[24px] border border-line bg-card p-6">
-                <h3 className="text-[16px] font-semibold tracking-[-0.01em]">{g.group}</h3>
-                <ul className="mt-3 space-y-2 text-[15px] leading-[1.5] text-text-2">
-                  {g.items.map((i) => (
-                    <li key={i} className="flex gap-2.5">
-                      <span aria-hidden="true" className="mt-[0.6em] h-1 w-1 shrink-0 rounded-full bg-accent" />
-                      {i}
-                    </li>
+          <div className="reveal mt-10 grid gap-4 md:grid-cols-3">
+            {skills.map((g, i) => (
+              <div key={g.group} className="rounded-[24px] border border-line bg-card p-6 md:p-7">
+                <span aria-hidden="true" className="block h-1.5 w-10 rounded-full" style={{ background: ["#FF9500", "#007AFF", "#34C759"][i % 3] }} />
+                <h3 className="mt-5 text-[17px] font-semibold tracking-[-0.015em]">{g.group}</h3>
+                <ul className="mt-3 space-y-2.5 text-[15px] leading-[1.5] text-text-2">
+                  {g.items.map((item) => (
+                    <li key={item}>{item}</li>
                   ))}
                 </ul>
               </div>
@@ -207,15 +202,22 @@ export default function Home() {
 
         {/* Contact */}
         <section id="contact" aria-labelledby="contact-title" className={`${wrap} pb-24 md:pb-32`}>
-          <div className="reveal rounded-[28px] bg-text p-8 text-paper md:p-12">
-            <h2 id="contact-title" className="display text-[clamp(2rem,4.6vw,3.25rem)] font-semibold">
-              Let’s build what your company runs on.
-            </h2>
-            <p className="mt-4 max-w-[48ch] text-[17px] leading-[1.55] text-paper/70">
-              A contract or a role, remote or on site. I reply in English, Arabic or French.
-            </p>
-            <div className="mt-8 [&_a]:border-white/15 [&_a]:bg-white/[0.06] [&_a]:text-paper [&_button]:border-white/25 [&_button]:bg-white/10 [&_button]:text-paper">
-              <ContactLinks />
+          <div className="reveal relative overflow-hidden rounded-[32px] bg-[#111113] p-8 text-paper md:p-14">
+            <div
+              aria-hidden="true"
+              className="pointer-events-none absolute inset-0"
+              style={{ background: "radial-gradient(50% 80% at 100% 0%, rgba(255,149,0,.22), transparent 70%), radial-gradient(40% 70% at 85% 100%, rgba(88,86,214,.22), transparent 70%)" }}
+            />
+            <div className="relative">
+              <h2 id="contact-title" className="display max-w-[16ch] text-[clamp(2.2rem,5.4vw,4rem)] font-semibold">
+                Let’s build what your company runs on.
+              </h2>
+              <p className="mt-5 max-w-[48ch] text-[17px] leading-[1.55] text-paper/70">
+                A contract or a role, remote or on site. I reply in English, Arabic or French.
+              </p>
+              <div className="mt-9 [&_a]:border-white/15 [&_a]:bg-white/[0.06] [&_a]:text-paper [&_button]:border-white/25 [&_button]:bg-white/10 [&_button]:text-paper">
+                <ContactLinks />
+              </div>
             </div>
           </div>
         </section>
@@ -225,5 +227,70 @@ export default function Home() {
       {/* Structured data: static, built from our own constants. */}
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
     </>
+  );
+}
+
+/** One product: its picture (HQ shows its own mark), name, what it is and where to see it. */
+function WorkCard({ c, wide }: { c: Case; wide: boolean }) {
+  const shot = c.media.shots[0];
+  const link = c.links[0];
+  return (
+    <article className="group flex h-full flex-col overflow-hidden rounded-[28px] border border-line bg-card shadow-[0_1px_2px_rgba(0,0,0,.03)] transition-shadow hover:shadow-[0_20px_50px_-28px_rgba(0,0,0,.3)]">
+      <div className={`relative w-full overflow-hidden ${wide ? "aspect-[16/9] md:aspect-[21/8]" : "aspect-[16/10]"}`} style={{ background: c.accent }}>
+        {c.id === "hq" ? (
+          <div className="absolute inset-0 flex items-center justify-center bg-[radial-gradient(60%_90%_at_50%_50%,#2a2523,#121011)]">
+            <div aria-hidden="true" className="absolute h-[70%] w-[50%] rounded-full bg-[conic-gradient(from_0deg,#FF6B4A,#C27FE8,#2BB5C8,#34C759,#FF6B4A)] opacity-30 blur-3xl" />
+            <Logo src={c.logo} name={c.name} size={wide ? 132 : 104} className="relative shadow-[0_20px_60px_-10px_rgba(0,0,0,.6)]" />
+          </div>
+        ) : c.media.kind === "phone" ? (
+          <div className="absolute left-1/2 top-[12%] w-[40%] max-w-[240px] -translate-x-1/2 overflow-hidden rounded-[22px] shadow-[0_30px_60px_-20px_rgba(0,0,0,.45)] ring-1 ring-black/10 transition-transform duration-700 ease-[cubic-bezier(.22,1,.36,1)] group-hover:-translate-y-1.5">
+            <Image src={shot.src} alt={shot.alt} width={shot.width} height={shot.height} sizes="240px" className="block h-auto w-full" />
+          </div>
+        ) : (
+          <Image
+            src={shot.src}
+            alt={shot.alt}
+            fill
+            sizes={wide ? "(min-width: 1120px) 1056px, 100vw" : "(min-width: 768px) 528px, 100vw"}
+            className="object-cover object-top transition-transform duration-700 ease-[cubic-bezier(.22,1,.36,1)] group-hover:scale-[1.02]"
+          />
+        )}
+      </div>
+      <div className="flex flex-1 flex-col p-6 md:p-7">
+        <div className="flex items-center gap-3">
+          <Logo src={c.logo} name="" size={36} />
+          <div className="min-w-0">
+            <h3 className="text-[18px] font-semibold leading-tight tracking-[-0.02em]">{c.name}</h3>
+            <p className="text-[13px] text-text-3">
+              {c.credit} · {c.platforms}
+            </p>
+          </div>
+          <span
+            title={statusCopy[c.status]}
+            className={`ml-auto shrink-0 rounded-full px-2.5 py-1 text-[12px] font-medium ${c.status === "Live" ? "bg-[#34C759]/12 text-[#1f8a3e]" : "bg-sunk text-text-2"}`}
+          >
+            {c.status}
+          </span>
+        </div>
+        <p className="mt-4 text-[16px] leading-[1.5] text-text [text-wrap:pretty]">{c.headline}</p>
+        <p className="mt-2 text-[14px] leading-[1.5] text-text-3">{c.role}</p>
+        <div className="mt-auto flex flex-wrap items-center gap-2 pt-5">
+          {link ? (
+            <a
+              href={link.href}
+              target="_blank"
+              rel="noreferrer"
+              aria-label={`${c.name}: ${link.label}`}
+              className="inline-flex h-9 items-center gap-1.5 rounded-full border border-line px-3.5 text-[14px] text-text-2 transition-colors hover:text-text"
+            >
+              {link.label}
+              <ArrowUpRight className="h-3.5 w-3.5" strokeWidth={2} aria-hidden="true" />
+            </a>
+          ) : (
+            c.note && <span className="text-[14px] text-text-3">{c.note}</span>
+          )}
+        </div>
+      </div>
+    </article>
   );
 }

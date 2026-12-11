@@ -13,7 +13,7 @@ export const metadata: Metadata = {
 };
 
 const others = cases.filter((c) => c.id !== "proof-of-talk");
-const head = "text-[8.5pt] font-semibold uppercase tracking-[0.09em] text-[#a8813f]";
+const head = "text-[8.5pt] font-semibold uppercase tracking-[0.09em] text-[#d9363e]";
 const bare = (u: string) => u.replace(/^https?:\/\/(www\.)?/, "");
 
 export default function Cv() {
@@ -21,6 +21,7 @@ export default function Cv() {
     <div className="flex min-h-screen justify-center bg-sunk py-10 print:block print:bg-white print:py-0">
       <style>{`@page { size: A4; margin: 0 } @media print { html, body { background: #fff } }`}</style>
       <article className="flex h-[297mm] w-[210mm] flex-col bg-white px-[15mm] py-[13mm] text-[9pt] leading-[1.42] text-[#1d1d1f] shadow-[0_10px_40px_-12px_rgba(0,0,0,.18)] print:shadow-none">
+        <div aria-hidden="true" className="-mx-[15mm] -mt-[13mm] mb-[9mm] h-[2mm] bg-[linear-gradient(90deg,#FF9500,#FF2D55,#5856D6)]" />
         <header className="flex items-end justify-between gap-6 border-b border-black/10 pb-[5mm]">
           <div>
             <h1 className="text-[26pt] font-semibold leading-none tracking-[-0.03em]">{me.name}</h1>

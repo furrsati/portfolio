@@ -225,38 +225,6 @@ export const cases: Case[] = [
     media: { kind: "web", shots: [web("/work/altamira-1.jpg", "The Altamira Village website")] },
     links: [],
   },
-  {
-    id: "newsgate",
-    name: "NewsGate",
-    nameAr: "نيوز غيت",
-    credit: "Client work",
-    status: "Store-ready",
-    platforms: "iOS and Android",
-    role: "Apps, Arabic and release",
-    headline: "An Arabic news app that stays fast on bad networks and a worse API.",
-    challenge:
-      "A Lebanese news outlet had a website and an API it doesn't control: broken rows, dates without time zones and pagination that drifts.",
-    built:
-      "A native Arabic reader, right to left throughout, with a breaking-news ticker, sections, video and the live stream, offline bookmarks and breaking-news alerts. Every API row is checked on its own.",
-    result: "Store-ready: a 17.6 MB Android release, down from 45 MB, and about 308 tests, some run against the live API.",
-    highlights: [
-      { title: "Bad data can't blank a screen", body: "A broken story is dropped on its own; the feed stays whole." },
-      { title: "Arabic done right", body: "Beirut time, Levantine month names and hand-written plural rules." },
-      { title: "Works offline", body: "Saved stories and the feed stay readable with no connection." },
-    ],
-    did: ["iOS & Android", "Arabic & RTL", "API integration", "Release"],
-    stack: ["Expo", "React Native", "TanStack Query", "Zod", "Firebase", "TypeScript"],
-    accent: "#FFBF3F",
-    logo: "/logos/newsgate.png",
-    media: {
-      kind: "phone",
-      shots: [
-        phone("/work/newsgate-2.jpg", "NewsGate on a phone: an Arabic story, right to left", 1161, 2535),
-        phone("/work/newsgate-3.jpg", "NewsGate on a phone: the video player", 1170, 2550),
-      ],
-    },
-    links: [{ label: "newsgate.tv", href: "https://www.newsgate.tv" }],
-  },
 ];
 
 /** Every valid case id, in display order. */

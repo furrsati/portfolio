@@ -11,7 +11,7 @@ export const me = {
   title: "AI systems engineer",
   line: "I build the systems companies run on, and put AI into every workflow.",
   summary:
-    "Technical lead at Proof of Talk, where I build every system the summit runs on: applications and passes, the door, badge printing, the team's internal system and the community app. Alongside it, six more products shipped end to end, from a company run by AI agents to marketplaces live on the App Store and Google Play.",
+    "Technical lead at Proof of Talk, where I build every system the summit runs on: applications and passes, the door, badge printing, the team's internal system and the community app. Alongside it, five more products shipped end to end, from a company run by AI agents to marketplaces live on the App Store and Google Play.",
   place: "Lebanon, working worldwide",
   languages: "English, Arabic, French",
 } as const;
