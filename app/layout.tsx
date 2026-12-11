@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
-import { Bricolage_Grotesque, JetBrains_Mono, Tajawal } from "next/font/google";
+import { Bricolage_Grotesque, Tajawal } from "next/font/google";
+import Reveal from "@/components/Reveal";
 import { siteUrl } from "@/lib/site";
 import "./globals.css";
 
@@ -18,34 +19,39 @@ const tajawal = Tajawal({
   preload: false,
 });
 
-const mono = JetBrains_Mono({
-  variable: "--font-mono-code",
-  subsets: ["latin"],
-  display: "swap",
-  preload: false,
-});
+const title = "Dani Zein · I build AI systems for any company";
+const description =
+  "I build AI systems for any company and put AI into any workflow: agents that do real work, automations your team already uses, and the platform around them. Lebanon, working worldwide.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
-  title: "Dani Zein · I build products end to end",
-  description:
-    "Full-stack developer in Lebanon, working worldwide. Marketplaces, AI systems and Arabic-first apps: seven real products, with live demos of how they work.",
-  openGraph: {
-    title: "Dani Zein · I build products end to end",
-    description:
-      "Marketplaces, AI systems and Arabic-first apps. Seven real products, with live demos of how they work.",
-    type: "website",
-  },
-  twitter: { card: "summary_large_image", title: "Dani Zein · I build products end to end" },
+  title,
+  description,
+  alternates: { canonical: "/" },
+  openGraph: { title, description, type: "website", siteName: "Dani Zein", url: "/" },
+  twitter: { card: "summary_large_image", title, description },
 };
 
-export const viewport: Viewport = { themeColor: "#000000", colorScheme: "dark", viewportFit: "cover", width: "device-width", initialScale: 1 };
+export const viewport: Viewport = {
+  themeColor: "#000000",
+  colorScheme: "dark",
+  viewportFit: "cover",
+  width: "device-width",
+  initialScale: 1,
+};
+
+/** Marks the page as scripted before first paint, so reveal-on-scroll never flashes. */
+const markJs = `document.documentElement.classList.add("js")`;
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="en" className="bg-black">
-      <body className={`${bricolage.variable} ${tajawal.variable} ${mono.variable} antialiased`}>
+    <html lang="en" className={`${bricolage.variable} ${tajawal.variable} bg-black`} suppressHydrationWarning>
+      <head>
+        <script dangerouslySetInnerHTML={{ __html: markJs }} />
+      </head>
+      <body className="antialiased">
         {children}
+        <Reveal />
       </body>
     </html>
   );

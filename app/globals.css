@@ -2,18 +2,21 @@
 
 :root {
   --ink: #000000;
-  --ink-2: #07080a;
+  --ink-2: #0a0b0d;
+  --card: #0d0e11;
   --line: rgba(255, 255, 255, 0.09);
   --line-strong: rgba(255, 255, 255, 0.18);
   --text: #f4f4f2;
   --text-2: #a3a6ad;
-  --text-3: #6d7078;
+  --text-3: #7c7f87;
   --glow: #faa21b;
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 @theme inline {
   --color-ink: var(--ink);
   --color-ink-2: var(--ink-2);
+  --color-card: var(--card);
   --color-line: var(--line);
   --color-line-strong: var(--line-strong);
   --color-text: var(--text);
@@ -21,21 +24,13 @@
   --color-text-3: var(--text-3);
   --font-sans: var(--font-bricolage), ui-sans-serif, system-ui, sans-serif;
   --font-arabic: var(--font-tajawal), var(--font-bricolage), sans-serif;
-  --font-code: var(--font-mono-code), ui-monospace, monospace;
 }
 
 html {
-  position: relative; /* scroll-linked animations measure against this */
   background: #000;
   color-scheme: dark;
-}
-
-html.lenis,
-html.lenis body {
-  height: auto;
-}
-.lenis.lenis-smooth {
-  scroll-behavior: auto !important;
+  -webkit-text-size-adjust: 100%;
+  scroll-padding-top: 5rem;
 }
 
 body {
@@ -46,6 +41,10 @@ body {
   overflow-x: clip;
 }
 
+[lang="ar"] {
+  font-family: var(--font-arabic);
+}
+
 ::selection {
   background: var(--glow);
   color: #000;
@@ -54,93 +53,63 @@ body {
 :focus-visible {
   outline: 2px solid var(--text);
   outline-offset: 3px;
-  border-radius: 4px;
+  border-radius: 6px;
 }
 
-/* Film grain over everything, very quiet */
-.grain::after {
-  content: "";
-  position: fixed;
-  inset: -50%;
-  z-index: 60;
-  pointer-events: none;
-  opacity: 0.045;
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+a,
+button {
+  -webkit-tap-highlight-color: transparent;
 }
 
-/* Spotlight border for bento tiles: --mx/--my set from pointer */
-.spot {
-  position: relative;
-  isolation: isolate;
-}
-.spot::before {
-  content: "";
-  position: absolute;
-  inset: 0;
-  border-radius: inherit;
-  padding: 1px;
-  background: radial-gradient(
-    420px circle at var(--mx, -999px) var(--my, -999px),
-    color-mix(in oklab, var(--tile-glow, #fff) 70%, transparent),
-    transparent 60%
-  );
-  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
-  -webkit-mask-composite: xor;
-  mask-composite: exclude;
-  pointer-events: none;
-  z-index: 2;
-}
-.spot::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  border-radius: inherit;
-  background: radial-gradient(
-    520px circle at var(--mx, -999px) var(--my, -999px),
-    color-mix(in oklab, var(--tile-glow, #fff) 9%, transparent),
-    transparent 55%
-  );
-  pointer-events: none;
-  z-index: -1;
+/* Display type: a touch condensed, tight, balanced. */
+.display {
+  font-variation-settings: "wdth" 82, "opsz" 96;
+  letter-spacing: -0.028em;
+  line-height: 1;
+  text-wrap: balance;
 }
 
-/* One orchestrated entrance: the name rises letter by letter, then the rest. */
-@keyframes rise {
-  from {
-    transform: translateY(0.55em);
+/*
+ * Calm motion. Content is always visible without JavaScript; with it, blocks
+ * marked .reveal fade and rise a few pixels as they come into view. Nothing
+ * moves at all for people who ask for reduced motion.
+ */
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  .rise {
+    animation: rise 900ms var(--ease) both;
+  }
+
+  html.js .reveal {
     opacity: 0;
-    filter: blur(8px);
-  }
-  to {
-    transform: none;
-    opacity: 1;
-    filter: none;
-  }
-}
-@keyframes fadeup {
-  from {
     transform: translateY(14px);
-    opacity: 0;
+    transition:
+      opacity 900ms var(--ease),
+      transform 900ms var(--ease);
+    transition-delay: var(--delay, 0ms);
   }
-  to {
-    transform: none;
+  html.js .reveal.in {
     opacity: 1;
+    transform: none;
   }
-}
-.rise {
-  animation: rise 1.1s cubic-bezier(0.16, 1, 0.3, 1) both;
-}
-.fadeup {
-  animation: fadeup 0.9s cubic-bezier(0.16, 1, 0.3, 1) both;
 }
 
 @media (prefers-reduced-motion: reduce) {
-  *,
-  *::before,
-  *::after {
-    animation-duration: 0.001ms !important;
-    animation-iteration-count: 1 !important;
-    transition-duration: 0.001ms !important;
-    scroll-behavior: auto !important;
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
   }
 }

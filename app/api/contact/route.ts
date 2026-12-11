@@ -22,8 +22,7 @@ export async function POST(request: Request) {
   const name = clean(body.name, 200);
   const email = clean(body.email, 320);
   const message = clean(body.message);
-  const mode = body.mode === "hire" ? "Hiring" : "Project";
-  const budget = clean(body.budget, 50);
+  const mode = body.mode === "hire" ? "Role" : "Project";
 
   if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) || !message) {
     return NextResponse.json({ error: "Email and message are required" }, { status: 400 });
@@ -47,8 +46,8 @@ export async function POST(request: Request) {
       from,
       to: [to],
       reply_to: email,
-      subject: `${mode} brief from ${name || email}`,
-      text: [`${mode} brief`, `Name: ${name}`, `Email: ${email}`, budget && `Budget: ${budget}`, "", message].filter(Boolean).join("\n"),
+      subject: `${mode} enquiry from ${name || email}`,
+      text: [`${mode} enquiry`, `Name: ${name}`, `Email: ${email}`, "", message].filter(Boolean).join("\n"),
     }),
   });
 

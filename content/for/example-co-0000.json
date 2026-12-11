@@ -1,0 +1,12 @@
+{
+  "slug": "example-co-0000",
+  "company": "Example Co",
+  "role": "Head of AI Systems",
+  "intro": "This is a sample page, so you can see what a company receives. Each real page opens with a few lines written for that company: what they are building, and where AI could carry real work for their team.",
+  "why": "One line on why this company, and why now.",
+  "cases": ["proof-of-talk", "hq"],
+  "cv": true,
+  "lang": "en",
+  "made": "2026-12-11",
+  "example": true
+}
