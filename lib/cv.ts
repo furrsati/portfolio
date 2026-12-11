@@ -2,7 +2,7 @@
  * Who Dani is, as the home page and the one-page CV (/cv, saved as CV_PDF) both say it. One source, so the site and the PDF never disagree.
  * Lead with his thinking: strategy, architecture, planning and the engineering (Dani, 11 Dec), never with door or ticket chores.
  * What he has done is only what he has built; what he can build for a company is said as an offer, never as past work.
- * His own CV (Dani, 11 Dec, the AWS version) is the truth about his experience: nothing beyond it. Only facts already public, no prices, no private figures.
+ * His own CV (Dani, 11 Dec, the AWS version) is the truth about his experience, with his own corrections: Furrsati since 2022, freelancing since 2020: nothing beyond it. Only facts already public, no prices, no private figures.
  */
 
 /** The one-page CV as a file, made from /cv (scripts/cv-pdf.mjs). */
@@ -101,7 +101,7 @@ export const experience: { role: string; org: string; when: string; where: strin
   {
     role: "Founder & Lead Engineer",
     org: "Furrsati",
-    when: "2024 – Present",
+    when: "2022 – Present",
     where: "Freelance marketplace for Lebanon and MENA · live on the App Store, Google Play and the web",
     points: [
       "Designed and built the whole platform solo for iOS, Android and web, in English, French and Arabic.",
@@ -122,7 +122,7 @@ export const experience: { role: string; org: string; when: string; where: strin
   {
     role: "Freelance Full-Stack Engineer",
     org: "Client projects",
-    when: "2024 – Present",
+    when: "2020 – Present",
     where: "Remote, worldwide",
     points: [
       "Collabfront: creator and brand marketplace with escrow, subscriptions and a fully right-to-left Arabic interface, live on the App Store.",
