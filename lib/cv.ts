@@ -1,6 +1,8 @@
 /**
  * Who Dani is, as the home page and the one-page CV (/cv, saved as CV_PDF) both say it. One source, so the site and the PDF never disagree.
- * Only facts already public, no prices, no private figures, nothing beyond what he has built.
+ * Lead with his thinking: strategy, architecture, planning and the engineering (Dani, 11 Dec), never with door or ticket chores.
+ * What he has done is only what he has built; what he can build for a company is said as an offer, never as past work.
+ * Only facts already public, no prices, no private figures.
  */
 
 /** The one-page CV as a file, made from /cv (scripts/cv-pdf.mjs). */
@@ -11,59 +13,73 @@ export const me = {
   title: "AI systems engineer",
   line: "I build the systems companies run on, and put AI into every workflow.",
   summary:
-    "Technical lead at Proof of Talk, where I build every system the summit runs on: applications and passes, the door, badge printing, the team's internal system and the community app. Alongside it, five more products shipped end to end, from a company run by AI agents to marketplaces live on the App Store and Google Play.",
+    "I turn how a business works into software it can run on: the strategy, the architecture and the code, from the first plan to the day it goes live. Technical lead at Proof of Talk, the summit held inside the Louvre, and the builder of five more products, from a company run by AI agents to marketplaces on the App Store and Google Play.",
   place: "Lebanon, working worldwide",
   languages: "English, Arabic, French",
 } as const;
 
-export type System = { icon: SystemIcon; title: string; body: string };
-export type SystemIcon = "ticket" | "scan" | "printer" | "layout" | "users" | "globe" | "workflow" | "sparkles";
+export type Icon = "compass" | "layers" | "building" | "phone" | "growth" | "sparkles" | "bot" | "plug" | "app" | "flow" | "map";
+export type Item = { icon: Icon; title: string; body: string };
 
-/** Proof of Talk: the role, and each system he built there. */
+/** Proof of Talk: the role, and what he owns there. */
 export const now = {
   company: "Proof of Talk",
   role: "Technical lead",
   where: "Paris and Abu Dhabi",
   intro:
-    "An invitation-only summit inside the Louvre, in Paris and Abu Dhabi: 2,500 attendees and 120+ speakers in Paris in 2026. I build all of its code, from a guest's application to the badge printed at the door.",
+    "An invitation-only summit inside the Louvre, in Paris and Abu Dhabi: 2,500 attendees and 120+ speakers in Paris in 2026. As technical lead I own its technology: the strategy, the architecture and every line of code.",
   systems: [
     {
-      icon: "ticket",
-      title: "Applications and passes",
-      body: "Guests apply instead of buying a ticket, then get their pass as a QR code, a PDF and in Apple and Google Wallet, with every reminder sent on its own.",
+      icon: "compass",
+      title: "Strategy and architecture",
+      body: "I planned the move from a WordPress site with about 50 plugins to one custom platform, chose the stack, and staged the switch so not one page was lost.",
     },
     {
-      icon: "scan",
-      title: "The door",
-      body: "A phone app the hosts scan passes with: find a guest by name, add a walk-in on the spot, and a practice mode for full rehearsals.",
+      icon: "layers",
+      title: "One platform, end to end",
+      body: "Applications, digital passes, sponsors, speakers and the admin run on one system I designed, from a guest's first click to their arrival on the day.",
     },
     {
-      icon: "printer",
-      title: "Badge printing",
-      body: "A scan prints the guest's badge. A print station I wrote drives the label printers over the network or by USB, since the Louvre has no Wi-Fi for them.",
+      icon: "building",
+      title: "The company's operating system",
+      body: "Designing and building the internal platform the whole team will run on: seven departments, one record of every person and company, sales and invoicing built in.",
     },
     {
-      icon: "layout",
-      title: "The team's internal system",
-      body: "Being built now: one record of every person and company for seven departments, with sales, contracts signed online, invoices, the programme and the pitch competition.",
+      icon: "phone",
+      title: "A product for the community",
+      body: "An app for attendees to plan their days, meet the right people and keep their pass with them, designed as a product of its own.",
     },
     {
-      icon: "users",
-      title: "The community app",
-      body: "An app guests add to their home screen: their pass even offline, the agenda, people to meet, meetings and chat, with Face ID sign-in.",
+      icon: "growth",
+      title: "Growth that runs itself",
+      body: "Search visibility grown by a daily SEO routine, and scheduled jobs that publish content and send every follow-up on their own.",
     },
     {
-      icon: "globe",
-      title: "Website, SEO and automations",
-      body: "Moved off WordPress with every URL kept, then grown on Google, with scheduled jobs that send follow-ups, passes and content, and an AI assistant in the admin.",
+      icon: "sparkles",
+      title: "AI where it pays",
+      body: "An AI assistant inside the team's admin, with a monthly spending cap, so AI helps every day without surprise costs.",
     },
-  ] as System[],
+  ] as Item[],
   link: { label: "proofoftalk.io", href: "https://proofoftalk.io" },
 };
 
-/** What he works with, in groups a hiring manager scans. */
-export const skills: { group: string; items: string[] }[] = [
-  { group: "AI systems", items: ["Agents that plan, build and review", "LLM pipelines that check themselves", "Claude in production, with cost caps", "Automations in plain sentences"] },
-  { group: "Product engineering", items: ["Next.js, React, TypeScript", "React Native and Expo", "Node.js, Postgres, Supabase", "Payments, realtime, admin"] },
-  { group: "Running it", items: ["Zero-downtime migrations", "SEO and site speed", "Door scanning and label printers", "Arabic and right-to-left"] },
+/** What he can build for a company: offers, not claims of past work. */
+export const offers: Item[] = [
+  { icon: "bot", title: "AI agents for your operations", body: "Agents that take on real work, like research, drafting, triage and follow-ups, with a person approving what matters." },
+  { icon: "plug", title: "AI inside the tools you use", body: "AI connected to your CRM, inbox, documents and data, so routine work runs on its own." },
+  { icon: "building", title: "Internal systems", body: "The one place your team works from: clients, sales, contracts, invoicing, scheduling and reporting." },
+  { icon: "app", title: "Products for your customers", body: "Web and mobile apps with payments and an admin, built to launch and built to grow." },
+  { icon: "flow", title: "Automation and data", body: "Integrations, scheduled jobs and dashboards that keep every number true without anyone copying it by hand." },
+  { icon: "map", title: "AI strategy and roadmap", body: "Where AI pays off first, what to build, buy or skip, and a plan your team can follow." },
 ];
+
+/** How he works: thinking and planning first, then the build. */
+export const steps: { title: string; body: string }[] = [
+  { title: "Understand", body: "How the business really works, who it serves and the numbers that matter." },
+  { title: "Plan", body: "The architecture, a staged roadmap, the risks, and what done means." },
+  { title: "Build", body: "Working software every week, on a link you can open any time." },
+  { title: "Launch and improve", body: "A calm switch with a way back, then measured and made better." },
+];
+
+/** The tools, in one line. */
+export const stack = "TypeScript · Next.js · React · React Native · Node.js · Postgres · Supabase · Claude · Stripe · Vercel";

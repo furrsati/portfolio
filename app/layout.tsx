@@ -20,7 +20,7 @@ const tajawal = Tajawal({
 
 const title = "Dani Zein · AI systems engineer";
 const description =
-  "Dani Zein builds the systems companies run on, and puts AI into every workflow. Technical lead at Proof of Talk: tickets, door check-in, badge printing, the internal system and the community app. Lebanon, working worldwide.";
+  "Dani Zein builds the systems companies run on, and puts AI into every workflow: the strategy, the architecture and the code. Technical lead at Proof of Talk, the summit held inside the Louvre. Lebanon, working worldwide.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),

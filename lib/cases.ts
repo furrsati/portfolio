@@ -59,20 +59,20 @@ export const cases: Case[] = [
     credit: "Client work",
     status: "Live",
     platforms: "Web",
-    role: "Technical lead: every system it runs on, from applications and passes to the door, badge printing, SEO and the automations",
+    role: "Technical lead: the strategy, the architecture and all of the code",
     headline: "An invitation-only summit at the Louvre, moved off WordPress with one DNS change and zero lost URLs.",
     challenge:
       "An executive summit held inside the Louvre in Paris and Abu Dhabi ran on an ageing WordPress site with about 50 plugins, and every new edition needed a developer.",
     built:
-      "A custom Next.js and Supabase platform: application funnels, passes in Apple and Google Wallet, a door app that scans passes and prints badges on label printers, and an admin with a sponsor CRM the team edits as plain sentences.",
+      "One custom Next.js and Supabase platform in place of a dozen tools: application funnels, digital passes, sponsors and speakers, an admin with a CRM the team edits as plain sentences, and the tools that run arrival on the day.",
     result:
       "Switched over with one DNS change while WordPress stayed up as the rollback. Every old URL still works, and a new edition is now a content task.",
     highlights: [
       { title: "Zero-downtime cutover", body: "Built in parallel, 42 redirects, one DNS switch, nothing lost." },
       { title: "A CRM that runs itself", body: "Sponsor automations the team writes as sentences, run hourly and never twice." },
-      { title: "Badges at the door", body: "A scan prints the badge, through a print station that works over the network or by USB." },
+      { title: "One platform, end to end", body: "From a guest's first click to their arrival, in one system instead of a dozen tools." },
     ],
-    did: ["Technical lead", "Passes & door", "Badge printing", "Admin & CRM", "Automations", "SEO"],
+    did: ["Technical lead", "Strategy", "Architecture", "Admin & CRM", "Automations", "SEO"],
     stack: ["Next.js", "Supabase", "Postgres", "GSAP", "Resend", "Vercel"],
     accent: "#DCB877",
     logo: "/logos/proof-of-talk.png",

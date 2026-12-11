@@ -1,28 +1,48 @@
 import Image from "next/image";
-import { ArrowUpRight, Download, Globe, LayoutDashboard, Printer, ScanLine, Sparkles, Ticket, Users, Workflow } from "lucide-react";
+import { AppWindow, ArrowUpRight, Bot, Building2, Compass, Download, Layers, Map as MapIcon, Plug, Smartphone, Sparkles, TrendingUp, Workflow } from "lucide-react";
 import ContactLinks from "@/components/ContactLinks";
 import Footer from "@/components/Footer";
 import Logo from "@/components/Logo";
 import Nav from "@/components/Nav";
 import { cases, statusCopy, type Case } from "@/lib/cases";
-import { CV_PDF, me, now, skills, type SystemIcon } from "@/lib/cv";
+import { CV_PDF, me, now, offers, stack, steps, type Icon as IconName, type Item } from "@/lib/cv";
 import { contact, siteUrl } from "@/lib/site";
 
 const wrap = "mx-auto w-full max-w-[1120px] px-[max(1.25rem,env(safe-area-inset-left))] md:px-8";
 const label = "text-[13px] font-semibold uppercase tracking-[0.08em] text-text-3";
 const h2 = "display mt-3 text-[clamp(2rem,4.4vw,3.1rem)] font-semibold";
 
-/** Each system's icon, on an iOS system colour. */
-const icons: Record<SystemIcon, { Icon: typeof Ticket; color: string }> = {
-  ticket: { Icon: Ticket, color: "#FF9500" },
-  scan: { Icon: ScanLine, color: "#007AFF" },
-  printer: { Icon: Printer, color: "#34C759" },
-  layout: { Icon: LayoutDashboard, color: "#5856D6" },
-  users: { Icon: Users, color: "#FF2D55" },
-  globe: { Icon: Globe, color: "#30B0C7" },
-  workflow: { Icon: Workflow, color: "#AF52DE" },
-  sparkles: { Icon: Sparkles, color: "#FFCC00" },
+/** Each item's icon, on an iOS system colour. */
+const icons: Record<IconName, { Icon: typeof Bot; color: string }> = {
+  compass: { Icon: Compass, color: "#FF9500" },
+  layers: { Icon: Layers, color: "#007AFF" },
+  building: { Icon: Building2, color: "#5856D6" },
+  phone: { Icon: Smartphone, color: "#FF2D55" },
+  growth: { Icon: TrendingUp, color: "#34C759" },
+  sparkles: { Icon: Sparkles, color: "#AF52DE" },
+  bot: { Icon: Bot, color: "#FF9500" },
+  plug: { Icon: Plug, color: "#30B0C7" },
+  app: { Icon: AppWindow, color: "#007AFF" },
+  flow: { Icon: Workflow, color: "#34C759" },
+  map: { Icon: MapIcon, color: "#FF2D55" },
 };
+
+/** One item: its coloured icon, a title and a line. */
+function Tile({ item, className }: { item: Item; className: string }) {
+  const { Icon, color } = icons[item.icon];
+  return (
+    <li className={className}>
+      <span
+        className="inline-flex h-11 w-11 items-center justify-center rounded-[12px] text-white shadow-[inset_0_1px_0_rgba(255,255,255,.25)]"
+        style={{ background: `linear-gradient(180deg, ${color}E6, ${color})` }}
+      >
+        <Icon className="h-[21px] w-[21px]" strokeWidth={2} aria-hidden="true" />
+      </span>
+      <h3 className="mt-4 text-[17px] font-semibold tracking-[-0.015em]">{item.title}</h3>
+      <p className="mt-1.5 text-[15px] leading-[1.55] text-text-2 [text-wrap:pretty]">{item.body}</p>
+    </li>
+  );
+}
 
 const pot = cases.find((c) => c.id === "proof-of-talk")!;
 const others = cases.filter((c) => c.id !== "proof-of-talk");
@@ -132,21 +152,9 @@ export default function Home() {
             <div className="p-5 md:p-8">
               <p className="mb-6 max-w-[64ch] px-1 pt-1 text-[clamp(1.05rem,1.5vw,1.2rem)] leading-[1.55] text-text [text-wrap:pretty]">{now.intro}</p>
               <ul className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
-                {now.systems.map((s) => {
-                  const { Icon, color } = icons[s.icon];
-                  return (
-                    <li key={s.title} className="rounded-[22px] bg-sunk/70 p-5 md:p-6">
-                      <span
-                        className="inline-flex h-11 w-11 items-center justify-center rounded-[12px] text-white shadow-[inset_0_1px_0_rgba(255,255,255,.25)]"
-                        style={{ background: `linear-gradient(180deg, ${color}E6, ${color})` }}
-                      >
-                        <Icon className="h-[21px] w-[21px]" strokeWidth={2} aria-hidden="true" />
-                      </span>
-                      <h3 className="mt-4 text-[17px] font-semibold tracking-[-0.015em]">{s.title}</h3>
-                      <p className="mt-1.5 text-[15px] leading-[1.55] text-text-2 [text-wrap:pretty]">{s.body}</p>
-                    </li>
-                  );
-                })}
+                {now.systems.map((s) => (
+                  <Tile key={s.title} item={s} className="rounded-[22px] bg-sunk/70 p-5 md:p-6" />
+                ))}
               </ul>
               <div className="mt-6 flex flex-wrap items-center justify-between gap-3 px-1">
                 <p className="text-[14px] text-text-3">{pot.stack.join(" · ")}</p>
@@ -179,25 +187,35 @@ export default function Home() {
           </ul>
         </section>
 
-        {/* What he works with */}
-        <section aria-labelledby="skills-title" className={`${wrap} pb-24 md:pb-32`}>
-          <p className={`${label} reveal`}>What I bring</p>
-          <h2 id="skills-title" className={`${h2} reveal max-w-[20ch]`}>
-            From the first idea to the system people use every day.
+        {/* What he can build for a company */}
+        <section id="build" aria-labelledby="build-title" className={`${wrap} pb-24 md:pb-32`}>
+          <p className={`${label} reveal`}>What I can build for you</p>
+          <h2 id="build-title" className={`${h2} reveal max-w-[22ch]`}>
+            Any system your company runs on, with AI where it pays.
           </h2>
-          <div className="reveal mt-10 grid gap-4 md:grid-cols-3">
-            {skills.map((g, i) => (
-              <div key={g.group} className="rounded-[24px] border border-line bg-card p-6 md:p-7">
-                <span aria-hidden="true" className="block h-1.5 w-10 rounded-full" style={{ background: ["#FF9500", "#007AFF", "#34C759"][i % 3] }} />
-                <h3 className="mt-5 text-[17px] font-semibold tracking-[-0.015em]">{g.group}</h3>
-                <ul className="mt-3 space-y-2.5 text-[15px] leading-[1.5] text-text-2">
-                  {g.items.map((item) => (
-                    <li key={item}>{item}</li>
-                  ))}
-                </ul>
-              </div>
+          <ul className="reveal mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            {offers.map((o) => (
+              <Tile key={o.title} item={o} className="rounded-[24px] border border-line bg-card p-6 md:p-7" />
             ))}
-          </div>
+          </ul>
+          <p className="reveal mt-6 px-1 text-[14px] leading-[1.6] text-text-3">{stack}</p>
+        </section>
+
+        {/* How he works */}
+        <section id="how" aria-labelledby="how-title" className={`${wrap} pb-24 md:pb-32`}>
+          <p className={`${label} reveal`}>How I work</p>
+          <h2 id="how-title" className={`${h2} reveal max-w-[22ch]`}>
+            Thinking and planning first. Then the build.
+          </h2>
+          <ol className="reveal mt-10 grid gap-px overflow-hidden rounded-[24px] border border-line bg-line sm:grid-cols-2 lg:grid-cols-4">
+            {steps.map((st, i) => (
+              <li key={st.title} className="bg-card p-6 md:p-7">
+                <span className="text-[13px] font-semibold tabular-nums text-text-3">0{i + 1}</span>
+                <h3 className="mt-3 text-[19px] font-semibold tracking-[-0.02em]">{st.title}</h3>
+                <p className="mt-2 text-[15px] leading-[1.55] text-text-2 [text-wrap:pretty]">{st.body}</p>
+              </li>
+            ))}
+          </ol>
         </section>
 
         {/* Contact */}

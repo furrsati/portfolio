@@ -10,8 +10,11 @@ try {
   await page.goto(url, { waitUntil: "networkidle" });
   await page.emulateMedia({ media: "print" });
   await page.pdf({ path: "public/dani-zein-cv.pdf", format: "A4", printBackground: true, preferCSSPageSize: true });
-  const pages = await page.evaluate(() => Math.ceil(document.querySelector("article").scrollHeight / document.querySelector("article").clientHeight));
-  if (pages > 1) throw new Error("The CV no longer fits one page: shorten its words in lib/cv.ts or lib/cases.ts");
+  const over = await page.evaluate(() => {
+    const a = document.querySelector("article");
+    return a.scrollHeight > a.clientHeight + 1;
+  });
+  if (over) throw new Error("The CV no longer fits one page: shorten its words in lib/cv.ts or lib/cases.ts");
   console.log("Saved public/dani-zein-cv.pdf");
 } finally {
   await browser.close();
