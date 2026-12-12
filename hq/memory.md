@@ -1,0 +1,1 @@
+- Tailored CVs: content/cv/<slug>.json (reorder/pick only from lib/cv.ts) -> /cv/<slug> -> public/cv/<slug>.pdf via node scripts/cv-for.mjs; /cv itself uses components/cv-sheet.tsx.

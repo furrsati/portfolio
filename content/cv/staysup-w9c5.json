@@ -1,0 +1,86 @@
+{
+  "slug": "staysup-w9c5",
+  "summary": "I build AI agent systems and the platforms they run on. Creator of HQ, a self-hosted control room that orchestrates Claude and Codex agents across five projects; technical lead at Proof of Talk, the invitation-only summit at the Louvre, where I own the technology end to end; and founder of Furrsati, a marketplace live on the App Store and Google Play.",
+  "experience": [
+    {
+      "org": "HQ, multi-agent AI platform",
+      "points": [
+        0,
+        1
+      ]
+    },
+    {
+      "org": "Proof of Talk",
+      "points": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "org": "Furrsati",
+      "points": [
+        2,
+        0
+      ]
+    },
+    {
+      "org": "Client projects",
+      "points": [
+        1,
+        0
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "group": "AI",
+      "items": [
+        "Multi-agent orchestration",
+        "supervisor agents",
+        "agent memory",
+        "LLM reliability (circuit breakers, retries, cost tracking)",
+        "AI fact-checking",
+        "Claude",
+        "Codex"
+      ]
+    },
+    {
+      "group": "Engineering",
+      "items": [
+        "TypeScript",
+        "React",
+        "Next.js",
+        "React Native",
+        "Expo",
+        "Node.js",
+        "Fastify",
+        "PostgreSQL",
+        "Prisma",
+        "Drizzle",
+        "Supabase",
+        "Redis",
+        "Stripe"
+      ]
+    },
+    {
+      "group": "Delivery",
+      "items": [
+        "Vercel",
+        "DNS",
+        "zero-downtime migrations",
+        "App Store and Google Play releases",
+        "Git"
+      ]
+    },
+    {
+      "group": "Business",
+      "items": [
+        "Product strategy",
+        "planning",
+        "go-to-market",
+        "pitching"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "slug": "supabase-k2f7",
+  "company": "Supabase",
+  "role": "AI Platform Engineer",
+  "intro": "Supabase wants one engineer to run its internal agents with review gates, evals and governance. This page shows HQ, a platform I built that does this daily, and two products I run on Supabase: Proof of Talk and Yalla Trivia.",
+  "why": "HQ is an internal agent platform with queue, memory, supervisor and cost logs, built on Supabase's own stack.",
+  "cases": [
+    "hq",
+    "proof-of-talk",
+    "yalla-trivia"
+  ],
+  "cv": true,
+  "lang": "en",
+  "made": "2026-12-12"
+}

@@ -1,0 +1,15 @@
+{
+  "slug": "cohere-x2m6",
+  "company": "Cohere",
+  "role": "Forward Deployed Engineer, Agentic Platform (Europe)",
+  "intro": "Cohere's North connects agents to the tools a company already uses. This page shows how I build that kind of system: HQ, where agents run work under a supervisor, and Yalla Trivia's AI engine that drafts and fact-checks with two model families.",
+  "why": "Enterprise agents on North need someone who has already run agents in production with approvals and cost control.",
+  "cases": [
+    "hq",
+    "yalla-trivia",
+    "proof-of-talk"
+  ],
+  "cv": true,
+  "lang": "en",
+  "made": "2026-12-12"
+}

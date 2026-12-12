@@ -1,0 +1,14 @@
+{
+  "slug": "sierra-b9t3",
+  "company": "Sierra",
+  "role": "Software Engineer, Agent",
+  "intro": "Sierra's agents speak for a brand, so they must be reliable and easy to improve. This page shows how I run agents under a supervisor in HQ, and the AI pipeline I built for Yalla Trivia.",
+  "why": "Customer-facing agents need the reliability habits I use every day in HQ.",
+  "cases": [
+    "hq",
+    "yalla-trivia"
+  ],
+  "cv": true,
+  "lang": "en",
+  "made": "2026-12-12"
+}

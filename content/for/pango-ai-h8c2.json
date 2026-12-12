@@ -1,0 +1,15 @@
+{
+  "slug": "pango-ai-h8c2",
+  "company": "Pango",
+  "role": "Founding Engineer (Full-stack)",
+  "intro": "Pango puts delivery, returns and warehouse steps into one system for online shops. This page shows the kind of foundations I build: Furrsati, a marketplace with payments and an admin, and Proof of Talk's platform, where automations and internal tools carry the team.",
+  "why": "A founding engineer who has built marketplaces, payments and agent-run tooling end to end.",
+  "cases": [
+    "furrsati",
+    "proof-of-talk",
+    "hq"
+  ],
+  "cv": true,
+  "lang": "en",
+  "made": "2026-12-12"
+}

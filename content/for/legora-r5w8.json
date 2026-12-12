@@ -1,0 +1,15 @@
+{
+  "slug": "legora-r5w8",
+  "company": "Legora",
+  "role": "AI Software Engineer",
+  "intro": "Legora's AI has to be right before it is fast. This page shows a pipeline I built where AI drafts and fact-checks with two model families before a person approves, and two whole products I shipped alone in TypeScript.",
+  "why": "Grounded, checked AI answers in TypeScript is exactly where my Yalla Trivia and Proof of Talk work meets your role.",
+  "cases": [
+    "yalla-trivia",
+    "proof-of-talk",
+    "furrsati"
+  ],
+  "cv": true,
+  "lang": "en",
+  "made": "2026-12-12"
+}
