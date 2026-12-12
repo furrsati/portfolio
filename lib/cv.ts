@@ -85,7 +85,8 @@ export const steps: { title: string; body: string }[] = [
 export const stack = "TypeScript · Next.js · React · React Native · Node.js · Postgres · Supabase · Claude · Stripe · Vercel";
 
 /** His experience, newest first, from his own CV: the one-page CV's main column. */
-export const experience: { role: string; org: string; when: string; where: string; points: string[] }[] = [
+export type Experience = { role: string; org: string; when: string; where: string; points: string[] };
+export const experience: Experience[] = [
   {
     role: "Technical Lead, Web & Platform",
     org: "Proof of Talk",
@@ -148,7 +149,8 @@ export const education: { what: string; where: string; when: string }[] = [
 export const award = { what: "Winner, FMIC Pitch Competition", body: "LAU's Fouad Makhzoumi Innovation Center, for Furrsati" };
 
 /** Skills, grouped as his CV groups them. */
-export const skills: { group: string; items: string }[] = [
+export type Skill = { group: string; items: string };
+export const skills: Skill[] = [
   { group: "AI", items: "Multi-agent orchestration, supervisor agents, agent memory, LLM reliability (circuit breakers, retries, cost tracking), AI fact-checking, Claude, Codex" },
   { group: "Engineering", items: "TypeScript, React, Next.js, React Native, Expo, Node.js, Fastify, PostgreSQL, Prisma, Drizzle, Supabase, Redis, Stripe" },
   { group: "Delivery", items: "Vercel, DNS, zero-downtime migrations, App Store and Google Play releases, Git" },

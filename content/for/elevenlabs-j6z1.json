@@ -1,0 +1,15 @@
+{
+  "slug": "elevenlabs-j6z1",
+  "company": "ElevenLabs",
+  "role": "Full-Stack Engineer, Creative Agents",
+  "intro": "ElevenLabs' Creative Agents need an engineer who owns the whole feature, from the interface to long-running generation work. This page shows products I built alone from first plan to the App Store, and HQ, where agents work in the background under a supervisor.",
+  "why": "You want one engineer to own agent features end to end; that is how I build, from interface to background work.",
+  "cases": [
+    "furrsati",
+    "hq",
+    "yalla-trivia"
+  ],
+  "cv": true,
+  "lang": "en",
+  "made": "2026-12-12"
+}

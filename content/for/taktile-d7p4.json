@@ -1,0 +1,14 @@
+{
+  "slug": "taktile-d7p4",
+  "company": "Taktile",
+  "role": "Forward Deployed Engineer",
+  "intro": "Taktile's customers need AI agents whose decisions can be explained and overridden. This page shows how I build the oversight around agents in HQ, and the platform work I own at Proof of Talk.",
+  "why": "Production agents at banks need supervision, cost control and calm delivery: my daily work with HQ.",
+  "cases": [
+    "hq",
+    "proof-of-talk"
+  ],
+  "cv": true,
+  "lang": "en",
+  "made": "2026-12-12"
+}

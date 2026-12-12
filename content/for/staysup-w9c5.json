@@ -1,0 +1,14 @@
+{
+  "slug": "staysup-w9c5",
+  "company": "StaysUp",
+  "role": "AI Engineer / Founding Engineer",
+  "intro": "StaysUp builds a runtime for agents and studies how they fail. This page shows HQ, where agents work from a crash-safe queue under a supervisor, and Proof of Talk, a whole platform I own alone in TypeScript.",
+  "why": "You judge work, not resumes: HQ and Proof of Talk are live work on agent supervision and TypeScript.",
+  "cases": [
+    "hq",
+    "proof-of-talk"
+  ],
+  "cv": true,
+  "lang": "en",
+  "made": "2026-12-12"
+}

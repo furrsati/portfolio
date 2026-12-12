@@ -1,0 +1,14 @@
+{
+  "slug": "mesmer-q4n7",
+  "company": "Mesmer",
+  "role": "Founding Engineer",
+  "intro": "Mesmer fixes the bottlenecks in how engineering teams ship, with agents that open pull requests in the customer's own repos. This page shows the platform behind that kind of work: HQ, where agents plan, build, review and ship under a supervisor, and Proof of Talk, a whole company platform I own alone.",
+  "why": "Eight people in Berlin building agents that change how teams ship: the work I already do every day.",
+  "cases": [
+    "hq",
+    "proof-of-talk"
+  ],
+  "cv": true,
+  "lang": "en",
+  "made": "2026-12-12"
+}

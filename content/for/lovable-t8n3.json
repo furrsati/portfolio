@@ -1,0 +1,14 @@
+{
+  "slug": "lovable-t8n3",
+  "company": "Lovable",
+  "role": "Software Engineer, Product (Integration Platform)",
+  "intro": "Lovable's agents need reliable connections to the services behind real products. This page shows integrations I built as products: Furrsati's payments and payouts, and Proof of Talk's one platform with automations across a whole company.",
+  "why": "Integrations as products: payments, platforms and AI calls that recover and log their cost.",
+  "cases": [
+    "furrsati",
+    "proof-of-talk"
+  ],
+  "cv": true,
+  "lang": "en",
+  "made": "2026-12-12"
+}
