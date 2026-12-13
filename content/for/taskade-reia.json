@@ -1,0 +1,14 @@
+{
+  "slug": "taskade-reia",
+  "company": "Taskade",
+  "role": "AI Forward Deployed Engineer",
+  "intro": "Taskade lets one prompt become a live app with agents and automations, and your forward deployed engineer turns a customer's workflow into one in days. I build that kind of thing for my own organisations: a CRM at Proof of Talk whose automations the team writes in plain sentences, and HQ, where agents work together with memory and a supervisor.",
+  "why": "You hire engineers who learn a customer's workflow and ship it with agents and automations; that is how I work.",
+  "cases": [
+    "proof-of-talk",
+    "hq"
+  ],
+  "cv": true,
+  "lang": "en",
+  "made": "2026-12-13"
+}

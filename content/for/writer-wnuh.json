@@ -1,0 +1,14 @@
+{
+  "slug": "writer-wnuh",
+  "company": "Writer",
+  "role": "AI Deployment Engineer (UK)",
+  "intro": "Writer turns enterprise processes into AI agents, and the deployment engineer is the person who makes a customer's idea actually run. At Proof of Talk I built a CRM whose automations the team writes in plain sentences, plus an AI assistant inside the admin with a monthly spending cap. This page shows that work and HQ, my own system of agents.",
+  "why": "Your deployment engineers architect and deliver custom AI apps and integrations for large customers; that is the work I do.",
+  "cases": [
+    "proof-of-talk",
+    "hq"
+  ],
+  "cv": true,
+  "lang": "en",
+  "made": "2026-12-13"
+}

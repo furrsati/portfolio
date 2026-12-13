@@ -1,0 +1,15 @@
+{
+  "slug": "replit-dadg",
+  "company": "Replit",
+  "role": "Forward Deployed Engineer (UK)",
+  "intro": "Replit lets anyone build software with natural language, and your first UK forward deployed engineer builds with customers until it runs in production. I do the same from the other side: I built HQ, where AI agents plan, build, review and ship software, and I ship whole products myself. This page shows the work.",
+  "why": "You are hiring your first UK forward deployed engineer; building AI-powered apps with customers is what I do.",
+  "cases": [
+    "hq",
+    "furrsati",
+    "proof-of-talk"
+  ],
+  "cv": true,
+  "lang": "en",
+  "made": "2026-12-13"
+}
