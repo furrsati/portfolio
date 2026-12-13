@@ -1,0 +1,15 @@
+{
+  "slug": "anthropic-sws7",
+  "company": "Anthropic",
+  "role": "Applied AI Engineer, Startups",
+  "intro": "Anthropic's Applied AI team sits next to fast-growing companies while they build on Claude. I work on Claude every day: HQ is a system of Claude and Codex agents that plans, builds and reviews software across five projects, and Proof of Talk runs on automations and an AI assistant I designed. This page shows both.",
+  "why": "You want builders who have shipped real agent systems on Claude and can sit beside a startup's engineers.",
+  "cases": [
+    "hq",
+    "proof-of-talk",
+    "furrsati"
+  ],
+  "cv": true,
+  "lang": "en",
+  "made": "2026-12-13"
+}

@@ -1,0 +1,15 @@
+{
+  "slug": "databricks-43hb",
+  "company": "Databricks",
+  "role": "AI Forward Deployed Engineer",
+  "intro": "Databricks puts customers' first GenAI applications into production, and that is the part of AI work I enjoy most. I built HQ, where agents run work across five projects with retries, memory and cost tracking, and the AI engine behind Yalla Trivia, which fact-checks questions with two model families. This page shows how I take AI from idea to a system people rely on.",
+  "why": "Your AI FDEs own production rollouts of GenAI and agent applications; that is what I build.",
+  "cases": [
+    "hq",
+    "yalla-trivia",
+    "furrsati"
+  ],
+  "cv": true,
+  "lang": "en",
+  "made": "2026-12-13"
+}

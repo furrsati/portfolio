@@ -1,0 +1,78 @@
+{
+  "slug": "assemblyai-nw6c",
+  "summary": "I build AI systems and the products around them, and I use AI agents to do technical work every day: HQ runs Claude and Codex agents across five of my products. Technical lead at Proof of Talk, the Louvre summit, and founder of Furrsati, live on the App Store and Google Play. I pitch as well as I build: winner of the FMIC Pitch Competition.",
+  "experience": [
+    {
+      "org": "HQ, multi-agent AI platform",
+      "points": [
+        0,
+        1
+      ]
+    },
+    {
+      "org": "Proof of Talk",
+      "points": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "org": "Furrsati",
+      "points": [
+        2,
+        0,
+        1
+      ]
+    },
+    {
+      "org": "Client projects",
+      "points": [
+        1,
+        0
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "group": "AI",
+      "items": [
+        "Multi-agent orchestration",
+        "supervisor agents",
+        "agent memory",
+        "LLM reliability (circuit breakers, retries, cost tracking)",
+        "AI fact-checking",
+        "Claude",
+        "Codex"
+      ]
+    },
+    {
+      "group": "Engineering",
+      "items": [
+        "TypeScript",
+        "React",
+        "Next.js",
+        "Node.js",
+        "PostgreSQL",
+        "Supabase",
+        "Stripe"
+      ]
+    },
+    {
+      "group": "Delivery",
+      "items": [
+        "Vercel",
+        "Git"
+      ]
+    },
+    {
+      "group": "Business",
+      "items": [
+        "Product strategy",
+        "planning",
+        "go-to-market",
+        "pitching"
+      ]
+    }
+  ]
+}

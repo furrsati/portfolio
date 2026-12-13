@@ -1,0 +1,14 @@
+{
+  "slug": "assemblyai-nw6c",
+  "company": "AssemblyAI",
+  "role": "Forward Deployed Engineer, Onboarding",
+  "intro": "AssemblyAI's forward deployed engineers take a developer from the first API call to steady production use, with AI agents doing much of the technical digging. That is how I work: HQ is my own team of Claude and Codex agents, and Proof of Talk's automations run on the same idea. This page shows both.",
+  "why": "You want someone who runs on AI agents, speaks to founders and gets developers into production.",
+  "cases": [
+    "hq",
+    "proof-of-talk"
+  ],
+  "cv": true,
+  "lang": "en",
+  "made": "2026-12-13"
+}

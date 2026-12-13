@@ -1,0 +1,15 @@
+{
+  "slug": "serendy-90ev",
+  "company": "Serendy",
+  "role": "Senior Mobile Engineer (React Native/Expo), part-time freelance",
+  "intro": "Serendy is a new consumer app, built to become a daily habit, with a beta in France, Switzerland and Belgium. I have launched an app like that: Furrsati, designed and built by me for iOS, Android and web, in English, French and Arabic, and live on both stores. I also work with Claude every day, so reviewing code written with it is familiar.",
+  "why": "You need a React Native and Expo engineer who has shipped to both stores and can review and run a beta.",
+  "cases": [
+    "furrsati",
+    "collabfront",
+    "hq"
+  ],
+  "cv": true,
+  "lang": "en",
+  "made": "2026-12-13"
+}

@@ -1,0 +1,77 @@
+{
+  "slug": "serendy-90ev",
+  "title": "Mobile and AI systems engineer",
+  "summary": "I build mobile products and the systems behind them. Founder of Furrsati, designed and built solo for iOS, Android and web in three languages and live on the App Store and Google Play; creator of HQ, a platform of Claude and Codex agents; technical lead at Proof of Talk, the Louvre summit. I work in React Native, Expo, TypeScript and Supabase.",
+  "experience": [
+    {
+      "org": "Furrsati",
+      "points": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "org": "Client projects",
+      "points": [
+        0,
+        1,
+        3
+      ]
+    },
+    {
+      "org": "HQ, multi-agent AI platform",
+      "points": [
+        0,
+        1
+      ]
+    },
+    {
+      "org": "Proof of Talk",
+      "points": [
+        0,
+        2
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "group": "AI",
+      "items": [
+        "Claude",
+        "Codex",
+        "LLM reliability (circuit breakers, retries, cost tracking)",
+        "agent memory"
+      ]
+    },
+    {
+      "group": "Engineering",
+      "items": [
+        "TypeScript",
+        "React",
+        "Next.js",
+        "React Native",
+        "Expo",
+        "Node.js",
+        "PostgreSQL",
+        "Supabase",
+        "Stripe"
+      ]
+    },
+    {
+      "group": "Delivery",
+      "items": [
+        "App Store and Google Play releases",
+        "Vercel",
+        "Git"
+      ]
+    },
+    {
+      "group": "Business",
+      "items": [
+        "Product strategy",
+        "planning"
+      ]
+    }
+  ]
+}
