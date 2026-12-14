@@ -1,0 +1,14 @@
+{
+  "slug": "perplexity-h2w9",
+  "company": "Perplexity",
+  "role": "Applied AI Architect, Perplexity Computer (London)",
+  "intro": "Computer works when someone maps a customer's real workflow onto it, with the right permissions and approvals. At Proof of Talk I turned how a business works into one platform with plain-sentence automations, and in HQ my agents run scheduled work and ask a person only when it matters. This page shows both.",
+  "why": "Mapping a customer's workflow onto an AI that acts for them is the work I already do.",
+  "cases": [
+    "hq",
+    "proof-of-talk"
+  ],
+  "cv": true,
+  "lang": "en",
+  "made": "2026-12-14"
+}

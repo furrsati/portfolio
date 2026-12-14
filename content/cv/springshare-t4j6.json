@@ -1,0 +1,77 @@
+{
+  "slug": "springshare-t4j6",
+  "summary": "I put AI into the tools people already use: an engine that drafts, de-duplicates by meaning and fact-checks with two model families, and agents with shared memory and cost tracking. Creator of HQ and technical lead at Proof of Talk, the Louvre summit.",
+  "experience": [
+    {
+      "org": "Client projects",
+      "points": [
+        1,
+        2,
+        0,
+        3
+      ]
+    },
+    {
+      "org": "HQ, multi-agent AI platform",
+      "points": [
+        0,
+        1
+      ]
+    },
+    {
+      "org": "Proof of Talk",
+      "points": [
+        1,
+        0,
+        2
+      ]
+    },
+    {
+      "org": "Furrsati",
+      "points": [
+        2,
+        0
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "group": "AI",
+      "items": [
+        "AI fact-checking",
+        "LLM reliability (circuit breakers, retries, cost tracking)",
+        "agent memory",
+        "Multi-agent orchestration",
+        "Claude",
+        "Codex"
+      ]
+    },
+    {
+      "group": "Engineering",
+      "items": [
+        "TypeScript",
+        "Node.js",
+        "PostgreSQL",
+        "Prisma",
+        "Redis",
+        "React",
+        "Next.js",
+        "Supabase"
+      ]
+    },
+    {
+      "group": "Delivery",
+      "items": [
+        "Vercel",
+        "Git"
+      ]
+    },
+    {
+      "group": "Business",
+      "items": [
+        "Product strategy",
+        "planning"
+      ]
+    }
+  ]
+}

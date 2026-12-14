@@ -1,0 +1,14 @@
+{
+  "slug": "palantir-b6n4",
+  "company": "Palantir",
+  "role": "Forward Deployed AI Engineer",
+  "intro": "Palantir's forward deployed AI engineers own a customer's Gen AI work from the first conversation to production. At Proof of Talk I own strategy, architecture and code for a whole platform, and in HQ I run Claude and Codex agents with a supervisor. This page shows both.",
+  "why": "A role that owns a customer's AI workflow from idea to production is the work I do best.",
+  "cases": [
+    "hq",
+    "proof-of-talk"
+  ],
+  "cv": true,
+  "lang": "en",
+  "made": "2026-12-14"
+}

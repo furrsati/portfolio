@@ -1,0 +1,79 @@
+{
+  "slug": "taskdesk-p5c7",
+  "summary": "I build and run agent systems every day: HQ orchestrates Claude and Codex agents across five projects with a crash-safe queue, scheduled runs, shared memory and a supervisor. TypeScript engineer with live iOS, Android and web products; technical lead at Proof of Talk, the Louvre summit.",
+  "experience": [
+    {
+      "org": "HQ, multi-agent AI platform",
+      "points": [
+        0,
+        1
+      ]
+    },
+    {
+      "org": "Furrsati",
+      "points": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "org": "Proof of Talk",
+      "points": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "org": "Client projects",
+      "points": [
+        0,
+        1,
+        2
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "group": "AI",
+      "items": [
+        "Multi-agent orchestration",
+        "supervisor agents",
+        "agent memory",
+        "LLM reliability (circuit breakers, retries, cost tracking)",
+        "Claude",
+        "Codex"
+      ]
+    },
+    {
+      "group": "Engineering",
+      "items": [
+        "TypeScript",
+        "Node.js",
+        "Fastify",
+        "React",
+        "React Native",
+        "Expo",
+        "PostgreSQL",
+        "Redis",
+        "Next.js"
+      ]
+    },
+    {
+      "group": "Delivery",
+      "items": [
+        "Vercel",
+        "App Store and Google Play releases",
+        "Git"
+      ]
+    },
+    {
+      "group": "Business",
+      "items": [
+        "Product strategy",
+        "planning"
+      ]
+    }
+  ]
+}

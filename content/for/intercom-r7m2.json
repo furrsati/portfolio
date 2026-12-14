@@ -1,0 +1,14 @@
+{
+  "slug": "intercom-r7m2",
+  "company": "Intercom (Fin)",
+  "role": "Senior Forward Deployed Engineer",
+  "intro": "Fin only earns trust when it works inside a customer's real systems, and the forward deployed engineer is the person who makes that happen. At Proof of Talk I built a CRM whose automations the team writes in plain sentences, and I run HQ, a platform of Claude and Codex agents with a supervisor and cost logging. This page shows both.",
+  "why": "Fin is going into your most demanding customers, and I like building the integrations that make an AI agent work there.",
+  "cases": [
+    "hq",
+    "proof-of-talk"
+  ],
+  "cv": true,
+  "lang": "en",
+  "made": "2026-12-14"
+}

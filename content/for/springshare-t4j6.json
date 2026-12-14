@@ -1,0 +1,14 @@
+{
+  "slug": "springshare-t4j6",
+  "company": "Springshare",
+  "role": "AI/ML Developer",
+  "intro": "For libraries and schools an AI feature has to be accurate before it is clever. At Yalla Trivia I built an AI engine that drafts, de-duplicates by meaning and fact-checks content with two model families before a person approves it, and in HQ I run agents with shared memory and cost tracking. This page shows both.",
+  "why": "Adding AI to tools that thousands of libraries rely on calls for the careful, human-approved approach I use.",
+  "cases": [
+    "yalla-trivia",
+    "hq"
+  ],
+  "cv": true,
+  "lang": "en",
+  "made": "2026-12-14"
+}

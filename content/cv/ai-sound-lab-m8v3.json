@@ -1,0 +1,82 @@
+{
+  "slug": "ai-sound-lab-m8v3",
+  "summary": "I own products end to end: schema, backend, web and mobile apps, payments and launch. Designed and built Furrsati alone for iOS, Android and web; sole owner of the technology at Proof of Talk, the summit held at the Louvre. I log the cost of every AI call.",
+  "experience": [
+    {
+      "org": "Furrsati",
+      "points": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "org": "Proof of Talk",
+      "points": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "org": "Client projects",
+      "points": [
+        1,
+        2,
+        0,
+        3
+      ]
+    },
+    {
+      "org": "HQ, multi-agent AI platform",
+      "points": [
+        0,
+        1
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "group": "Engineering",
+      "items": [
+        "TypeScript",
+        "React",
+        "Next.js",
+        "Node.js",
+        "Fastify",
+        "PostgreSQL",
+        "Drizzle",
+        "Prisma",
+        "Redis",
+        "Supabase",
+        "Stripe"
+      ]
+    },
+    {
+      "group": "AI",
+      "items": [
+        "LLM reliability (circuit breakers, retries, cost tracking)",
+        "AI fact-checking",
+        "Claude",
+        "Codex"
+      ]
+    },
+    {
+      "group": "Delivery",
+      "items": [
+        "Vercel",
+        "DNS",
+        "zero-downtime migrations",
+        "Git"
+      ]
+    },
+    {
+      "group": "Business",
+      "items": [
+        "Product strategy",
+        "planning"
+      ]
+    }
+  ]
+}
