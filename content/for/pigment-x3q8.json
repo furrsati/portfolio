@@ -1,0 +1,15 @@
+{
+  "slug": "pigment-x3q8",
+  "company": "Pigment",
+  "role": "Senior GenAI Engineer (AI Backbone Community, UK)",
+  "intro": "Pigment's agents sit on a computation engine that promises determinism and audit, which means the layer around the model has to be just as careful. In HQ, my platform of Claude and Codex agents, I built a supervisor, shared memory and model-call reliability with cost tracking; at Yalla Trivia, an AI engine that fact-checks with two model families. This page shows both.",
+  "why": "Your agent backbone needs reliable memory, connectors and evaluation, and that is how I build my own agent systems.",
+  "cases": [
+    "hq",
+    "yalla-trivia",
+    "proof-of-talk"
+  ],
+  "cv": true,
+  "lang": "en",
+  "made": "2026-12-14"
+}

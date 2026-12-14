@@ -1,0 +1,14 @@
+{
+  "slug": "scale-ai-4k9d",
+  "company": "Scale AI",
+  "role": "Senior Applied AI Engineer (Global Public Sector)",
+  "intro": "Scale's public-sector work depends on AI that is reliable, observable and explainable. In HQ, my platform of Claude and Codex agents, I built a supervisor, reliable model calls and cost logging; at Proof of Talk I own one platform from architecture to deployment. This page shows both.",
+  "why": "You want one engineer to own agents, evaluations and the backend for a client; that is how I build my own systems.",
+  "cases": [
+    "hq",
+    "proof-of-talk"
+  ],
+  "cv": true,
+  "lang": "en",
+  "made": "2026-12-14"
+}

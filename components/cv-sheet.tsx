@@ -1,12 +1,12 @@
 import { award, education, me, type Experience, type Skill } from "@/lib/cv";
 import { contact } from "@/lib/site";
 
-export type CvSheetProps = { title: string; line: string; summary: string; experience: Experience[]; skills: Skill[] };
+export type CvSheetProps = { title: string; line: string; summary: string; experience: Experience[]; skills: Skill[]; email?: string };
 
 const head = "text-[7.8pt] font-semibold uppercase tracking-[0.12em] text-[#d9363e]";
 const bare = (u: string) => u.replace(/^https?:\/\/(www\.)?/, "");
 
-export function CvSheet({ title, line, summary, experience, skills }: CvSheetProps) {
+export function CvSheet({ title, line, summary, experience, skills, email = contact.email }: CvSheetProps) {
   return (
     <div className="flex min-h-screen justify-center bg-sunk py-10 print:block print:bg-white print:py-0">
       <style>{`@page { size: A4; margin: 0 } @media print { html, body { background: #fff } }`}</style>
@@ -19,7 +19,7 @@ export function CvSheet({ title, line, summary, experience, skills }: CvSheetPro
             {title} <span className="text-[#86868b]">·</span> <span className="text-[#55555c]">{line}</span>
           </p>
           <p className="mt-[1.6mm] text-[8.2pt] text-[#55555c]">
-            Beirut, Lebanon · open to remote work or relocation · {contact.email} · danizein.me · {bare(contact.linkedin)}
+            Beirut, Lebanon · open to remote work or relocation · {email} · danizein.me · {bare(contact.linkedin)}
           </p>
         </header>
 

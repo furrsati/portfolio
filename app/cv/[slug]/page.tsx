@@ -11,5 +11,5 @@ export const generateStaticParams = () => cvSlugs().map((slug) => ({ slug }));
 export default async function TailoredCv({ params }: { params: Promise<{ slug: string }> }) {
   const cv = getTailoredCv((await params).slug);
   if (!cv) notFound();
-  return <CvSheet {...cv} />;
+  return <CvSheet {...cv} email="zeindani82@gmail.com" />;
 }

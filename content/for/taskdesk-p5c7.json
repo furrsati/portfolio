@@ -1,0 +1,14 @@
+{
+  "slug": "taskdesk-p5c7",
+  "company": "Taskdesk",
+  "role": "Software Engineer",
+  "intro": "Taskdesk runs Claude Code and Codex agents on your own server and keeps a person in control. HQ, my own platform, orchestrates both across five projects with a task queue, scheduled runs, shared memory and a supervisor, and I use it every day. This page shows HQ and the platform I run at Proof of Talk.",
+  "why": "You build the product I already use for myself: agents that run on their own and ask a person only when it matters.",
+  "cases": [
+    "hq",
+    "proof-of-talk"
+  ],
+  "cv": true,
+  "lang": "en",
+  "made": "2026-12-14"
+}
