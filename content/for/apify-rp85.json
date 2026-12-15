@@ -1,0 +1,14 @@
+{
+  "slug": "apify-rp85",
+  "company": "Apify",
+  "role": "Senior Developer / Agentic Experience Engineer, Creators",
+  "intro": "Apify's Builders team is teaching coding agents like Claude Code and Codex to go from an empty folder to a running Actor. I work the other side of that loop every day: HQ is a system of Claude and Codex agents that take a plan to shipped software, and I write TypeScript and Node.js for a living. This page shows that work and the platform I run at Proof of Talk.",
+  "why": "You want someone who builds for builders and whose own workflow already runs on coding agents.",
+  "cases": [
+    "hq",
+    "proof-of-talk"
+  ],
+  "cv": true,
+  "lang": "en",
+  "made": "2026-12-15"
+}

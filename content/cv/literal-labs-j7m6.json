@@ -1,0 +1,75 @@
+{
+  "slug": "literal-labs-j7m6",
+  "summary": "I build AI systems end to end: full-stack products, automations and agents. Creator of HQ, where Claude and Codex agents plan, build, review and ship software. Technical lead at Proof of Talk, owning the whole platform in TypeScript, Next.js and Postgres. Founder of Furrsati, live on the App Store and Google Play. Arabic, English and French.",
+  "experience": [
+    {
+      "org": "HQ, multi-agent AI platform",
+      "points": [
+        0,
+        1
+      ]
+    },
+    {
+      "org": "Proof of Talk",
+      "points": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "org": "Client projects",
+      "points": [
+        1
+      ]
+    },
+    {
+      "org": "Furrsati",
+      "points": [
+        2,
+        0
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "group": "AI",
+      "items": [
+        "Multi-agent orchestration",
+        "supervisor agents",
+        "agent memory",
+        "LLM reliability (circuit breakers, retries, cost tracking)",
+        "AI fact-checking",
+        "Claude",
+        "Codex"
+      ]
+    },
+    {
+      "group": "Engineering",
+      "items": [
+        "TypeScript",
+        "React",
+        "Next.js",
+        "Node.js",
+        "Fastify",
+        "PostgreSQL",
+        "Supabase"
+      ]
+    },
+    {
+      "group": "Delivery",
+      "items": [
+        "Vercel",
+        "zero-downtime migrations",
+        "Git"
+      ]
+    },
+    {
+      "group": "Business",
+      "items": [
+        "Product strategy",
+        "planning"
+      ]
+    }
+  ]
+}

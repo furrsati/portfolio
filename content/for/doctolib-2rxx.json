@@ -1,0 +1,15 @@
+{
+  "slug": "doctolib-2rxx",
+  "company": "Doctolib",
+  "role": "Senior Agents Platform Engineer",
+  "intro": "Doctolib's TIGER team is building the platform where a feature team declares an agent once and gets a secure, production-grade one: a shared runtime, a GenAI gateway, evaluation and an audit trail. HQ solves a smaller version of the same problems: a crash-safe queue, shared memory, a supervisor that escalates, and guardrails that fail closed. Furrsati's AI calls run behind a circuit breaker with a cost log on every one.",
+  "why": "You want an engineer who has built the runtime, the guardrails and the cost controls for agents, and shipped them.",
+  "cases": [
+    "hq",
+    "furrsati",
+    "proof-of-talk"
+  ],
+  "cv": true,
+  "lang": "en",
+  "made": "2026-12-15"
+}

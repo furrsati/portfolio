@@ -1,0 +1,75 @@
+{
+  "slug": "qonto-3cfo",
+  "summary": "I build AI agent systems and the products around them. Creator of HQ, a company run by Claude and Codex agents that plan, build, review and ship software, with a doctor that repairs the system and a review of every error. Technical lead at Proof of Talk, where I own the whole stack and its automations. I work in TypeScript and speak Arabic, English and French.",
+  "experience": [
+    {
+      "org": "HQ, multi-agent AI platform",
+      "points": [
+        0,
+        1
+      ]
+    },
+    {
+      "org": "Proof of Talk",
+      "points": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "org": "Furrsati",
+      "points": [
+        2,
+        0
+      ]
+    },
+    {
+      "org": "Client projects",
+      "points": [
+        1
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "group": "AI",
+      "items": [
+        "Multi-agent orchestration",
+        "supervisor agents",
+        "agent memory",
+        "LLM reliability (circuit breakers, retries, cost tracking)",
+        "AI fact-checking",
+        "Claude",
+        "Codex"
+      ]
+    },
+    {
+      "group": "Engineering",
+      "items": [
+        "TypeScript",
+        "Node.js",
+        "Fastify",
+        "PostgreSQL",
+        "Supabase",
+        "Redis"
+      ]
+    },
+    {
+      "group": "Delivery",
+      "items": [
+        "Vercel",
+        "zero-downtime migrations",
+        "Git"
+      ]
+    },
+    {
+      "group": "Business",
+      "items": [
+        "Product strategy",
+        "planning",
+        "pitching"
+      ]
+    }
+  ]
+}

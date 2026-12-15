@@ -1,0 +1,14 @@
+{
+  "slug": "literal-labs-j7m6",
+  "company": "Literal Labs",
+  "role": "Full-stack / Forward Deployed Engineer (2027 hiring)",
+  "intro": "Literal Labs trains small, fast models that run on the hardware people already own, and ModelMill is the platform customers use to train, benchmark and deploy them. I build the web apps, APIs and agent workflows around models like that: HQ runs Claude and Codex agents end to end, and at Proof of Talk I own one platform from a guest's first click to the day of the event.",
+  "why": "You want a full-stack engineer who can build the product around the model, with agents in the workflow.",
+  "cases": [
+    "hq",
+    "proof-of-talk"
+  ],
+  "cv": true,
+  "lang": "en",
+  "made": "2026-12-15"
+}

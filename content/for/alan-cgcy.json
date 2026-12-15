@@ -1,0 +1,15 @@
+{
+  "slug": "alan-cgcy",
+  "company": "Alan",
+  "role": "Fullstack Software Engineer, Agentic Platform",
+  "intro": "Alan's Agentic Platform team is building the paved road every Alaner uses to build, run and improve agents: one runtime, durable sessions, a tool gateway, evaluation. HQ is a small version of the same problem: agents on a crash-safe queue with shared memory, a supervisor that escalates, and guardrails that fail closed. I am full-stack, and Furrsati's AI runs behind a circuit breaker with a cost log on every call.",
+  "why": "You want a full-stack engineer who has already built agent infrastructure and shipped products on top of it.",
+  "cases": [
+    "hq",
+    "furrsati",
+    "proof-of-talk"
+  ],
+  "cv": true,
+  "lang": "en",
+  "made": "2026-12-15"
+}

@@ -1,0 +1,15 @@
+{
+  "slug": "cresta-7ech",
+  "company": "Cresta",
+  "role": "Senior Forward Deployed Engineer (AI Agent), UK",
+  "intro": "Cresta's AI Agent team deploys agents inside customers' systems and keeps them reliable and cost-effective. That is work I have done end to end: at Furrsati, AI that reads identity documents and matches people, behind a circuit breaker, retries and a cost log on every call; at Yalla Trivia, an AI engine checked by two model families with a person approving every item. This page shows both, and HQ, where I run agents across five projects.",
+  "why": "You want an engineer who builds agents, wires them to real systems and owns them in production beside customers.",
+  "cases": [
+    "furrsati",
+    "yalla-trivia",
+    "hq"
+  ],
+  "cv": true,
+  "lang": "en",
+  "made": "2026-12-15"
+}

@@ -1,0 +1,14 @@
+{
+  "slug": "qonto-3cfo",
+  "company": "Qonto",
+  "role": "Staff Product Engineer, AI Core",
+  "intro": "Qonto's AI Core team is building an AI Software Factory, starting with bugs that fix themselves within 48 hours. HQ, my own system, is a small version of that idea: Claude and Codex agents that plan, build, review and ship software from a crash-safe queue, with a supervisor that escalates only what needs a person and a doctor that repairs the system when something breaks. This page shows it next to the platform I run at Proof of Talk.",
+  "why": "You want a product-minded engineer who treats agents as the factory and engineers as the users.",
+  "cases": [
+    "hq",
+    "proof-of-talk"
+  ],
+  "cv": true,
+  "lang": "en",
+  "made": "2026-12-15"
+}
