@@ -1,0 +1,75 @@
+{
+  "slug": "cresta-7ech",
+  "summary": "I build AI systems for real businesses and see them through to production. Founder of Furrsati, where Claude reads identity documents and matches clients with freelancers, with a cost log on every call. Built the AI question engine at Yalla Trivia, checked by two model families. Technical lead at Proof of Talk; creator of HQ, which runs Claude and Codex agents. Arabic, English and French.",
+  "experience": [
+    {
+      "org": "Furrsati",
+      "points": [
+        2,
+        0
+      ]
+    },
+    {
+      "org": "Client projects",
+      "points": [
+        1,
+        0
+      ]
+    },
+    {
+      "org": "Proof of Talk",
+      "points": [
+        1,
+        0,
+        2
+      ]
+    },
+    {
+      "org": "HQ, multi-agent AI platform",
+      "points": [
+        0
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "group": "AI",
+      "items": [
+        "Multi-agent orchestration",
+        "supervisor agents",
+        "agent memory",
+        "LLM reliability (circuit breakers, retries, cost tracking)",
+        "AI fact-checking",
+        "Claude",
+        "Codex"
+      ]
+    },
+    {
+      "group": "Engineering",
+      "items": [
+        "TypeScript",
+        "Node.js",
+        "PostgreSQL",
+        "Supabase",
+        "Redis",
+        "Stripe"
+      ]
+    },
+    {
+      "group": "Delivery",
+      "items": [
+        "Vercel",
+        "zero-downtime migrations",
+        "Git"
+      ]
+    },
+    {
+      "group": "Business",
+      "items": [
+        "Product strategy",
+        "planning",
+        "pitching"
+      ]
+    }
+  ]
+}

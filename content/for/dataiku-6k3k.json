@@ -1,0 +1,15 @@
+{
+  "slug": "dataiku-6k3k",
+  "company": "Dataiku",
+  "role": "GenAI Engineer",
+  "intro": "Dataiku's GenAI Engineer builds internal agents, the tools those agents use and the web apps around them, on top of third-party models. That is the shape of my own work: Claude behind a circuit breaker and a cost log at Furrsati, an AI engine that fact-checks with two model families at Yalla Trivia, and agents of my own in HQ. This page shows those next to the platform I run at Proof of Talk.",
+  "why": "You want an engineer who builds the agent, its tools and the app around it, and keeps cost and checks visible.",
+  "cases": [
+    "furrsati",
+    "yalla-trivia",
+    "hq"
+  ],
+  "cv": true,
+  "lang": "en",
+  "made": "2026-12-15"
+}

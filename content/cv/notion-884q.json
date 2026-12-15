@@ -1,0 +1,72 @@
+{
+  "slug": "notion-884q",
+  "summary": "I turn how a business works into software it can run on, and put AI into the workflow: the strategy, the architecture and the build. Technical lead at Proof of Talk, where one platform and a CRM with automations written in plain sentences replaced scattered tools. Creator of HQ, a system of Claude and Codex agents. Client work since 2020. Arabic, English and French.",
+  "experience": [
+    {
+      "org": "Proof of Talk",
+      "points": [
+        1,
+        2,
+        0
+      ]
+    },
+    {
+      "org": "HQ, multi-agent AI platform",
+      "points": [
+        0
+      ]
+    },
+    {
+      "org": "Client projects",
+      "points": [
+        1,
+        2
+      ]
+    },
+    {
+      "org": "Furrsati",
+      "points": [
+        2
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "group": "AI",
+      "items": [
+        "Multi-agent orchestration",
+        "supervisor agents",
+        "agent memory",
+        "Claude",
+        "Codex"
+      ]
+    },
+    {
+      "group": "Engineering",
+      "items": [
+        "TypeScript",
+        "Next.js",
+        "PostgreSQL",
+        "Supabase",
+        "Stripe"
+      ]
+    },
+    {
+      "group": "Delivery",
+      "items": [
+        "Vercel",
+        "zero-downtime migrations",
+        "Git"
+      ]
+    },
+    {
+      "group": "Business",
+      "items": [
+        "Product strategy",
+        "planning",
+        "go-to-market",
+        "pitching"
+      ]
+    }
+  ]
+}

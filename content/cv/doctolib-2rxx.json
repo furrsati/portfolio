@@ -1,0 +1,74 @@
+{
+  "slug": "doctolib-2rxx",
+  "summary": "I build AI agent systems and the infrastructure around them. Creator of HQ: Claude and Codex agents on a crash-safe task queue with shared memory, scheduled runs and a supervisor agent that escalates only what needs a person. Founder of Furrsati, where every AI call runs with a circuit breaker, retries and a cost log. Technical lead at Proof of Talk. Arabic, English and French.",
+  "experience": [
+    {
+      "org": "HQ, multi-agent AI platform",
+      "points": [
+        0,
+        1
+      ]
+    },
+    {
+      "org": "Furrsati",
+      "points": [
+        2,
+        0,
+        1
+      ]
+    },
+    {
+      "org": "Proof of Talk",
+      "points": [
+        0,
+        2
+      ]
+    },
+    {
+      "org": "Client projects",
+      "points": [
+        1
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "group": "AI",
+      "items": [
+        "Multi-agent orchestration",
+        "supervisor agents",
+        "agent memory",
+        "LLM reliability (circuit breakers, retries, cost tracking)",
+        "AI fact-checking",
+        "Claude",
+        "Codex"
+      ]
+    },
+    {
+      "group": "Engineering",
+      "items": [
+        "TypeScript",
+        "Node.js",
+        "Fastify",
+        "PostgreSQL",
+        "Redis",
+        "Supabase"
+      ]
+    },
+    {
+      "group": "Delivery",
+      "items": [
+        "Vercel",
+        "zero-downtime migrations",
+        "Git"
+      ]
+    },
+    {
+      "group": "Business",
+      "items": [
+        "planning",
+        "Product strategy"
+      ]
+    }
+  ]
+}

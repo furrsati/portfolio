@@ -1,0 +1,70 @@
+{
+  "slug": "apify-rp85",
+  "summary": "I build AI agent systems and the tools around them. Creator of HQ, where Claude and Codex agents take a plan to shipped software on their own, with shared memory and a supervisor agent. Technical lead at Proof of Talk and founder of Furrsati. I write TypeScript and Node.js every day, and speak Arabic, English and French.",
+  "experience": [
+    {
+      "org": "HQ, multi-agent AI platform",
+      "points": [
+        0,
+        1
+      ]
+    },
+    {
+      "org": "Client projects",
+      "points": [
+        1,
+        0
+      ]
+    },
+    {
+      "org": "Proof of Talk",
+      "points": [
+        0,
+        2
+      ]
+    },
+    {
+      "org": "Furrsati",
+      "points": [
+        2
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "group": "AI",
+      "items": [
+        "Multi-agent orchestration",
+        "supervisor agents",
+        "agent memory",
+        "Claude",
+        "Codex"
+      ]
+    },
+    {
+      "group": "Engineering",
+      "items": [
+        "TypeScript",
+        "Node.js",
+        "Fastify",
+        "Next.js",
+        "React",
+        "PostgreSQL"
+      ]
+    },
+    {
+      "group": "Delivery",
+      "items": [
+        "Vercel",
+        "Git"
+      ]
+    },
+    {
+      "group": "Business",
+      "items": [
+        "Product strategy",
+        "planning"
+      ]
+    }
+  ]
+}

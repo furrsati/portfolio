@@ -1,0 +1,71 @@
+{
+  "slug": "dataiku-6k3k",
+  "summary": "I build AI agent systems and the web apps that put them to work. At Furrsati, Claude reads identity documents and matches clients with freelancers, behind a circuit breaker with a cost log on every call. At Yalla Trivia, an AI engine drafts, de-duplicates and fact-checks questions with two model families. Creator of HQ. Front ends in TypeScript and React. Arabic, English and French.",
+  "experience": [
+    {
+      "org": "Furrsati",
+      "points": [
+        2,
+        0
+      ]
+    },
+    {
+      "org": "Client projects",
+      "points": [
+        1,
+        0
+      ]
+    },
+    {
+      "org": "HQ, multi-agent AI platform",
+      "points": [
+        0
+      ]
+    },
+    {
+      "org": "Proof of Talk",
+      "points": [
+        1
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "group": "AI",
+      "items": [
+        "Multi-agent orchestration",
+        "supervisor agents",
+        "agent memory",
+        "LLM reliability (circuit breakers, retries, cost tracking)",
+        "AI fact-checking",
+        "Claude",
+        "Codex"
+      ]
+    },
+    {
+      "group": "Engineering",
+      "items": [
+        "TypeScript",
+        "React",
+        "Next.js",
+        "Node.js",
+        "PostgreSQL",
+        "Supabase"
+      ]
+    },
+    {
+      "group": "Delivery",
+      "items": [
+        "Vercel",
+        "Git"
+      ]
+    },
+    {
+      "group": "Business",
+      "items": [
+        "Product strategy",
+        "planning"
+      ]
+    }
+  ]
+}
