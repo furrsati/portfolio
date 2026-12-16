@@ -1,0 +1,82 @@
+{
+  "slug": "openai-6w3k",
+  "summary": "I take AI from a first idea to a live product for real customers. Technical lead at Proof of Talk, the summit held in the Louvre in Paris and Abu Dhabi; founder of Furrsati, live on the App Store, Google Play and the web, with AI inside; creator of HQ, which runs Claude and Codex agents. Arabic, English and French.",
+  "experience": [
+    {
+      "org": "Proof of Talk",
+      "points": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "org": "Furrsati",
+      "points": [
+        2,
+        0,
+        1
+      ]
+    },
+    {
+      "org": "HQ, multi-agent AI platform",
+      "points": [
+        0,
+        1
+      ]
+    },
+    {
+      "org": "Client projects",
+      "points": [
+        1,
+        0,
+        2
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "group": "AI",
+      "items": [
+        "Multi-agent orchestration",
+        "supervisor agents",
+        "agent memory",
+        "LLM reliability (circuit breakers, retries, cost tracking)",
+        "AI fact-checking",
+        "Claude",
+        "Codex"
+      ]
+    },
+    {
+      "group": "Engineering",
+      "items": [
+        "TypeScript",
+        "React",
+        "Next.js",
+        "React Native",
+        "Node.js",
+        "PostgreSQL",
+        "Supabase",
+        "Stripe"
+      ]
+    },
+    {
+      "group": "Delivery",
+      "items": [
+        "Vercel",
+        "App Store and Google Play releases",
+        "zero-downtime migrations",
+        "Git"
+      ]
+    },
+    {
+      "group": "Business",
+      "items": [
+        "Product strategy",
+        "planning",
+        "pitching"
+      ]
+    }
+  ]
+}

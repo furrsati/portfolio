@@ -1,0 +1,15 @@
+{
+  "slug": "openai-6w3k",
+  "company": "OpenAI",
+  "role": "Forward Deployed Engineer, UAE",
+  "intro": "Forward deployed work is scoping a customer's problem, then building the full-stack system that solves it. I do that as technical lead of Proof of Talk, a summit held in Paris and Abu Dhabi, and I have shipped AI features in production at Furrsati and Yalla Trivia. I speak Arabic, English and French, and I would be glad to build in the Gulf.",
+  "why": "Full-stack delivery with AI in production, and the technology of a summit that is held in Abu Dhabi.",
+  "cases": [
+    "proof-of-talk",
+    "furrsati",
+    "hq"
+  ],
+  "cv": true,
+  "lang": "en",
+  "made": "2026-12-16"
+}
