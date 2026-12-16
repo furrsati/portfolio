@@ -1,0 +1,78 @@
+{
+  "slug": "nabla-8j4v",
+  "summary": "I build products people rely on, with AI inside. Founder and lead engineer of Furrsati: web, iOS and Android, payments and an admin, in English, French and Arabic. Technical lead at Proof of Talk in Paris and Abu Dhabi. Creator of HQ, which runs Claude and Codex agents. Full-stack in TypeScript and React.",
+  "experience": [
+    {
+      "org": "Furrsati",
+      "points": [
+        0,
+        2,
+        1
+      ]
+    },
+    {
+      "org": "Client projects",
+      "points": [
+        0,
+        1
+      ]
+    },
+    {
+      "org": "Proof of Talk",
+      "points": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "org": "HQ, multi-agent AI platform",
+      "points": [
+        0
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "group": "Engineering",
+      "items": [
+        "TypeScript",
+        "React",
+        "Next.js",
+        "React Native",
+        "Expo",
+        "Node.js",
+        "PostgreSQL",
+        "Supabase",
+        "Stripe"
+      ]
+    },
+    {
+      "group": "AI",
+      "items": [
+        "Multi-agent orchestration",
+        "supervisor agents",
+        "agent memory",
+        "LLM reliability (circuit breakers, retries, cost tracking)",
+        "AI fact-checking",
+        "Claude",
+        "Codex"
+      ]
+    },
+    {
+      "group": "Delivery",
+      "items": [
+        "Vercel",
+        "App Store and Google Play releases",
+        "Git"
+      ]
+    },
+    {
+      "group": "Business",
+      "items": [
+        "Product strategy",
+        "planning"
+      ]
+    }
+  ]
+}

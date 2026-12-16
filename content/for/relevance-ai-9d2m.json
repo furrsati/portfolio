@@ -1,0 +1,14 @@
+{
+  "slug": "relevance-ai-9d2m",
+  "company": "Relevance AI",
+  "role": "Senior AI Platform Engineer",
+  "intro": "Your role is the factory where coding agents pick up a task, build it, test it, review it and ship it safely. That is the system I built for myself: HQ runs Claude and Codex agents from a crash-safe queue, with a supervisor, shared memory and guardrails that fail closed. I would bring that, plus a habit of owning reliability, to your engineering team.",
+  "why": "The role is the agent factory I already run every day in HQ.",
+  "cases": [
+    "hq",
+    "proof-of-talk"
+  ],
+  "cv": true,
+  "lang": "en",
+  "made": "2026-12-16"
+}

@@ -1,0 +1,15 @@
+{
+  "slug": "h-company-4q8r",
+  "company": "H Company",
+  "role": "Forward Deployed Engineer",
+  "intro": "Your forward deployed team turns a customer's most important multi-step task into an agent that works inside their systems. I do that every day: in HQ I run Claude and Codex agents under a supervisor, and at Furrsati I connected AI to identity documents, matching and payments in production. I work in French and English, so I can sit with a customer in Paris and ship the same week.",
+  "why": "A team that ships agents into customers' real systems, and a builder who has done it end to end.",
+  "cases": [
+    "hq",
+    "furrsati",
+    "yalla-trivia"
+  ],
+  "cv": true,
+  "lang": "en",
+  "made": "2026-12-16"
+}

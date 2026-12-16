@@ -1,0 +1,78 @@
+{
+  "slug": "ramp-5t9c",
+  "summary": "I build full products with AI inside, from the interface to the data behind it. Founder and lead engineer of Furrsati, live on iOS, Android and web; built an ERP dashboard for sales, P&L, VAT and stock; technical lead at Proof of Talk. Full-stack in TypeScript and React, and creator of HQ, which runs Claude and Codex agents.",
+  "experience": [
+    {
+      "org": "Furrsati",
+      "points": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "org": "Client projects",
+      "points": [
+        2,
+        1,
+        0
+      ]
+    },
+    {
+      "org": "Proof of Talk",
+      "points": [
+        0,
+        1
+      ]
+    },
+    {
+      "org": "HQ, multi-agent AI platform",
+      "points": [
+        0
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "group": "Engineering",
+      "items": [
+        "TypeScript",
+        "React",
+        "Next.js",
+        "React Native",
+        "Node.js",
+        "Fastify",
+        "PostgreSQL",
+        "Redis",
+        "Stripe"
+      ]
+    },
+    {
+      "group": "AI",
+      "items": [
+        "Multi-agent orchestration",
+        "supervisor agents",
+        "agent memory",
+        "LLM reliability (circuit breakers, retries, cost tracking)",
+        "AI fact-checking",
+        "Claude",
+        "Codex"
+      ]
+    },
+    {
+      "group": "Delivery",
+      "items": [
+        "Vercel",
+        "App Store and Google Play releases",
+        "Git"
+      ]
+    },
+    {
+      "group": "Business",
+      "items": [
+        "Product strategy",
+        "planning"
+      ]
+    }
+  ]
+}

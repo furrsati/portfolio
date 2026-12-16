@@ -1,0 +1,15 @@
+{
+  "slug": "ramp-5t9c",
+  "company": "Ramp",
+  "role": "Applied AI Engineer, Fullstack",
+  "intro": "Your Financial Intelligence team turns messy financial data into dense, trustworthy screens that agents can work with. I build in that space: an ERP dashboard for sales, P&L, VAT and stock, and Furrsati's payments, where money has to split to the cent. I work in TypeScript and React and use coding agents every day.",
+  "why": "Data-dense, money-critical product work with AI, in the stack I use daily.",
+  "cases": [
+    "furrsati",
+    "hq",
+    "proof-of-talk"
+  ],
+  "cv": true,
+  "lang": "en",
+  "made": "2026-12-16"
+}

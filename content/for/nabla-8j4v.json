@@ -1,0 +1,15 @@
+{
+  "slug": "nabla-8j4v",
+  "company": "Nabla",
+  "role": "Senior Full Stack Engineer",
+  "intro": "A clinician has no time for a tool that fails, so your product has to be fast, trusted and work everywhere: web, desktop and mobile. I build that way: Furrsati runs on iOS, Android and web with AI features behind a circuit breaker and a cost log, and I am used to working in French and English. My work at Proof of Talk, the Louvre summit, is for a Paris audience.",
+  "why": "A product where AI has to be reliable and invisible, on web and mobile, in Paris.",
+  "cases": [
+    "furrsati",
+    "collabfront",
+    "hq"
+  ],
+  "cv": true,
+  "lang": "en",
+  "made": "2026-12-16"
+}

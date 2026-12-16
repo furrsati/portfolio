@@ -1,0 +1,76 @@
+{
+  "slug": "relevance-ai-9d2m",
+  "summary": "I build the factory that agents ship through. Creator of HQ: Claude and Codex agents take a plan, build it, review each other's work and ship it, from a crash-safe queue with a supervisor that escalates only what needs a person. Sole owner of the technology at Proof of Talk, including a zero-downtime platform migration.",
+  "experience": [
+    {
+      "org": "HQ, multi-agent AI platform",
+      "points": [
+        0,
+        1
+      ]
+    },
+    {
+      "org": "Proof of Talk",
+      "points": [
+        0,
+        2,
+        1
+      ]
+    },
+    {
+      "org": "Furrsati",
+      "points": [
+        2,
+        1
+      ]
+    },
+    {
+      "org": "Client projects",
+      "points": [
+        1
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "group": "AI",
+      "items": [
+        "Multi-agent orchestration",
+        "supervisor agents",
+        "agent memory",
+        "LLM reliability (circuit breakers, retries, cost tracking)",
+        "AI fact-checking",
+        "Claude",
+        "Codex"
+      ]
+    },
+    {
+      "group": "Engineering",
+      "items": [
+        "TypeScript",
+        "React",
+        "Next.js",
+        "Node.js",
+        "Fastify",
+        "PostgreSQL",
+        "Redis"
+      ]
+    },
+    {
+      "group": "Delivery",
+      "items": [
+        "Vercel",
+        "DNS",
+        "zero-downtime migrations",
+        "Git"
+      ]
+    },
+    {
+      "group": "Business",
+      "items": [
+        "Product strategy",
+        "planning"
+      ]
+    }
+  ]
+}

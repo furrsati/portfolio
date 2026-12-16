@@ -1,0 +1,15 @@
+{
+  "slug": "polyai-2x7n",
+  "company": "PolyAI",
+  "role": "Forward Deployed Engineer, Agentic AI",
+  "intro": "Your agents answer real phone calls, so they either work or they do not. I build AI that has to work: at Furrsati, Claude runs behind a circuit breaker with retries and a cost log on every call, and at Yalla Trivia two model families check each other's output. I would bring that reliability habit to your customers' agents.",
+  "why": "Agents that must work in the real world, from someone who builds the reliability around them.",
+  "cases": [
+    "furrsati",
+    "yalla-trivia",
+    "hq"
+  ],
+  "cv": true,
+  "lang": "en",
+  "made": "2026-12-16"
+}
