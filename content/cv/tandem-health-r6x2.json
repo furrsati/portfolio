@@ -1,0 +1,74 @@
+{
+  "slug": "tandem-health-r6x2",
+  "summary": "I build full-stack products with AI inside them, from the interface to the model calls. Builder of an admin with an AI engine that drafts and fact-checks 7,516 approved questions with two model families, and of HQ, a platform of Claude agents. Technical lead at Proof of Talk.",
+  "experience": [
+    {
+      "org": "Client projects",
+      "points": [
+        1,
+        0
+      ]
+    },
+    {
+      "org": "Furrsati",
+      "points": [
+        2,
+        0
+      ]
+    },
+    {
+      "org": "HQ, multi-agent AI platform",
+      "points": [
+        0,
+        1
+      ]
+    },
+    {
+      "org": "Proof of Talk",
+      "points": [
+        0,
+        1
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "group": "AI",
+      "items": [
+        "Multi-agent orchestration",
+        "supervisor agents",
+        "agent memory",
+        "LLM reliability (circuit breakers, retries, cost tracking)",
+        "Claude",
+        "Codex",
+        "AI fact-checking"
+      ]
+    },
+    {
+      "group": "Engineering",
+      "items": [
+        "TypeScript",
+        "React",
+        "Next.js",
+        "Node.js",
+        "PostgreSQL",
+        "Supabase"
+      ]
+    },
+    {
+      "group": "Delivery",
+      "items": [
+        "Vercel",
+        "zero-downtime migrations",
+        "Git"
+      ]
+    },
+    {
+      "group": "Business",
+      "items": [
+        "Product strategy",
+        "planning"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "slug": "tandem-health-r6x2",
+  "company": "Tandem Health",
+  "role": "AI Engineer (Stockholm)",
+  "intro": "Tandem is building an LLM-centred clinical assistant that thousands of care organisations already use. I build full-stack products with AI inside them: an admin whose AI engine drafts and fact-checks questions with two model families, and HQ, my own platform of Claude agents. This page shows that work.",
+  "why": "A full-stack LLM product in production, in TypeScript and React, is the work I do.",
+  "cases": [
+    "yalla-trivia",
+    "hq",
+    "proof-of-talk"
+  ],
+  "cv": true,
+  "lang": "en",
+  "made": "2026-12-17"
+}
