@@ -1,0 +1,14 @@
+{
+  "slug": "vercel-m4q8",
+  "company": "Vercel",
+  "role": "Forward-Deployed Engineer (London or Berlin)",
+  "intro": "Vercel's forward-deployed engineers go inside a customer, move legacy front ends to Next.js and ship production AI agents. I led that kind of move at Proof of Talk, off a 50-plugin WordPress site onto Next.js with 42 redirects and no URL lost, and I built HQ, my own system of Claude and Codex agents. This page shows both.",
+  "why": "Next.js, Vercel and production agents are already the tools I ship with every day.",
+  "cases": [
+    "proof-of-talk",
+    "hq"
+  ],
+  "cv": true,
+  "lang": "en",
+  "made": "2026-12-17"
+}
