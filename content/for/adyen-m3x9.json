@@ -1,0 +1,14 @@
+{
+  "slug": "adyen-m3x9",
+  "company": "Adyen",
+  "role": "Senior AI Engineer, Forward Deployed Engineering (Amsterdam)",
+  "intro": "Adyen's forward-deployed engineers automate internal processes with AI agents, from support routing to contract review, and hand each system back to the team that owns it. I run that kind of work at Proof of Talk, where the CRM runs automations the team writes in plain sentences, and in HQ, my own platform of Claude and Codex agents. This page shows both.",
+  "why": "Quick proofs of concept that become reliable internal AI systems are how I work.",
+  "cases": [
+    "proof-of-talk",
+    "hq"
+  ],
+  "cv": true,
+  "lang": "en",
+  "made": "2026-12-18"
+}

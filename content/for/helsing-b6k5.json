@@ -1,0 +1,14 @@
+{
+  "slug": "helsing-b6k5",
+  "company": "Helsing",
+  "role": "Deployed AI Engineer (London)",
+  "intro": "Helsing's Deployed AI Engineers take its software into complex, unfamiliar systems and own the outcome from the customer's data to the demonstration. I did that kind of work leading Proof of Talk's move off a 50-plugin WordPress site onto one platform with no URL lost, and I built HQ, my own platform of Claude and Codex agents. This page shows both.",
+  "why": "Owning a system end to end, including taking over ones I did not design, is how I work.",
+  "cases": [
+    "proof-of-talk",
+    "hq"
+  ],
+  "cv": true,
+  "lang": "en",
+  "made": "2026-12-18"
+}

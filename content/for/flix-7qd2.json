@@ -1,0 +1,15 @@
+{
+  "slug": "flix-7qd2",
+  "company": "Flix",
+  "role": "AI Agent Builder, Customer Service (Lisbon)",
+  "intro": "Flix is building a digital workforce of AI agents for customer service and needs a hands-on builder to design, test and tune them in production. I build AI workflows with a person approving what matters: an engine that fact-checks 7,516 approved questions with two model families, and an internal system that reads documents and matches people with the cost of every call logged. This page shows how.",
+  "why": "Prompts, agent logic, quality gates and monitoring are the parts of AI work I enjoy most.",
+  "cases": [
+    "yalla-trivia",
+    "furrsati",
+    "proof-of-talk"
+  ],
+  "cv": true,
+  "lang": "en",
+  "made": "2026-12-18"
+}
