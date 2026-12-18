@@ -1,0 +1,14 @@
+{
+  "slug": "figma-4n8c",
+  "company": "Figma",
+  "role": "Software Engineer, AI Product (London)",
+  "intro": "Figma's Code team is turning design into production code with agents, from Dev Mode to the Figma MCP, and is hiring AI product engineers in London. I build that kind of thing in TypeScript and React: HQ, my own platform where Claude and Codex agents plan, build and ship software, and the Proof of Talk platform, where I am technical lead. This page shows both.",
+  "why": "React, TypeScript and agentic product work are what I ship every day.",
+  "cases": [
+    "proof-of-talk",
+    "hq"
+  ],
+  "cv": true,
+  "lang": "en",
+  "made": "2026-12-18"
+}

@@ -1,0 +1,77 @@
+{
+  "slug": "flix-7qd2",
+  "title": "AI agents and automation builder",
+  "summary": "I put AI into real workflows: agents, integrations and automations with a person approving what matters. Technical lead at Proof of Talk, where the CRM runs automations the team writes in plain sentences, and builder of HQ, a platform of Claude and Codex agents.",
+  "experience": [
+    {
+      "org": "Client projects",
+      "points": [
+        1,
+        0,
+        2
+      ]
+    },
+    {
+      "org": "Furrsati",
+      "points": [
+        2,
+        0,
+        1
+      ]
+    },
+    {
+      "org": "Proof of Talk",
+      "points": [
+        1,
+        3,
+        0,
+        2
+      ]
+    },
+    {
+      "org": "HQ, multi-agent AI platform",
+      "points": [
+        0,
+        1
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "group": "AI",
+      "items": [
+        "LLM reliability (circuit breakers, retries, cost tracking)",
+        "AI fact-checking",
+        "Multi-agent orchestration",
+        "supervisor agents",
+        "agent memory",
+        "Claude",
+        "Codex"
+      ]
+    },
+    {
+      "group": "Engineering",
+      "items": [
+        "TypeScript",
+        "Node.js",
+        "PostgreSQL",
+        "Supabase",
+        "Stripe"
+      ]
+    },
+    {
+      "group": "Business",
+      "items": [
+        "Product strategy",
+        "planning"
+      ]
+    },
+    {
+      "group": "Delivery",
+      "items": [
+        "Vercel",
+        "Git"
+      ]
+    }
+  ]
+}

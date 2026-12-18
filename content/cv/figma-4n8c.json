@@ -1,0 +1,76 @@
+{
+  "slug": "figma-4n8c",
+  "summary": "I build AI products end to end in TypeScript and React: agents that plan, build and ship, and the web platforms around them. Technical lead at Proof of Talk, the Louvre summit, and builder of HQ, a platform of Claude and Codex agents.",
+  "experience": [
+    {
+      "org": "HQ, multi-agent AI platform",
+      "points": [
+        0,
+        1
+      ]
+    },
+    {
+      "org": "Proof of Talk",
+      "points": [
+        1,
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "org": "Client projects",
+      "points": [
+        1,
+        0,
+        2
+      ]
+    },
+    {
+      "org": "Furrsati",
+      "points": [
+        0,
+        2
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "group": "Engineering",
+      "items": [
+        "TypeScript",
+        "React",
+        "Next.js",
+        "React Native",
+        "Node.js",
+        "PostgreSQL",
+        "Supabase"
+      ]
+    },
+    {
+      "group": "AI",
+      "items": [
+        "Multi-agent orchestration",
+        "supervisor agents",
+        "agent memory",
+        "LLM reliability (circuit breakers, retries, cost tracking)",
+        "Claude",
+        "Codex"
+      ]
+    },
+    {
+      "group": "Delivery",
+      "items": [
+        "Vercel",
+        "Git"
+      ]
+    },
+    {
+      "group": "Business",
+      "items": [
+        "Product strategy",
+        "planning"
+      ]
+    }
+  ]
+}
