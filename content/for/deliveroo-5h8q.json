@@ -1,0 +1,14 @@
+{
+  "slug": "deliveroo-5h8q",
+  "company": "Deliveroo",
+  "role": "Software Engineer, AI Tooling Core + Applications (London)",
+  "intro": "MegaTool puts every campaign tool for marketers and operators in one self-serve place, which is the kind of internal platform I like to build. At Proof of Talk I designed one platform to replace scattered tools, with a CRM that runs automations written in plain sentences, and my own HQ runs Claude and Codex agents day to day. This page shows both.",
+  "why": "One self-serve tool that removes manual work is something I have built and run.",
+  "cases": [
+    "proof-of-talk",
+    "hq"
+  ],
+  "cv": true,
+  "lang": "en",
+  "made": "2026-12-19"
+}

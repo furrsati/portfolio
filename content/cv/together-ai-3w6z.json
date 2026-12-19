@@ -1,0 +1,77 @@
+{
+  "slug": "together-ai-3w6z",
+  "summary": "I build agents that run real work and the platform under them. Creator of HQ, a platform of Claude and Codex agents with a crash-safe task queue, shared memory and a supervisor that escalates only what needs a person; technical lead at Proof of Talk, owning its systems end to end.",
+  "experience": [
+    {
+      "org": "HQ, multi-agent AI platform",
+      "points": [
+        0,
+        1
+      ]
+    },
+    {
+      "org": "Proof of Talk",
+      "points": [
+        1,
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "org": "Furrsati",
+      "points": [
+        2,
+        1,
+        0
+      ]
+    },
+    {
+      "org": "Client projects",
+      "points": [
+        1,
+        2
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "group": "AI",
+      "items": [
+        "Multi-agent orchestration",
+        "supervisor agents",
+        "agent memory",
+        "LLM reliability (circuit breakers, retries, cost tracking)",
+        "Claude",
+        "Codex"
+      ]
+    },
+    {
+      "group": "Engineering",
+      "items": [
+        "TypeScript",
+        "Node.js",
+        "Fastify",
+        "PostgreSQL",
+        "Redis",
+        "Supabase",
+        "React"
+      ]
+    },
+    {
+      "group": "Delivery",
+      "items": [
+        "Vercel",
+        "DNS",
+        "zero-downtime migrations",
+        "Git"
+      ]
+    },
+    {
+      "group": "Business",
+      "items": [
+        "planning"
+      ]
+    }
+  ]
+}
