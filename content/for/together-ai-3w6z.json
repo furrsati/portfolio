@@ -1,0 +1,14 @@
+{
+  "slug": "together-ai-3w6z",
+  "company": "Together AI",
+  "role": "Senior Software Engineer, Infra Agent Systems (Amsterdam)",
+  "intro": "Your agents diagnose failures and gather evidence across a huge GPU fleet, then hand the fix to people. HQ, which I built, does the same kind of work for my own products: Claude and Codex agents on a crash-safe queue, shared memory and a supervisor that escalates only what needs a person. This page shows it, next to the systems I run at Proof of Talk.",
+  "why": "I already run production agents with memory, a queue and a supervisor.",
+  "cases": [
+    "hq",
+    "proof-of-talk"
+  ],
+  "cv": true,
+  "lang": "en",
+  "made": "2026-12-19"
+}

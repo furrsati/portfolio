@@ -1,0 +1,15 @@
+{
+  "slug": "appliedai-4x7k",
+  "company": "AppliedAI",
+  "role": "Full Stack Engineer (AI agents, Abu Dhabi)",
+  "intro": "AppliedAI puts AI agents onto client systems in banking, healthcare and insurance, and this role builds them on site with the client. I run an invitation-only summit's systems in Abu Dhabi and Paris and built HQ, my own platform of Claude and Codex agents. I also built a fully right-to-left Arabic app, and I work in Arabic, English and French.",
+  "why": "Building agents on client systems, in Arabic and English, is the work I already do.",
+  "cases": [
+    "proof-of-talk",
+    "hq",
+    "collabfront"
+  ],
+  "cv": true,
+  "lang": "en",
+  "made": "2026-12-19"
+}

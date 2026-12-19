@@ -1,0 +1,14 @@
+{
+  "slug": "solaris-9m2d",
+  "company": "Solaris",
+  "role": "Senior AI Engineer (Berlin)",
+  "intro": "Solaris is turning bank operations into automated, AI-run processes, and this team builds them in TypeScript and Node.js. I own the systems of Proof of Talk, where the CRM runs automations its team writes in plain sentences, and I built HQ, a platform of Claude and Codex agents with retries, cost tracking and a supervisor. This page shows both.",
+  "why": "TypeScript automation with AI in the loop is what I build and run every day.",
+  "cases": [
+    "proof-of-talk",
+    "hq"
+  ],
+  "cv": true,
+  "lang": "en",
+  "made": "2026-12-19"
+}
