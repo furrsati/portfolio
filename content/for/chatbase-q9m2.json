@@ -1,0 +1,11 @@
+{
+  "slug": "chatbase-q9m2",
+  "company": "Chatbase",
+  "role": "Software Engineer (Cairo)",
+  "intro": "Chatbase puts AI agents in front of millions of customer conversations, on TypeScript, Next.js and Supabase. That is the stack I use every day: I own the Next.js and Supabase platform behind Proof of Talk, and I built the AI engine of Yalla Trivia, which checks every question with two model families. This page shows both, and HQ, my platform of Claude agents.",
+  "why": "Same stack, same habit: ship AI features end to end and keep them reliable.",
+  "cases": ["proof-of-talk", "yalla-trivia", "hq"],
+  "cv": true,
+  "lang": "en",
+  "made": "2026-12-20"
+}
