@@ -1,0 +1,17 @@
+{
+  "slug": "chatbase-q9m2",
+  "line": "I ship AI features end to end in TypeScript, Next.js and Supabase.",
+  "summary": "I build and ship AI features across the whole stack: TypeScript, Next.js, Postgres and Supabase, with Claude behind them. Technical lead at Proof of Talk, where I own the platform from architecture to deployment, and builder of an AI question engine that checks facts with two model families and of HQ, a platform of Claude and Codex agents.",
+  "experience": [
+    { "org": "Proof of Talk", "points": [0, 1, 2] },
+    { "org": "Client projects", "points": [1, 0, 2] },
+    { "org": "Furrsati", "points": [2, 0, 1] },
+    { "org": "HQ, multi-agent AI platform", "points": [0] }
+  ],
+  "skills": [
+    { "group": "AI", "items": ["Claude", "LLM reliability (circuit breakers, retries, cost tracking)", "AI fact-checking", "Multi-agent orchestration", "agent memory"] },
+    { "group": "Engineering", "items": ["TypeScript", "Next.js", "React", "Node.js", "PostgreSQL", "Drizzle", "Supabase", "Stripe"] },
+    { "group": "Delivery", "items": ["Vercel", "DNS", "Git"] },
+    { "group": "Business", "items": ["Product strategy", "planning"] }
+  ]
+}

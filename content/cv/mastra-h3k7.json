@@ -1,0 +1,17 @@
+{
+  "slug": "mastra-h3k7",
+  "line": "I build TypeScript agents and ship them to production.",
+  "summary": "I build AI agent systems in TypeScript and run them in production. Creator of HQ, a platform that orchestrates Claude and Codex agents with a crash-safe task queue, shared memory and a supervisor agent, and technical lead at Proof of Talk, where I own a Next.js and Supabase platform from architecture to deployment.",
+  "experience": [
+    { "org": "HQ, multi-agent AI platform", "points": [0, 1] },
+    { "org": "Proof of Talk", "points": [0, 1, 2] },
+    { "org": "Furrsati", "points": [2, 0] },
+    { "org": "Client projects", "points": [1, 0] }
+  ],
+  "skills": [
+    { "group": "AI", "items": ["Multi-agent orchestration", "supervisor agents", "agent memory", "LLM reliability (circuit breakers, retries, cost tracking)", "AI fact-checking", "Claude", "Codex"] },
+    { "group": "Engineering", "items": ["TypeScript", "Node.js", "Fastify", "React", "Next.js", "PostgreSQL", "Redis", "Supabase"] },
+    { "group": "Delivery", "items": ["Vercel", "zero-downtime migrations", "Git"] },
+    { "group": "Business", "items": ["Product strategy", "planning"] }
+  ]
+}

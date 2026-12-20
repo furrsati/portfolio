@@ -1,0 +1,11 @@
+{
+  "slug": "mastra-h3k7",
+  "company": "Mastra",
+  "role": "Product Engineer",
+  "intro": "Mastra's product engineers ship framework features and platform services in TypeScript, and use fleets of agents to do it. I work the same way: HQ, my own platform, runs Claude and Codex agents through a crash-safe task queue with shared memory and a supervisor agent. This page shows HQ and the production systems I own at Proof of Talk.",
+  "why": "Shipping TypeScript with a fleet of agents is how I already work every day.",
+  "cases": ["hq", "yalla-trivia", "proof-of-talk"],
+  "cv": true,
+  "lang": "en",
+  "made": "2026-12-20"
+}
