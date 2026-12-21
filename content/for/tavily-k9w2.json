@@ -1,0 +1,15 @@
+{
+  "slug": "tavily-k9w2",
+  "company": "Tavily",
+  "role": "Forward Deployed Engineer, Enterprise",
+  "intro": "Tavily gives AI agents a way to search and read the web, and its enterprise customers need that turned into production systems. Turning a customer's workflow into working agents and integrations is the work I do, at Proof of Talk and in HQ, my own platform of Claude and Codex agents. This page shows both.",
+  "why": "Customer workflows into working agent systems, from first call to production, is how I already work.",
+  "cases": [
+    "proof-of-talk",
+    "hq",
+    "yalla-trivia"
+  ],
+  "cv": true,
+  "lang": "en",
+  "made": "2026-12-21"
+}

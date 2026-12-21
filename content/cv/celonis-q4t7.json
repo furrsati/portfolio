@@ -1,0 +1,71 @@
+{
+  "slug": "celonis-q4t7",
+  "summary": "I build the systems that let AI agents do real work safely: task queues that survive crashes, shared memory, a supervisor that escalates only what needs a person, and cost tracking on every model call. Technical lead at Proof of Talk and creator of HQ, a platform of Claude and Codex agents.",
+  "experience": [
+    {
+      "org": "HQ, multi-agent AI platform",
+      "points": [
+        0,
+        1
+      ]
+    },
+    {
+      "org": "Proof of Talk",
+      "points": [
+        1,
+        0,
+        2
+      ]
+    },
+    {
+      "org": "Furrsati",
+      "points": [
+        2,
+        1
+      ]
+    },
+    {
+      "org": "Client projects",
+      "points": [
+        1,
+        0
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "group": "AI",
+      "items": [
+        "Multi-agent orchestration",
+        "supervisor agents",
+        "agent memory",
+        "LLM reliability (circuit breakers, retries, cost tracking)",
+        "AI fact-checking",
+        "Claude",
+        "Codex"
+      ]
+    },
+    {
+      "group": "Engineering",
+      "items": [
+        "TypeScript",
+        "Node.js",
+        "PostgreSQL",
+        "Redis",
+        "Supabase",
+        "Stripe"
+      ]
+    },
+    {
+      "group": "Delivery",
+      "items": [
+        "Vercel",
+        "DNS",
+        "zero-downtime migrations",
+        "Git"
+      ]
+    }
+  ],
+  "title": "AI agent platform engineer",
+  "line": "I build agent systems that run reliably, with a person approving what matters."
+}
