@@ -1,0 +1,72 @@
+{
+  "slug": "albert-x5m3",
+  "summary": "I build products people use and put AI inside them, with a person approving what matters. Technical lead at Proof of Talk, founder of Furrsati (live on the App Store and Google Play, with AI in its admin), and creator of HQ, a platform of Claude and Codex agents. BSc 2025.",
+  "experience": [
+    {
+      "org": "Furrsati",
+      "points": [
+        2,
+        0,
+        1
+      ]
+    },
+    {
+      "org": "HQ, multi-agent AI platform",
+      "points": [
+        0,
+        1
+      ]
+    },
+    {
+      "org": "Proof of Talk",
+      "points": [
+        1,
+        0
+      ]
+    },
+    {
+      "org": "Client projects",
+      "points": [
+        1,
+        0
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "group": "AI",
+      "items": [
+        "Multi-agent orchestration",
+        "supervisor agents",
+        "LLM reliability (circuit breakers, retries, cost tracking)",
+        "AI fact-checking",
+        "Claude",
+        "Codex"
+      ]
+    },
+    {
+      "group": "Engineering",
+      "items": [
+        "TypeScript",
+        "React",
+        "Next.js",
+        "React Native",
+        "Expo",
+        "Node.js",
+        "PostgreSQL",
+        "Supabase",
+        "Stripe"
+      ]
+    },
+    {
+      "group": "Delivery",
+      "items": [
+        "Vercel",
+        "App Store and Google Play releases",
+        "Git"
+      ]
+    }
+  ],
+  "title": "AI product engineer",
+  "line": "I ship products with AI inside, from the first plan to the store."
+}

@@ -1,0 +1,72 @@
+{
+  "slug": "picnic-v6d4",
+  "summary": "I build web and mobile products end to end in TypeScript, React and React Native, with AI inside, from the first plan to the App Store. Founder of Furrsati (iOS, Android and web, in three languages), technical lead at Proof of Talk, and creator of HQ, a platform of Claude and Codex agents.",
+  "experience": [
+    {
+      "org": "Furrsati",
+      "points": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "org": "Client projects",
+      "points": [
+        0,
+        1
+      ]
+    },
+    {
+      "org": "Proof of Talk",
+      "points": [
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "org": "HQ, multi-agent AI platform",
+      "points": [
+        0,
+        1
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "group": "Engineering",
+      "items": [
+        "TypeScript",
+        "React",
+        "Next.js",
+        "React Native",
+        "Expo",
+        "Node.js",
+        "PostgreSQL",
+        "Supabase",
+        "Stripe"
+      ]
+    },
+    {
+      "group": "AI",
+      "items": [
+        "Multi-agent orchestration",
+        "supervisor agents",
+        "LLM reliability (circuit breakers, retries, cost tracking)",
+        "Claude",
+        "Codex"
+      ]
+    },
+    {
+      "group": "Delivery",
+      "items": [
+        "Vercel",
+        "App Store and Google Play releases",
+        "Git"
+      ]
+    }
+  ],
+  "title": "Product engineer, React and React Native",
+  "line": "I ship web and mobile products people use, with AI inside."
+}

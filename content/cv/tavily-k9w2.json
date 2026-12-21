@@ -1,0 +1,73 @@
+{
+  "slug": "tavily-k9w2",
+  "summary": "I take a company's real workflow and turn it into a working system with agents, integrations and automations, then hand it over running. Technical lead at Proof of Talk, builder of HQ, a platform of Claude and Codex agents, and of Furrsati, live on the App Store and Google Play.",
+  "experience": [
+    {
+      "org": "Proof of Talk",
+      "points": [
+        1,
+        0,
+        3,
+        2
+      ]
+    },
+    {
+      "org": "HQ, multi-agent AI platform",
+      "points": [
+        0,
+        1
+      ]
+    },
+    {
+      "org": "Client projects",
+      "points": [
+        1,
+        0,
+        2
+      ]
+    },
+    {
+      "org": "Furrsati",
+      "points": [
+        2,
+        0,
+        1
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "group": "AI",
+      "items": [
+        "Multi-agent orchestration",
+        "supervisor agents",
+        "agent memory",
+        "LLM reliability (circuit breakers, retries, cost tracking)",
+        "AI fact-checking",
+        "Claude",
+        "Codex"
+      ]
+    },
+    {
+      "group": "Engineering",
+      "items": [
+        "TypeScript",
+        "Node.js",
+        "PostgreSQL",
+        "Redis",
+        "Supabase",
+        "Stripe"
+      ]
+    },
+    {
+      "group": "Business",
+      "items": [
+        "Product strategy",
+        "planning",
+        "pitching"
+      ]
+    }
+  ],
+  "title": "AI systems engineer",
+  "line": "I turn how a business works into agents and automations it can run on."
+}

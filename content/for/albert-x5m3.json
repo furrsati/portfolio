@@ -1,0 +1,15 @@
+{
+  "slug": "albert-x5m3",
+  "company": "Albert",
+  "role": "New-grad engineer (builders who have shipped AI)",
+  "intro": "Albert's Genius does not stop at advice: it moves money and pays bills, with the customer's approval. That is a line I care about, because HQ, my own platform, lets Claude and Codex agents act while a supervisor escalates only what needs a person. This page shows HQ, Furrsati (live on the App Store and Google Play, with AI in its admin) and Proof of Talk.",
+  "why": "I have already shipped AI that real people use, and I know where an agent must ask first.",
+  "cases": [
+    "furrsati",
+    "hq",
+    "proof-of-talk"
+  ],
+  "cv": true,
+  "lang": "en",
+  "made": "2026-12-21"
+}
