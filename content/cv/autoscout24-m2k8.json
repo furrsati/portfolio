@@ -1,0 +1,85 @@
+{
+  "slug": "autoscout24-m2k8",
+  "summary": "I find the manual process with a team, then ship the automation or agent and run it. Technical lead at Proof of Talk with a CRM of plain-sentence automations, creator of HQ, a platform of Claude and Codex agents, and freelance full-stack engineer since 2020.",
+  "experience": [
+    {
+      "org": "Proof of Talk",
+      "points": [
+        1,
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "org": "HQ, multi-agent AI platform",
+      "points": [
+        0,
+        1
+      ]
+    },
+    {
+      "org": "Client projects",
+      "points": [
+        2,
+        1,
+        0
+      ]
+    },
+    {
+      "org": "Furrsati",
+      "points": [
+        2,
+        0
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "group": "AI",
+      "items": [
+        "Multi-agent orchestration",
+        "supervisor agents",
+        "agent memory",
+        "LLM reliability (circuit breakers, retries, cost tracking)",
+        "AI fact-checking",
+        "Claude",
+        "Codex"
+      ]
+    },
+    {
+      "group": "Engineering",
+      "items": [
+        "TypeScript",
+        "React",
+        "Next.js",
+        "React Native",
+        "Node.js",
+        "Fastify",
+        "PostgreSQL",
+        "Prisma",
+        "Supabase",
+        "Redis",
+        "Stripe"
+      ]
+    },
+    {
+      "group": "Delivery",
+      "items": [
+        "Vercel",
+        "DNS",
+        "zero-downtime migrations",
+        "App Store and Google Play releases",
+        "Git"
+      ]
+    },
+    {
+      "group": "Business",
+      "items": [
+        "Product strategy",
+        "planning",
+        "go-to-market"
+      ]
+    }
+  ]
+}

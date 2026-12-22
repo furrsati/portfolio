@@ -1,0 +1,81 @@
+{
+  "slug": "uncountable-p4y6",
+  "summary": "I build LLM features people can trust: agent workflows, fact-checking and cost controls inside real products. Creator of HQ, builder of an AI engine that fact-checks questions with two model families, and technical lead at Proof of Talk.",
+  "experience": [
+    {
+      "org": "Client projects",
+      "points": [
+        1,
+        2
+      ]
+    },
+    {
+      "org": "HQ, multi-agent AI platform",
+      "points": [
+        0
+      ]
+    },
+    {
+      "org": "Furrsati",
+      "points": [
+        2,
+        0
+      ]
+    },
+    {
+      "org": "Proof of Talk",
+      "points": [
+        1,
+        0
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "group": "AI",
+      "items": [
+        "Multi-agent orchestration",
+        "supervisor agents",
+        "agent memory",
+        "LLM reliability (circuit breakers, retries, cost tracking)",
+        "AI fact-checking",
+        "Claude",
+        "Codex"
+      ]
+    },
+    {
+      "group": "Engineering",
+      "items": [
+        "TypeScript",
+        "React",
+        "Next.js",
+        "React Native",
+        "Node.js",
+        "Fastify",
+        "PostgreSQL",
+        "Prisma",
+        "Supabase",
+        "Redis",
+        "Stripe"
+      ]
+    },
+    {
+      "group": "Delivery",
+      "items": [
+        "Vercel",
+        "DNS",
+        "zero-downtime migrations",
+        "App Store and Google Play releases",
+        "Git"
+      ]
+    },
+    {
+      "group": "Business",
+      "items": [
+        "Product strategy",
+        "planning",
+        "go-to-market"
+      ]
+    }
+  ]
+}

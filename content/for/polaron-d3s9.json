@@ -1,0 +1,15 @@
+{
+  "slug": "polaron-d3s9",
+  "company": "Polaron",
+  "role": "Senior Software Engineer",
+  "intro": "Polaron wants agents that help manufacturers build analyses they can rerun. I built HQ, a harness for Claude and Codex agents with a crash-safe queue, and I build products on TypeScript, Next.js, Prisma and Postgres. This page shows both.",
+  "why": "Agent harnesses on your web stack are what I build.",
+  "cases": [
+    "hq",
+    "proof-of-talk",
+    "furrsati"
+  ],
+  "cv": true,
+  "lang": "en",
+  "made": "2026-12-22"
+}

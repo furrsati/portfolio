@@ -1,0 +1,14 @@
+{
+  "slug": "flaconi-w4p9",
+  "company": "flaconi",
+  "role": "(Senior) Business Automation Developer",
+  "intro": "flaconi is adding markets and starting a team to take manual work out of operations. At Proof of Talk I built automations the team writes as sentences and scheduled jobs that publish and follow up on their own. This page shows that work and HQ, my agent platform.",
+  "why": "A new automation team needs someone who has set up this kind of system end to end.",
+  "cases": [
+    "proof-of-talk",
+    "hq"
+  ],
+  "cv": true,
+  "lang": "en",
+  "made": "2026-12-22"
+}

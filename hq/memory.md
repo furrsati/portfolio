@@ -1,1 +1,2 @@
 - Tailored CVs: content/cv/<slug>.json (reorder/pick only from lib/cv.ts) -> /cv/<slug> -> public/cv/<slug>.pdf via node scripts/cv-for.mjs; /cv itself uses components/cv-sheet.tsx.
+- Building new company CVs: touch an empty public/cv/<slug>.pdf first (the build refuses a page without one), then cv-for.mjs with CHROME set to the chrome under ~/.cache/ms-playwright (the /opt/google/chrome one fails).

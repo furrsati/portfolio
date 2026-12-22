@@ -1,0 +1,14 @@
+{
+  "slug": "fuse-energy-b9x5",
+  "company": "Fuse Energy",
+  "role": "Applied AI Engineer",
+  "intro": "Fuse is building a factory of agents that takes software from requirement to production, with people on the risky steps. HQ, my own platform, already works that way: Claude and Codex agents plan, build, review and ship, and a supervisor escalates. This page shows it.",
+  "why": "This is the system I have been building, at your scale.",
+  "cases": [
+    "hq",
+    "proof-of-talk"
+  ],
+  "cv": true,
+  "lang": "en",
+  "made": "2026-12-22"
+}

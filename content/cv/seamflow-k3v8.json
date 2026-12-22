@@ -1,0 +1,83 @@
+{
+  "slug": "seamflow-k3v8",
+  "summary": "I build AI that does real work and knows when to hand over to a person. Founder of Furrsati, where AI reads identity documents in the admin; builder of an AI pipeline that fact-checks questions with two model families; creator of HQ, a platform of Claude and Codex agents.",
+  "experience": [
+    {
+      "org": "Furrsati",
+      "points": [
+        2,
+        0,
+        1
+      ]
+    },
+    {
+      "org": "Client projects",
+      "points": [
+        1,
+        0
+      ]
+    },
+    {
+      "org": "HQ, multi-agent AI platform",
+      "points": [
+        0,
+        1
+      ]
+    },
+    {
+      "org": "Proof of Talk",
+      "points": [
+        1,
+        0
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "group": "AI",
+      "items": [
+        "Multi-agent orchestration",
+        "supervisor agents",
+        "agent memory",
+        "LLM reliability (circuit breakers, retries, cost tracking)",
+        "AI fact-checking",
+        "Claude",
+        "Codex"
+      ]
+    },
+    {
+      "group": "Engineering",
+      "items": [
+        "TypeScript",
+        "React",
+        "Next.js",
+        "React Native",
+        "Node.js",
+        "Fastify",
+        "PostgreSQL",
+        "Prisma",
+        "Supabase",
+        "Redis",
+        "Stripe"
+      ]
+    },
+    {
+      "group": "Delivery",
+      "items": [
+        "Vercel",
+        "DNS",
+        "zero-downtime migrations",
+        "App Store and Google Play releases",
+        "Git"
+      ]
+    },
+    {
+      "group": "Business",
+      "items": [
+        "Product strategy",
+        "planning",
+        "go-to-market"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "slug": "tilt-rips-v7q3",
+  "company": "Tilt Rips",
+  "role": "Senior Full-Stack Engineer",
+  "intro": "Tilt Rips runs a product where the wallet and ledger have to be exactly right. I built Furrsati, where milestone escrow splits to the cent and payment events fire only after the database commits, on iOS, Android and web. This page shows it.",
+  "why": "I have built apps and the money systems under them end to end.",
+  "cases": [
+    "furrsati",
+    "collabfront"
+  ],
+  "cv": true,
+  "lang": "en",
+  "made": "2026-12-22"
+}
