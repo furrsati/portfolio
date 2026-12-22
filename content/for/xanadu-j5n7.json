@@ -1,0 +1,15 @@
+{
+  "slug": "xanadu-j5n7",
+  "company": "Xanadu",
+  "role": "Forward Deployed Engineer",
+  "intro": "Xanadu takes one function from AI trial to live, with a date and a number to prove it. I planned and led Proof of Talk's move to one platform, and I run Claude agents daily in HQ. I speak Arabic, English and French.",
+  "why": "You need someone who can run the room and then build what was agreed.",
+  "cases": [
+    "proof-of-talk",
+    "hq",
+    "furrsati"
+  ],
+  "cv": true,
+  "lang": "en",
+  "made": "2026-12-22"
+}

@@ -1,0 +1,15 @@
+{
+  "slug": "seamflow-k3v8",
+  "company": "Seamflow",
+  "role": "Applied AI Engineer",
+  "intro": "Certification still runs on long documents where one misread matters, and Seamflow is building AI a reviewer can trust. I have built AI that reads identity documents and leaves the unsure ones to a person, and a pipeline that fact-checks its own output with two model families. This page shows that work.",
+  "why": "You care about why a model failed and what changed, which is how I build.",
+  "cases": [
+    "furrsati",
+    "yalla-trivia",
+    "hq"
+  ],
+  "cv": true,
+  "lang": "en",
+  "made": "2026-12-22"
+}

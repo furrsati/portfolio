@@ -1,0 +1,14 @@
+{
+  "slug": "trivago-n5r2",
+  "company": "trivago",
+  "role": "Software Engineer, AI & Productivity Solutions",
+  "intro": "trivago's AI & Productivity team turns everyday manual work into connectors, copilots and small apps. I do that now: at Proof of Talk the team writes its own automations as plain sentences, and HQ runs Claude and Codex agents with shared memory. This page shows both.",
+  "why": "Company memory, agent skills and workflow automation are what I already build.",
+  "cases": [
+    "proof-of-talk",
+    "hq"
+  ],
+  "cv": true,
+  "lang": "en",
+  "made": "2026-12-22"
+}

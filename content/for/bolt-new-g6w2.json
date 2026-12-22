@@ -1,0 +1,14 @@
+{
+  "slug": "bolt-new-g6w2",
+  "company": "Bolt.new (StackBlitz)",
+  "role": "Senior Applied AI Engineer",
+  "intro": "Bolt's agents have to carry long jobs through to a working app. HQ, my own platform, runs Claude and Codex agents that plan, build, review and ship, with a queue, shared memory and a supervisor. This page shows it.",
+  "why": "Long-running coding agents are what I run every day.",
+  "cases": [
+    "hq",
+    "furrsati"
+  ],
+  "cv": true,
+  "lang": "en",
+  "made": "2026-12-22"
+}

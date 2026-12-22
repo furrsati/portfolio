@@ -1,0 +1,14 @@
+{
+  "slug": "telli-h8d3",
+  "company": "telli",
+  "role": "Engineering, Agent Harness",
+  "intro": "telli's agents have to wait for days, resume cleanly and never call someone twice. HQ, my own platform, runs Claude and Codex agents from a crash-safe queue with shared memory and a supervisor, and the automations I built for Proof of Talk never run twice. This page shows both.",
+  "why": "Reliable agents that survive crashes are the problem I work on every day.",
+  "cases": [
+    "hq",
+    "proof-of-talk"
+  ],
+  "cv": true,
+  "lang": "en",
+  "made": "2026-12-22"
+}

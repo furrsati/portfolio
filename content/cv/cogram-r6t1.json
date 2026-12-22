@@ -1,0 +1,83 @@
+{
+  "slug": "cogram-r6t1",
+  "summary": "Founder who ships whole products. I designed and built Furrsati alone for iOS, Android and web, and built HQ, which runs Claude Code and Codex agents that plan, build, review and ship. Technical lead at Proof of Talk. TypeScript, React, React Native, Expo, Node and Postgres.",
+  "experience": [
+    {
+      "org": "Furrsati",
+      "points": [
+        0,
+        2,
+        1
+      ]
+    },
+    {
+      "org": "HQ, multi-agent AI platform",
+      "points": [
+        0,
+        1
+      ]
+    },
+    {
+      "org": "Proof of Talk",
+      "points": [
+        1,
+        0
+      ]
+    },
+    {
+      "org": "Client projects",
+      "points": [
+        0,
+        1
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "group": "AI",
+      "items": [
+        "Multi-agent orchestration",
+        "supervisor agents",
+        "agent memory",
+        "LLM reliability (circuit breakers, retries, cost tracking)",
+        "AI fact-checking",
+        "Claude",
+        "Codex"
+      ]
+    },
+    {
+      "group": "Engineering",
+      "items": [
+        "TypeScript",
+        "React",
+        "Next.js",
+        "React Native",
+        "Node.js",
+        "Fastify",
+        "PostgreSQL",
+        "Prisma",
+        "Supabase",
+        "Redis",
+        "Stripe"
+      ]
+    },
+    {
+      "group": "Delivery",
+      "items": [
+        "Vercel",
+        "DNS",
+        "zero-downtime migrations",
+        "App Store and Google Play releases",
+        "Git"
+      ]
+    },
+    {
+      "group": "Business",
+      "items": [
+        "Product strategy",
+        "planning",
+        "go-to-market"
+      ]
+    }
+  ]
+}

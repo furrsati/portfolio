@@ -1,0 +1,15 @@
+{
+  "slug": "alternative-funding-z2c6",
+  "company": "Alternative Funding Group",
+  "role": "Applied AI Engineer",
+  "intro": "You want one person to build the AI behind underwriting, internal agents and CRM links, and to own it in production. I built the admin where AI reads identity documents and leaves unsure cases to a person, and HQ, where Claude and Codex agents do the building. This page shows both.",
+  "why": "Documents, agents with guardrails and integrations are work I have shipped.",
+  "cases": [
+    "furrsati",
+    "hq",
+    "proof-of-talk"
+  ],
+  "cv": true,
+  "lang": "en",
+  "made": "2026-12-22"
+}

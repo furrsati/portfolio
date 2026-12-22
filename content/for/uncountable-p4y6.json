@@ -1,0 +1,15 @@
+{
+  "slug": "uncountable-p4y6",
+  "company": "Uncountable",
+  "role": "LLM Applications Engineer",
+  "intro": "Bodie puts an agent on top of years of lab data, where a made-up answer is costly. I built an AI pipeline that fact-checks with two model families before a person approves, and HQ, where agents do real work. This page shows both.",
+  "why": "Grounded answers and agent workflows are problems I have worked on.",
+  "cases": [
+    "yalla-trivia",
+    "hq",
+    "proof-of-talk"
+  ],
+  "cv": true,
+  "lang": "en",
+  "made": "2026-12-22"
+}

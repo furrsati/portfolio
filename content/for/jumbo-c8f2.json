@@ -1,0 +1,15 @@
+{
+  "slug": "jumbo-c8f2",
+  "company": "Jumbo",
+  "role": "AI Platform Engineer",
+  "intro": "Jumbo is building the shared platform that lets its teams ship AI safely. I have put circuit breakers, retries, cost logs and spending caps around model calls in products people use. This page shows them.",
+  "why": "The reliability and cost controls you list are ones I have already built.",
+  "cases": [
+    "furrsati",
+    "hq",
+    "proof-of-talk"
+  ],
+  "cv": true,
+  "lang": "en",
+  "made": "2026-12-22"
+}

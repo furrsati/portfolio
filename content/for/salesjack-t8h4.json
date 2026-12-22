@@ -1,0 +1,15 @@
+{
+  "slug": "salesjack-t8h4",
+  "company": "SalesJack",
+  "role": "Software Engineer",
+  "intro": "SalesJack puts AI into the daily work of building-supply dealers, and engineers own features with the customer. At Proof of Talk I built the CRM and admin on Next.js and Postgres, and Furrsati runs payments and AI on Node. This page shows both.",
+  "why": "Your stack and way of working are already mine.",
+  "cases": [
+    "proof-of-talk",
+    "furrsati",
+    "hq"
+  ],
+  "cv": true,
+  "lang": "en",
+  "made": "2026-12-22"
+}

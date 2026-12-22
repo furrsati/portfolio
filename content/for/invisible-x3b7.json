@@ -1,0 +1,14 @@
+{
+  "slug": "invisible-x3b7",
+  "company": "Invisible Technologies",
+  "role": "Software Engineer (Forward Deployed)",
+  "intro": "Invisible's forward deployed engineers turn messy operational problems into running AI workflows. I built automations a team writes as sentences, and HQ, where agents run real work and escalate to a person. This page shows both.",
+  "why": "Workflows with a human in the loop are what I build.",
+  "cases": [
+    "proof-of-talk",
+    "hq"
+  ],
+  "cv": true,
+  "lang": "en",
+  "made": "2026-12-22"
+}

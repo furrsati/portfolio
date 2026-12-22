@@ -1,0 +1,14 @@
+{
+  "slug": "autoscout24-m2k8",
+  "company": "AutoScout24",
+  "role": "Senior AI Engineer, Agentic AI & Business Automation",
+  "intro": "AutoScout24 is putting agents into the workflows of its business teams and dealers. At Proof of Talk I built a CRM whose automations the team writes as sentences, and HQ runs agents with guardrails and escalation. This page shows both.",
+  "why": "Working with business owners and then running what I built is my usual way.",
+  "cases": [
+    "proof-of-talk",
+    "hq"
+  ],
+  "cv": true,
+  "lang": "en",
+  "made": "2026-12-22"
+}
