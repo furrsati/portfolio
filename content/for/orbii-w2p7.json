@@ -1,0 +1,14 @@
+{
+  "slug": "orbii-w2p7",
+  "company": "Orbii",
+  "role": "Full Stack Engineer",
+  "intro": "Orbii builds AI credit underwriting and loan management for lenders across MENA. I built Furrsati, where escrow splits to the cent and AI reads identity documents, and I work in React and TypeScript.",
+  "why": "Money, documents and AI in one product, in the region I come from.",
+  "cases": [
+    "furrsati",
+    "proof-of-talk"
+  ],
+  "cv": true,
+  "lang": "en",
+  "made": "2026-12-23"
+}

@@ -1,0 +1,15 @@
+{
+  "slug": "sarj-ai-f2n7",
+  "company": "Sarj AI",
+  "role": "Full Stack Software Engineer",
+  "intro": "Sarj builds Arabic and English agents for voice, chat, documents and workflows. I build agent systems and Arabic products: Furrsati runs in Arabic, and HQ runs agents under a supervisor.",
+  "why": "Arabic-first agents, built by an Arabic speaker.",
+  "cases": [
+    "furrsati",
+    "hq",
+    "proof-of-talk"
+  ],
+  "cv": true,
+  "lang": "en",
+  "made": "2026-12-23"
+}

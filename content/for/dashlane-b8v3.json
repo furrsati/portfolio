@@ -1,0 +1,15 @@
+{
+  "slug": "dashlane-b8v3",
+  "company": "Dashlane",
+  "role": "Senior Fullstack AI Engineer",
+  "intro": "Dashlane is working on what AI assistants are allowed to touch. In HQ I run agents whose risky commands are blocked and whose open questions reach a person, all in TypeScript with Claude.",
+  "why": "Controlling what agents can access is a problem I handle every day in HQ.",
+  "cases": [
+    "hq",
+    "furrsati",
+    "proof-of-talk"
+  ],
+  "cv": true,
+  "lang": "en",
+  "made": "2026-12-23"
+}

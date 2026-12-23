@@ -1,0 +1,84 @@
+{
+  "slug": "dept-k4s8",
+  "summary": "AI systems engineer who works with a client's team and ships the system they need. Technical lead at Proof of Talk, where I replaced scattered tools with one platform and its automations, and creator of HQ, a platform of Claude and Codex agents. TypeScript. Ready to move to London.",
+  "experience": [
+    {
+      "org": "Proof of Talk",
+      "points": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "org": "HQ, multi-agent AI platform",
+      "points": [
+        0,
+        1
+      ]
+    },
+    {
+      "org": "Furrsati",
+      "points": [
+        0,
+        1
+      ]
+    },
+    {
+      "org": "Client projects",
+      "points": [
+        0,
+        2
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "group": "AI",
+      "items": [
+        "Multi-agent orchestration",
+        "supervisor agents",
+        "agent memory",
+        "LLM reliability (circuit breakers, retries, cost tracking)",
+        "AI fact-checking",
+        "Claude",
+        "Codex"
+      ]
+    },
+    {
+      "group": "Engineering",
+      "items": [
+        "TypeScript",
+        "React",
+        "Next.js",
+        "React Native",
+        "Node.js",
+        "Fastify",
+        "PostgreSQL",
+        "Prisma",
+        "Supabase",
+        "Redis",
+        "Stripe"
+      ]
+    },
+    {
+      "group": "Delivery",
+      "items": [
+        "Vercel",
+        "DNS",
+        "zero-downtime migrations",
+        "App Store and Google Play releases",
+        "Git"
+      ]
+    },
+    {
+      "group": "Business",
+      "items": [
+        "Product strategy",
+        "planning",
+        "go-to-market"
+      ]
+    }
+  ]
+}

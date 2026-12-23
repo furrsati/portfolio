@@ -1,0 +1,14 @@
+{
+  "slug": "vairity-z9c2",
+  "company": "Vairity",
+  "role": "Founding Engineer",
+  "intro": "Vairity lets business teams describe work in plain words and have agents run it with previews and approvals. Proof of Talk's automations are written as plain sentences, and HQ keeps agents behind limits.",
+  "why": "Your AUTOMATE product is close to what I have already shipped.",
+  "cases": [
+    "proof-of-talk",
+    "hq"
+  ],
+  "cv": true,
+  "lang": "en",
+  "made": "2026-12-23"
+}

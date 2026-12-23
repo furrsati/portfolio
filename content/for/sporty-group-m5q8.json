@@ -1,0 +1,14 @@
+{
+  "slug": "sporty-group-m5q8",
+  "company": "Sporty Group",
+  "role": "Full-Stack Engineer",
+  "intro": "Sporty is turning AI-built prototypes into reliable internal apps. I do that step: take something that half works, give it a real data model, checks and a clean deploy, and keep it running.",
+  "why": "Internal AI-built tools made reliable, in TypeScript and Node.",
+  "cases": [
+    "proof-of-talk",
+    "hq"
+  ],
+  "cv": true,
+  "lang": "en",
+  "made": "2026-12-23"
+}

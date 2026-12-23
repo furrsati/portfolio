@@ -1,0 +1,14 @@
+{
+  "slug": "fledge-n6j4",
+  "company": "Fledge",
+  "role": "Product Engineer (climate-tech client, Barcelona)",
+  "intro": "Your climate-tech client turns industrial data into actions with AI. I own products end to end in Next.js and TypeScript, from the data model to the screen people use.",
+  "why": "A React, Next.js and TypeScript product engineer for an AI climate product in Barcelona.",
+  "cases": [
+    "proof-of-talk",
+    "furrsati"
+  ],
+  "cv": true,
+  "lang": "en",
+  "made": "2026-12-23"
+}

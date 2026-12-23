@@ -1,0 +1,14 @@
+{
+  "slug": "verkada-g3x5",
+  "company": "Verkada",
+  "role": "Software Engineer, Developer AI (Senior/Staff)",
+  "intro": "Verkada is building coding-agent infrastructure for its own engineers. HQ is my version of that: agents that take a plan, build it, review each other and ship, from a queue that survives crashes.",
+  "why": "Your developer-AI team builds what I built in HQ.",
+  "cases": [
+    "hq",
+    "proof-of-talk"
+  ],
+  "cv": true,
+  "lang": "en",
+  "made": "2026-12-23"
+}

@@ -1,0 +1,14 @@
+{
+  "slug": "flexport-h4n8",
+  "company": "Flexport",
+  "role": "Software Engineer II, Autonomous Supply Chains",
+  "intro": "Flexport is putting agents to work on freight operations with Forge. I run agents in production in HQ, with a crash-safe queue and a supervisor, and I built Proof of Talk's platform in TypeScript and Next.js.",
+  "why": "Your stack and your problem match what I do daily: agents doing real operational work, in TypeScript.",
+  "cases": [
+    "hq",
+    "proof-of-talk"
+  ],
+  "cv": true,
+  "lang": "en",
+  "made": "2026-12-23"
+}
