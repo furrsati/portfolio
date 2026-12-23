@@ -1,0 +1,14 @@
+{
+  "slug": "curiosity-t5m9",
+  "company": "Curiosity",
+  "role": "Forward Deployed Engineer",
+  "intro": "Curiosity Studio turns a description into internal apps and agents on a company's own data. I do that work by hand and with agents: I map how a team works, build the system and ship it, in French or English.",
+  "why": "A Toulouse team that builds with customers, in French and English.",
+  "cases": [
+    "proof-of-talk",
+    "hq"
+  ],
+  "cv": true,
+  "lang": "en",
+  "made": "2026-12-23"
+}

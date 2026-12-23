@@ -1,0 +1,15 @@
+{
+  "slug": "artefact-q7d2",
+  "company": "Artefact",
+  "role": "AI Engineer",
+  "intro": "Artefact's Beirut team builds business apps with agents, automations and connectors for clients. I build the same kind of system from Beirut: Proof of Talk's platform and CRM, and HQ, where coding agents do the daily work.",
+  "why": "Agents inside real business apps, built in Beirut.",
+  "cases": [
+    "proof-of-talk",
+    "hq",
+    "furrsati"
+  ],
+  "cv": true,
+  "lang": "en",
+  "made": "2026-12-23"
+}

@@ -1,0 +1,14 @@
+{
+  "slug": "dept-k4s8",
+  "company": "DEPT",
+  "role": "Forward Deployed AI Engineer",
+  "intro": "DEPT's team works on how AI agents change the customer journey. I build agent systems with a team around them, and at Proof of Talk I also track how ChatGPT, Claude and Gemini describe the summit.",
+  "why": "Forward deployed AI work for brands, where I bring both engineering and search.",
+  "cases": [
+    "proof-of-talk",
+    "hq"
+  ],
+  "cv": true,
+  "lang": "en",
+  "made": "2026-12-23"
+}

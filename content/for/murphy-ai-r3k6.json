@@ -1,0 +1,15 @@
+{
+  "slug": "murphy-ai-r3k6",
+  "company": "Murphy AI",
+  "role": "Forward Deployed Engineer, Enterprise",
+  "intro": "Murphy puts AI agents on debt-collection calls and messages for banks. I build agents with guardrails and a person in the loop, connect them to business systems, and I speak Arabic and English.",
+  "why": "Enterprise agent deployments from Dubai need someone who speaks Arabic and writes the integrations.",
+  "cases": [
+    "hq",
+    "furrsati",
+    "proof-of-talk"
+  ],
+  "cv": true,
+  "lang": "en",
+  "made": "2026-12-23"
+}
