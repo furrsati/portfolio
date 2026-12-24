@@ -1,0 +1,14 @@
+{
+  "slug": "granola-g8n4",
+  "company": "Granola",
+  "role": "AI Engineer (Core Harness)",
+  "intro": "Granola's agents have to remember the right things and recover well. I work on exactly those problems in HQ.",
+  "why": "Agents whose memory and tools have to be right.",
+  "cases": [
+    "hq",
+    "yalla-trivia"
+  ],
+  "cv": true,
+  "lang": "en",
+  "made": "2026-12-24"
+}

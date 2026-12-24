@@ -1,0 +1,14 @@
+{
+  "slug": "foodics-a2g3",
+  "company": "Foodics",
+  "role": "Senior AI Engineer",
+  "intro": "Foodics is building the foundations agents need inside restaurant operations. HQ is where I have built those foundations myself.",
+  "why": "Agents inside restaurant operations need solid foundations.",
+  "cases": [
+    "hq",
+    "furrsati"
+  ],
+  "cv": true,
+  "lang": "en",
+  "made": "2026-12-24"
+}

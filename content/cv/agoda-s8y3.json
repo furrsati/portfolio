@@ -1,0 +1,86 @@
+{
+  "slug": "agoda-s8y3",
+  "summary": "AI product engineer in TypeScript, React and Node who designs systems end to end. Technical lead at Proof of Talk, creator of HQ, a multi-agent platform, and founder of Furrsati, live on the App Store and Google Play.",
+  "experience": [
+    {
+      "org": "Proof of Talk",
+      "points": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "org": "Furrsati",
+      "points": [
+        2,
+        0
+      ]
+    },
+    {
+      "org": "HQ, multi-agent AI platform",
+      "points": [
+        0,
+        1
+      ]
+    },
+    {
+      "org": "Client projects",
+      "points": [
+        0,
+        2
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "group": "AI",
+      "items": [
+        "Multi-agent orchestration",
+        "supervisor agents",
+        "agent memory",
+        "LLM reliability (circuit breakers, retries, cost tracking)",
+        "AI fact-checking",
+        "Claude",
+        "Codex"
+      ]
+    },
+    {
+      "group": "Engineering",
+      "items": [
+        "TypeScript",
+        "React",
+        "Next.js",
+        "React Native",
+        "Expo",
+        "Node.js",
+        "Fastify",
+        "PostgreSQL",
+        "Prisma",
+        "Drizzle",
+        "Supabase",
+        "Redis",
+        "Stripe"
+      ]
+    },
+    {
+      "group": "Delivery",
+      "items": [
+        "Vercel",
+        "DNS",
+        "zero-downtime migrations",
+        "App Store and Google Play releases",
+        "Git"
+      ]
+    },
+    {
+      "group": "Business",
+      "items": [
+        "Product strategy",
+        "planning",
+        "go-to-market",
+        "pitching"
+      ]
+    }
+  ]
+}

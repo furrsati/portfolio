@@ -1,0 +1,15 @@
+{
+  "slug": "salla-a7z4",
+  "company": "Salla",
+  "role": "Senior AI Fullstack Engineer (TypeScript and React)",
+  "intro": "Salla is putting AI into the daily work of merchants. Here is how I have built products with agents and AI inside, in Arabic as well as English.",
+  "why": "AI features merchants use every day, built end to end.",
+  "cases": [
+    "furrsati",
+    "hq",
+    "collabfront"
+  ],
+  "cv": true,
+  "lang": "en",
+  "made": "2026-12-24"
+}

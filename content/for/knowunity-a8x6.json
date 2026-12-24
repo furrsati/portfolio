@@ -1,0 +1,15 @@
+{
+  "slug": "knowunity-a8x6",
+  "company": "Knowunity",
+  "role": "AI Engineer",
+  "intro": "Knowunity wants a tutor students trust. I have built AI that checks its own facts before anyone sees them.",
+  "why": "A tutor has to be trustworthy first.",
+  "cases": [
+    "yalla-trivia",
+    "hq",
+    "furrsati"
+  ],
+  "cv": true,
+  "lang": "en",
+  "made": "2026-12-24"
+}

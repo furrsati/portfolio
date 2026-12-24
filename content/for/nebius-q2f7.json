@@ -1,0 +1,14 @@
+{
+  "slug": "nebius-q2f7",
+  "company": "Nebius",
+  "role": "Senior Software Engineer (AI Tooling Platform)",
+  "intro": "Nebius wants one good way for its engineers to work with AI agents. HQ is the platform I built to do that for my own products.",
+  "why": "One good way for engineers to work with agents.",
+  "cases": [
+    "hq",
+    "proof-of-talk"
+  ],
+  "cv": true,
+  "lang": "en",
+  "made": "2026-12-24"
+}

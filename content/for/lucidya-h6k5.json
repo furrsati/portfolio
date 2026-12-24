@@ -1,0 +1,14 @@
+{
+  "slug": "lucidya-h6k5",
+  "company": "Lucidya",
+  "role": "AI Engineer",
+  "intro": "Lucidya makes AI that understands Arabic customers. This page shows the checking and agent work I have shipped.",
+  "why": "Arabic customer experience AI needs careful checks.",
+  "cases": [
+    "yalla-trivia",
+    "hq"
+  ],
+  "cv": true,
+  "lang": "en",
+  "made": "2026-12-24"
+}

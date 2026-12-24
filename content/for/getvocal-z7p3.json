@@ -1,0 +1,14 @@
+{
+  "slug": "getvocal-z7p3",
+  "company": "GetVocal AI",
+  "role": "Senior AI Software Engineer",
+  "intro": "GetVocal keeps people in charge of conversational agents. HQ applies the same idea to agents that do software work.",
+  "why": "Conversational agents that people can oversee.",
+  "cases": [
+    "hq",
+    "furrsati"
+  ],
+  "cv": true,
+  "lang": "en",
+  "made": "2026-12-24"
+}

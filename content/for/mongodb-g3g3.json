@@ -1,0 +1,14 @@
+{
+  "slug": "mongodb-g3g3",
+  "company": "MongoDB",
+  "role": "Software Engineer 3, Search Developer and Agentic Experience",
+  "intro": "MongoDB is making search usable by developers and by their agents. Here is my work on both sides: product interfaces and the agents that use tools.",
+  "why": "Search that developers and their agents can both use.",
+  "cases": [
+    "hq",
+    "proof-of-talk"
+  ],
+  "cv": true,
+  "lang": "en",
+  "made": "2026-12-24"
+}
