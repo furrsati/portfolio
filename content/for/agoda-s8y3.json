@@ -1,0 +1,14 @@
+{
+  "slug": "agoda-s8y3",
+  "company": "Agoda",
+  "role": "Staff Software Engineer, Full Stack AI",
+  "intro": "Agoda is building an assistant that travellers act on. This page shows how I build AI features with the checks they need.",
+  "why": "An assistant travellers can act on.",
+  "cases": [
+    "proof-of-talk",
+    "hq"
+  ],
+  "cv": true,
+  "lang": "en",
+  "made": "2026-12-24"
+}
