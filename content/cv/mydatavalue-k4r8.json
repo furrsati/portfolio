@@ -1,0 +1,86 @@
+{
+  "slug": "mydatavalue-k4r8",
+  "summary": "Founding product engineer who designs the system and directs AI agents to build it. Creator of HQ, which runs Claude and Codex agents across five projects, founder of Furrsati, a marketplace with escrow payments, and technical lead at Proof of Talk.",
+  "experience": [
+    {
+      "org": "HQ, multi-agent AI platform",
+      "points": [
+        0,
+        1
+      ]
+    },
+    {
+      "org": "Furrsati",
+      "points": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "org": "Proof of Talk",
+      "points": [
+        0,
+        2
+      ]
+    },
+    {
+      "org": "Client projects",
+      "points": [
+        0,
+        2
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "group": "AI",
+      "items": [
+        "Multi-agent orchestration",
+        "supervisor agents",
+        "agent memory",
+        "LLM reliability (circuit breakers, retries, cost tracking)",
+        "AI fact-checking",
+        "Claude",
+        "Codex"
+      ]
+    },
+    {
+      "group": "Business",
+      "items": [
+        "Product strategy",
+        "planning",
+        "go-to-market",
+        "pitching"
+      ]
+    },
+    {
+      "group": "Engineering",
+      "items": [
+        "TypeScript",
+        "React",
+        "Next.js",
+        "React Native",
+        "Expo",
+        "Node.js",
+        "Fastify",
+        "PostgreSQL",
+        "Prisma",
+        "Drizzle",
+        "Supabase",
+        "Redis",
+        "Stripe"
+      ]
+    },
+    {
+      "group": "Delivery",
+      "items": [
+        "Vercel",
+        "DNS",
+        "zero-downtime migrations",
+        "App Store and Google Play releases",
+        "Git"
+      ]
+    }
+  ]
+}

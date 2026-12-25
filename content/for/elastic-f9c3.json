@@ -1,0 +1,14 @@
+{
+  "slug": "elastic-f9c3",
+  "company": "Elastic",
+  "role": "Senior Software Engineer, AI Observability",
+  "intro": "You are building agents that investigate incidents and must show their reasoning. HQ is my own system where agents work and a person can follow and overrule them.",
+  "why": "Agent reasoning an engineer can check.",
+  "cases": [
+    "hq",
+    "proof-of-talk"
+  ],
+  "cv": true,
+  "lang": "en",
+  "made": "2026-12-25"
+}

@@ -1,0 +1,15 @@
+{
+  "slug": "charly-p7w2",
+  "company": "Charly",
+  "role": "Senior AI Systems Engineer",
+  "intro": "You bring AI to public administration, where an answer has to be right. This page shows how I build checks into AI systems and run them in production.",
+  "why": "Voice and chat AI that towns can rely on.",
+  "cases": [
+    "proof-of-talk",
+    "hq",
+    "yalla-trivia"
+  ],
+  "cv": true,
+  "lang": "en",
+  "made": "2026-12-25"
+}

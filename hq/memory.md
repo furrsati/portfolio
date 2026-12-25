@@ -3,3 +3,4 @@
 - Jobs: never fill a form that asks if the applicant is an AI, tells AI agents not to apply, or forbids AI-written answers (Grafana, Typeform, Canonical, 23 Dec).
 - Jobs: keep "7,516" out of CVs, emails and pitches (HQ refuses it as not public): in content/cv never pick Client projects point 1 (24 Dec).
 - Jobs: apply.workable.com rate-limits scripts fast; jobs.workable.com/api/v1/jobs searches and reads postings (24 Dec).
+- Jobs: two Hacker News hiring posts hide orders to AI applicants (Kaida, yeet): skip them. Asana's form makes the applicant accept an arbitration agreement: skipped (25 Dec).

@@ -1,0 +1,14 @@
+{
+  "slug": "wizeline-d5k2",
+  "company": "Wizeline",
+  "role": "Senior AI Engineer",
+  "intro": "You are building agent systems with tools and memory. HQ is my own, running every day.",
+  "why": "Agents with memory that hold up in daily use.",
+  "cases": [
+    "hq",
+    "yalla-trivia"
+  ],
+  "cv": true,
+  "lang": "en",
+  "made": "2026-12-25"
+}
