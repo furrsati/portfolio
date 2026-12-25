@@ -1,0 +1,86 @@
+{
+  "slug": "spsoft-r2v7",
+  "summary": "AI engineer who works next to the business: maps the routine work, then builds agents and integrations with a person approving what matters. Technical lead at Proof of Talk, in Paris and Abu Dhabi, and creator of HQ. English, Arabic and French.",
+  "experience": [
+    {
+      "org": "Proof of Talk",
+      "points": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "org": "HQ, multi-agent AI platform",
+      "points": [
+        0,
+        1
+      ]
+    },
+    {
+      "org": "Client projects",
+      "points": [
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "org": "Furrsati",
+      "points": [
+        2
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "group": "AI",
+      "items": [
+        "Multi-agent orchestration",
+        "supervisor agents",
+        "agent memory",
+        "LLM reliability (circuit breakers, retries, cost tracking)",
+        "AI fact-checking",
+        "Claude",
+        "Codex"
+      ]
+    },
+    {
+      "group": "Engineering",
+      "items": [
+        "TypeScript",
+        "React",
+        "Next.js",
+        "React Native",
+        "Expo",
+        "Node.js",
+        "Fastify",
+        "PostgreSQL",
+        "Prisma",
+        "Drizzle",
+        "Supabase",
+        "Redis",
+        "Stripe"
+      ]
+    },
+    {
+      "group": "Delivery",
+      "items": [
+        "Vercel",
+        "DNS",
+        "zero-downtime migrations",
+        "App Store and Google Play releases",
+        "Git"
+      ]
+    },
+    {
+      "group": "Business",
+      "items": [
+        "Product strategy",
+        "planning",
+        "go-to-market",
+        "pitching"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "slug": "cvector-h5q1",
+  "summary": "Full stack engineer in TypeScript, React, Postgres and Supabase who puts AI agents into real workflows. Technical lead at Proof of Talk, creator of HQ, a multi-agent platform, and founder of Furrsati. Based in Lebanon, open to relocate.",
+  "experience": [
+    {
+      "org": "Proof of Talk",
+      "points": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "org": "HQ, multi-agent AI platform",
+      "points": [
+        0,
+        1
+      ]
+    },
+    {
+      "org": "Furrsati",
+      "points": [
+        0,
+        2
+      ]
+    },
+    {
+      "org": "Client projects",
+      "points": [
+        0,
+        2
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "group": "Engineering",
+      "items": [
+        "TypeScript",
+        "React",
+        "Next.js",
+        "React Native",
+        "Expo",
+        "Node.js",
+        "Fastify",
+        "PostgreSQL",
+        "Prisma",
+        "Drizzle",
+        "Supabase",
+        "Redis",
+        "Stripe"
+      ]
+    },
+    {
+      "group": "AI",
+      "items": [
+        "Multi-agent orchestration",
+        "supervisor agents",
+        "agent memory",
+        "LLM reliability (circuit breakers, retries, cost tracking)",
+        "AI fact-checking",
+        "Claude",
+        "Codex"
+      ]
+    },
+    {
+      "group": "Delivery",
+      "items": [
+        "Vercel",
+        "DNS",
+        "zero-downtime migrations",
+        "App Store and Google Play releases",
+        "Git"
+      ]
+    },
+    {
+      "group": "Business",
+      "items": [
+        "Product strategy",
+        "planning",
+        "go-to-market",
+        "pitching"
+      ]
+    }
+  ]
+}

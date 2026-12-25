@@ -1,0 +1,15 @@
+{
+  "slug": "typify-b8n6",
+  "company": "Typify",
+  "role": "AI Application Engineer",
+  "intro": "You want LLM features that reach real users with guardrails and evals. This page shows where I have built exactly those checks into live work.",
+  "why": "Shipping AI features where a wrong answer matters.",
+  "cases": [
+    "furrsati",
+    "yalla-trivia",
+    "hq"
+  ],
+  "cv": true,
+  "lang": "en",
+  "made": "2026-12-25"
+}

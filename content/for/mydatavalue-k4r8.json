@@ -1,0 +1,15 @@
+{
+  "slug": "mydatavalue-k4r8",
+  "company": "myDataValue",
+  "role": "Founding Product Engineer",
+  "intro": "You want an engineer who works a level above the code: shaping the system and directing agents. That is how I built HQ, and this page shows it.",
+  "why": "Agents that run revenue need an owner who reviews their work.",
+  "cases": [
+    "hq",
+    "furrsati",
+    "proof-of-talk"
+  ],
+  "cv": true,
+  "lang": "en",
+  "made": "2026-12-25"
+}
