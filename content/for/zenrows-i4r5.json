@@ -1,0 +1,14 @@
+{
+  "slug": "zenrows-i4r5",
+  "company": "Zenrows",
+  "role": "Staff Software Engineer (EMEA)",
+  "intro": "Zenrows gives agents reliable web data and is moving its own work from manual to autonomous. HQ is where I do the same: agents run real tasks, check each other's work and ask a person only when needed. This page shows it, with the platform I built for Proof of Talk.",
+  "why": "A company where agents are part of every team is how I already work.",
+  "cases": [
+    "hq",
+    "proof-of-talk"
+  ],
+  "cv": true,
+  "lang": "en",
+  "made": "2026-12-26"
+}

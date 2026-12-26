@@ -1,0 +1,14 @@
+{
+  "slug": "roboforce-d5q5",
+  "company": "RoboForce",
+  "role": "Lead AI Native Engineer",
+  "intro": "RoboForce is building agents for its own research, engineering and operations, alongside its robots. I built HQ, a system of agents with shared memory, a crash-safe queue and a supervisor, and I use it on my own products. This page shows how it works.",
+  "why": "Your agent role matches the system I have already built and run.",
+  "cases": [
+    "hq",
+    "proof-of-talk"
+  ],
+  "cv": true,
+  "lang": "en",
+  "made": "2026-12-26"
+}

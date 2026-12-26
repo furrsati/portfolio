@@ -1,0 +1,15 @@
+{
+  "slug": "railway-k7p3",
+  "company": "Railway",
+  "role": "Senior Full-Stack Engineer, Product",
+  "intro": "Railway is giving agents their own cloud to build, test and ship, and the product around that has to feel simple. I built HQ, my own control room where Claude and Codex agents work from a crash-safe queue, and I own the whole technology of a live summit platform. This page shows both.",
+  "why": "A remote-anywhere product role where the interface, the workflows behind it and the agents all meet.",
+  "cases": [
+    "hq",
+    "proof-of-talk",
+    "furrsati"
+  ],
+  "cv": true,
+  "lang": "en",
+  "made": "2026-12-26"
+}

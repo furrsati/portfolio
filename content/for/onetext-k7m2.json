@@ -1,0 +1,14 @@
+{
+  "slug": "onetext-k7m2",
+  "company": "OneText",
+  "role": "Senior AI Engineer",
+  "intro": "Your agents text with real shoppers and buy real things, so a mistake gets noticed. I build agents with a person or a second check on what matters (HQ, my own system of Claude agents) and payment flows where money can only move one way (Furrsati).",
+  "why": "Agents and payments in TypeScript are the two things I have built the most around.",
+  "cases": [
+    "hq",
+    "furrsati"
+  ],
+  "cv": true,
+  "lang": "en",
+  "made": "2026-12-26"
+}

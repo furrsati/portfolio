@@ -1,0 +1,14 @@
+{
+  "slug": "plata-k5j9",
+  "company": "Plata (Plata Card)",
+  "role": "Applied AI Engineer",
+  "intro": "Plata's AI teams turn everyday business problems into working software, from support assistants to back-office automation. I have built AI that does a real job inside a product and hands over to a person when it should. This page shows Furrsati and HQ.",
+  "why": "Automating real processes with LLMs, safely, is work I have shipped.",
+  "cases": [
+    "furrsati",
+    "hq"
+  ],
+  "cv": true,
+  "lang": "en",
+  "made": "2026-12-26"
+}
