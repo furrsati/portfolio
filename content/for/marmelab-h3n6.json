@@ -1,0 +1,15 @@
+{
+  "slug": "marmelab-h3n6",
+  "company": "Marmelab",
+  "role": "Développeur",
+  "intro": "Chez Marmelab, les développeurs portent toute la technique des produits de leurs clients, avec des LLM là où ils sont utiles. J'ai conçu Furrsati de bout en bout et je fais tourner mon propre système d'agents IA. Cette page montre les deux.",
+  "why": "Des produits complets en JavaScript, avec de l'IA utile à l'intérieur.",
+  "cases": [
+    "furrsati",
+    "hq",
+    "proof-of-talk"
+  ],
+  "cv": true,
+  "lang": "fr",
+  "made": "2026-12-26"
+}

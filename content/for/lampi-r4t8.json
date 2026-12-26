@@ -1,0 +1,14 @@
+{
+  "slug": "lampi-r4t8",
+  "company": "Lampi AI",
+  "role": "Senior Full Stack Engineer",
+  "intro": "Marc and his agents watch a team's email, meetings and files, start the right work and hand it over for review. I built HQ, my own system of agents with a supervisor, shared memory and schedules, and at Proof of Talk I own the whole platform, from architecture to deployment.",
+  "why": "Agents that act on business signals and wait for a human review are how I already build.",
+  "cases": [
+    "hq",
+    "proof-of-talk"
+  ],
+  "cv": true,
+  "lang": "en",
+  "made": "2026-12-26"
+}

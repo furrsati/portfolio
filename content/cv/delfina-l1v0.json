@@ -1,0 +1,84 @@
+{
+  "slug": "delfina-l1v0",
+  "summary": "Full-stack engineer in TypeScript, React, React Native, Node and PostgreSQL who builds products end to end: mobile apps, backend and the admin behind them. Technical lead at Proof of Talk and founder of Furrsati, live on the App Store, Google Play and the web. Based in Lebanon.",
+  "experience": [
+    {
+      "org": "Furrsati",
+      "points": [
+        0,
+        2,
+        1
+      ]
+    },
+    {
+      "org": "Proof of Talk",
+      "points": [
+        1,
+        0,
+        2
+      ]
+    },
+    {
+      "org": "Client projects",
+      "points": [
+        0,
+        2
+      ]
+    },
+    {
+      "org": "HQ, multi-agent AI platform",
+      "points": [
+        0
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "group": "Engineering",
+      "items": [
+        "TypeScript",
+        "React",
+        "Next.js",
+        "React Native",
+        "Expo",
+        "Node.js",
+        "Fastify",
+        "PostgreSQL",
+        "Prisma",
+        "Supabase",
+        "Redis",
+        "Stripe"
+      ]
+    },
+    {
+      "group": "AI",
+      "items": [
+        "Multi-agent orchestration",
+        "supervisor agents",
+        "agent memory",
+        "LLM reliability (circuit breakers, retries, cost tracking)",
+        "AI fact-checking",
+        "Claude",
+        "Codex"
+      ]
+    },
+    {
+      "group": "Delivery",
+      "items": [
+        "Vercel",
+        "DNS",
+        "zero-downtime migrations",
+        "App Store and Google Play releases",
+        "Git"
+      ]
+    },
+    {
+      "group": "Business",
+      "items": [
+        "Product strategy",
+        "planning",
+        "go-to-market"
+      ]
+    }
+  ]
+}

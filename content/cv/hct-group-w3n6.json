@@ -1,0 +1,78 @@
+{
+  "slug": "hct-group-w3n6",
+  "summary": "AI systems engineer who ships agents and integrations into real operations, with approval, logging and cost limits built in. Creator of HQ, a multi-agent platform; technical lead at Proof of Talk; founder of Furrsati. Works in Arabic, English and French.",
+  "experience": [
+    {
+      "org": "HQ, multi-agent AI platform",
+      "points": [
+        0,
+        1
+      ]
+    },
+    {
+      "org": "Proof of Talk",
+      "points": [
+        0,
+        1,
+        3
+      ]
+    },
+    {
+      "org": "Furrsati",
+      "points": [
+        2,
+        1
+      ]
+    },
+    {
+      "org": "Client projects",
+      "points": [
+        2,
+        0
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "group": "AI",
+      "items": [
+        "Multi-agent orchestration",
+        "supervisor agents",
+        "agent memory",
+        "LLM reliability (circuit breakers, retries, cost tracking)",
+        "AI fact-checking",
+        "Claude",
+        "Codex"
+      ]
+    },
+    {
+      "group": "Engineering",
+      "items": [
+        "TypeScript",
+        "Node.js",
+        "Fastify",
+        "PostgreSQL",
+        "Redis",
+        "Next.js",
+        "React",
+        "Supabase"
+      ]
+    },
+    {
+      "group": "Delivery",
+      "items": [
+        "Vercel",
+        "DNS",
+        "zero-downtime migrations",
+        "Git"
+      ]
+    },
+    {
+      "group": "Business",
+      "items": [
+        "Product strategy",
+        "planning"
+      ]
+    }
+  ]
+}

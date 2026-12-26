@@ -1,0 +1,14 @@
+{
+  "slug": "keragon-b8x5",
+  "company": "Keragon",
+  "role": "Senior software engineer",
+  "intro": "Keragon takes the intake, reminders and follow-ups that clinics do by hand and makes them run on their own. I build that kind of automation in TypeScript, from the CRM automations at Proof of Talk to the agents in HQ. My work so far is outside healthcare.",
+  "why": "A TypeScript team that builds automation with Claude Code is how I already work.",
+  "cases": [
+    "proof-of-talk",
+    "hq"
+  ],
+  "cv": true,
+  "lang": "en",
+  "made": "2026-12-26"
+}

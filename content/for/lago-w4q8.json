@@ -1,0 +1,15 @@
+{
+  "slug": "lago-w4q8",
+  "company": "Lago",
+  "role": "Engineer, Paris (opportunities from early 2027)",
+  "intro": "Lago is building the billing behind AI products, where usage has to be counted and invoiced exactly. I built Furrsati's milestone escrow and payouts myself, and I run my own system of AI agents. This page shows both.",
+  "why": "Payments that must be exact, in a product built for the AI era.",
+  "cases": [
+    "furrsati",
+    "hq",
+    "proof-of-talk"
+  ],
+  "cv": true,
+  "lang": "en",
+  "made": "2026-12-26"
+}

@@ -1,0 +1,15 @@
+{
+  "slug": "distantjob-t3j6",
+  "company": "DistantJob (client role)",
+  "role": "Applied AI Engineer",
+  "intro": "You are looking for AI conversations and agents that behave reliably inside learning products for regulated professions. I build AI that validates its own output and hands over to a person when it should, and agents that run under a supervisor. This page shows three of those systems.",
+  "why": "Agents, checks and human review inside a real product are the work I already do.",
+  "cases": [
+    "hq",
+    "yalla-trivia",
+    "furrsati"
+  ],
+  "cv": true,
+  "lang": "en",
+  "made": "2026-12-26"
+}

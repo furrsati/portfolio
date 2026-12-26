@@ -1,0 +1,15 @@
+{
+  "slug": "hct-group-w3n6",
+  "company": "HCT Group",
+  "role": "AI Engineer, Agentic AI and LLM Systems",
+  "intro": "You want agents that read network and business data, open tickets, draft proposals and act through real tools. I built HQ, my own system of agents with a supervisor and guardrails that fail closed, and business systems with AI inside them. This page shows both, and I work in Arabic as well as English.",
+  "why": "Agents that act through real tools, for Arabic and English users, is work I want to do in the Gulf.",
+  "cases": [
+    "hq",
+    "proof-of-talk",
+    "furrsati"
+  ],
+  "cv": true,
+  "lang": "en",
+  "made": "2026-12-26"
+}

@@ -1,0 +1,15 @@
+{
+  "slug": "ruya-ai-sw0y",
+  "company": "Ruya AI",
+  "role": "Senior Full-Stack Frontend Engineer (Dubai)",
+  "intro": "Your Quant team turns dense, data-rich information into interfaces that government operators can rely on. I build in TypeScript, React, Node.js and PostgreSQL, I have shipped a fully right-to-left Arabic interface, and I own the whole platform behind a summit at the Louvre. This page shows that work.",
+  "why": "Your stack is the one I ship with, and Arabic is one of my languages.",
+  "cases": [
+    "collabfront",
+    "proof-of-talk",
+    "hq"
+  ],
+  "cv": true,
+  "lang": "en",
+  "made": "2026-12-26"
+}

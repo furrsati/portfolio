@@ -4,3 +4,4 @@
 - Jobs: keep "7,516" out of CVs, emails and pitches (HQ refuses it as not public): in content/cv never pick Client projects point 1 (24 Dec).
 - Jobs: apply.workable.com rate-limits scripts fast; jobs.workable.com/api/v1/jobs searches and reads postings (24 Dec).
 - Jobs: two Hacker News hiring posts hide orders to AI applicants (Kaida, yeet): skip them. Asana's form makes the applicant accept an arbitration agreement: skipped (25 Dec).
+- Jobs: leave phone out of `form` (HQ's form chat adds it); `why` is cut at 200 characters; HQ's money and figure checks are in hq5 src/jobs/rules.ts and can be run on the block first (26 Dec).
